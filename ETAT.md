@@ -13,7 +13,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 01/12 19h00 : appli RepFix iPhone (projet Xcode SwiftUI, code dans un dépôt PRIVÉ séparé, copie sur le grand Mac `~/Desktop/Startups/RepFix/Appli iPhone/`)
+- (rien)
 
 ## À FAIRE (prochaines tâches)
 
@@ -47,6 +47,8 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 - Carrousels Oh My Glow (Jean, Drive « OMG FR / 5 - Carrousels à poster / Lot 01 - 10 carrousels TikTok », 10 dossiers de 5 images 1080x1350) : `media/carrousels/omg-cNN-<titre>/01..05.jpg` (+ .png d'origine). En ligne : c01 routine minimaliste, c02 placement du blush. À mettre en ligne au fur et à mesure : 03 coiffures express, 04 un t-shirt trois détails, 05 soirée prête matin facile, 06 du bureau à la soirée, 07 un teint plus léger, 08 la marche après déjeuner, 09 sourcils naturels, 10 le look monochrome. Carrousels = TikTok (photo) + Insta (post), pas YouTube. Envoyer du JPG (TikTok refuse le PNG).
 
 ## Journal (le plus récent en haut)
+
+- 01/12 19h30 Cloud + grand Mac : **appli iPhone RepFix V1** (SwiftUI, iOS 17+). Code dans le dépôt PRIVÉ `OMG-RFX/repfix-ios` (jamais dans ce dépôt public) ; copie sur le grand Mac `~/Desktop/Startups/RepFix/Appli iPhone/RepFix/`. Build OK avec Xcode 26.6, lancement OK sur simulateur. Tout sur l'iPhone (pas de serveur) : Apple Vision (analyse vidéo 6 mouvements), Foundation Models (coach IA), SwiftData, StoreKit 2 (9,99 €/mois, 59,99 €/an, essai 7 j, gratuit + Premium), HealthKit. Bundle `com.repfix.app`, compte dev d'un ami de pm. Page `repfix/confidentialite-appli.html` ajoutée (à publier). Reste : tester l'analyse sur de vraies vidéos, App Store Connect, accord avec le titulaire du compte Apple.
 
 - 28/11 03h25 Cloud : samedi 28/11 OMG, 7 posts (auto). YT 20 (12h30), 21 (18h) ; Insta 17 (12h), 18 (14h), 19 (16h), 20 (19h30), 21 (21h). TikTok : rien, plus aucune vidéo OMG inédite (26-28 passées le 26/11) et pas de carrousels (arrêtés). Drive « OMG FR / à poster » : rien de neuf de Jean depuis le 22/11.
 
