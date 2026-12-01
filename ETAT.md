@@ -48,6 +48,8 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 
 ## Journal (le plus récent en haut)
 
+- 01/12 19h30 Cloud + grand Mac : **appli iPhone RepFix V1** (SwiftUI, iOS 17+). Code dans le dépôt PRIVÉ `OMG-RFX/repfix-ios` (jamais dans ce dépôt public) ; copie sur le grand Mac `~/Desktop/Startups/RepFix/Appli iPhone/RepFix/`. Build OK avec Xcode 26.6, lancement OK sur simulateur. Tout sur l'iPhone (pas de serveur) : Apple Vision (analyse vidéo 6 mouvements), Foundation Models (coach IA), SwiftData, StoreKit 2 (9,99 €/mois, 59,99 €/an, essai 7 j, gratuit + Premium), HealthKit. Bundle `com.repfix.app`, compte dev d'un ami de pm. Page `repfix/confidentialite-appli.html` ajoutée (à publier). Reste : tester l'analyse sur de vraies vidéos, App Store Connect, accord avec le titulaire du compte Apple.
+
 - 28/11 03h25 Cloud : samedi 28/11 OMG, 7 posts (auto). YT 20 (12h30), 21 (18h) ; Insta 17 (12h), 18 (14h), 19 (16h), 20 (19h30), 21 (21h). TikTok : rien, plus aucune vidéo OMG inédite (26-28 passées le 26/11) et pas de carrousels (arrêtés). Drive « OMG FR / à poster » : rien de neuf de Jean depuis le 22/11.
 
 - 27/11 23h30 Cloud : lot RepFix 29-33 (pm : « inspire-toi de contenu viral et varie »). Formats SANS VOIX, lisibles sans le son, phonk en fond (ElevenLabs à reconnecter côté connecteur) : 29 simulation lent vs rapide, 30 POV jambes, 31 quiz vrai/faux, 32 simulation sommeil 6 h vs 8 h, 33 tier list = 4 formats. Moteur : `notes-claude/moteur-v3/lot2811.py`. Fichiers `media/repfix-29..33-*-v3.mp4`. TikTok 28/11 : 29 (10h), 30 (12h), 31 (15h), 33 (18h), 32 (21h30). Copie Drive pas faite (Drive plein).
