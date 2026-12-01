@@ -13,7 +13,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- (rien)
+- [Cloud] 01/12 19h00 : appli RepFix iPhone (projet Xcode SwiftUI dans `app/RepFix/`), branche claude/project-thread-zi9vtp
 
 ## À FAIRE (prochaines tâches)
 
