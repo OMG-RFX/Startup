@@ -30,7 +30,7 @@
 <li><strong>Analyse vidéo</strong> : des images réduites tirées de ta vidéo (jusqu'à environ 28, ou davantage si l'analyse a besoin de revoir toute la série) et les mesures calculées sur l'iPhone (angles, tempo, répétitions). Jamais le fichier vidéo lui-même.</li>
 <li><strong>Machines de ta salle</strong> : une photo recadrée de la machine, ou jusqu'à 8 images réduites quand tu filmes ta salle.</li>
 </ul>
-<p>Pour ces envois, nous nous appuyons sur ton <strong>consentement explicite</strong> (article 9 du RGPD pour les données de santé). Les demandes ne portent ni ton nom, ni ton e-mail, ni ton identifiant Apple. Un numéro aléatoire propre à l'installation sert seulement à compter tes demandes du mois, et il n'est pas transmis à Anthropic.</p>
+<p>Pour ces envois, nous nous appuyons sur ton <strong>consentement explicite</strong> (article 9 du RGPD pour les données de santé). Les demandes ne portent ni ton nom, ni ton e-mail, ni ton identifiant Apple. Un numéro aléatoire propre à l'installation sert à compter tes demandes et à rattacher ton abonnement ou ton pack. Il n'est jamais transmis à Anthropic, pas plus que tes reçus d'achat.</p>
 <p><strong>Qui reçoit ces données :</strong></p>
 <ul>
 <li><strong>Cloudflare</strong> héberge notre relais. Le relais transmet ta demande et ne garde ni tes messages, ni tes images, ni les réponses.</li>
@@ -41,6 +41,8 @@
 <h2>Ce que garde notre relais</h2>
 <ul>
 <li><strong>Compteurs d'usage</strong> : le nombre de demandes du mois par numéro d'installation, effacé au bout de 40 jours.</li>
+<li><strong>Achats et budget de l'IA</strong> : pour chaque abonnement ou pack, l'identifiant de transaction Apple, la formule, la date de fin, s'il s'agit d'un achat de test, une éventuelle date de remboursement, le crédit restant d'un pack et le montant dépensé chaque mois pour l'IA, rattachés au numéro d'installation. Ça sert à vérifier que l'achat est réel et à appliquer les plafonds, pour que personne ne puisse utiliser l'IA sans l'avoir payée. Ces données sont effacées 13 mois après la fin de l'abonnement ou la dernière utilisation du pack.</li>
+<li><strong>Questionnaire avec le coach</strong> : un simple repère indiquant qu'il a déjà été fait sur cette installation, effacé au bout d'un an.</li>
 <li><strong>Parrainage</strong> : ton code, le lien entre parrain et ami, les récompenses en attente et l'identifiant de la transaction Apple de l'ami, pour qu'un paiement ne soit compté qu'une fois. Ces données sont gardées 2 ans au maximum.</li>
 </ul>
 <p>Aucun nom, aucun e-mail, aucune donnée de santé. Les journaux de connexion du relais ne sont pas activés.</p>
@@ -49,13 +51,13 @@
 <p>Quand un ami s'abonne avec ton code, l'appli envoie à notre relais le reçu de son premier paiement, signé par Apple : appli, produit, prix, identifiants de transaction, dates et pays de la boutique. Ce reçu sert uniquement à vérifier que le paiement est réel avant de donner la récompense, et à éviter la fraude. Il ne contient ni nom ni e-mail. Rien n'est envoyé à Anthropic.</p>
 
 <h2>Abonnement et achats</h2>
-<p>Le paiement est géré entièrement par Apple. Nous ne voyons ni ta carte, ni ton identité. L'appli vérifie seulement auprès d'Apple tes abonnements et tes achats.</p>
+<p>Le paiement est géré entièrement par Apple. Nous ne voyons ni ta carte, ni ton nom, ni ton e-mail. Quand tu utilises l'IA en ligne, l'appli envoie à notre relais le reçu de ton abonnement ou de ton pack, signé par Apple (appli, produit, identifiants de transaction, dates, achat réel ou de test). Le relais vérifie la signature d'Apple, puis ne garde que ce qui est listé dans « Ce que garde notre relais ». Apple prévient aussi notre relais en cas de remboursement ou d'annulation : nous n'en gardons que l'effet (l'accès à l'IA payée est coupé). Rien de tout ça n'est envoyé à Anthropic.</p>
 
 <h2>Ce que nous ne faisons pas</h2>
 <p>Pas de compte, pas de publicité d'autres sociétés (seulement des messages pour notre propre abonnement), pas de pisteur, pas de mesure d'audience dans l'appli, aucune revente de données.</p>
 
 <h2>Combien de temps ?</h2>
-<p>Les données sur ton iPhone y restent tant que tu gardes l'appli. Tu peux tout effacer dans Profil &gt; Effacer toutes mes données, ou en supprimant l'appli. Côté relais : 40 jours pour les compteurs, 2 ans au maximum pour le parrainage.</p>
+<p>Les données sur ton iPhone y restent tant que tu gardes l'appli. Tu peux tout effacer dans Profil &gt; Effacer toutes mes données, ou en supprimant l'appli. Côté relais : 40 jours pour les compteurs, 1 an pour le repère du questionnaire, 13 mois après la fin de l'abonnement ou la dernière utilisation d'un pack pour les achats et le budget de l'IA, 2 ans au maximum pour le parrainage.</p>
 
 <h2>Âge</h2>
 <p>RepFix est réservé aux personnes de 16 ans et plus.</p>
@@ -65,7 +67,7 @@
 
 <h2>Tes droits</h2>
 <p>Tu peux à tout moment retirer ton accord pour l'IA en ligne (Profil &gt; Réglages), et accéder à tes données, les corriger ou les effacer directement dans l'appli. Pour les données de parrainage gardées par le relais, écris-nous avec ton code RF : nous les effaçons. Pour toute question, écris à investly.contact@gmail.com. Tu peux aussi contacter la CNIL (cnil.fr).</p>
-<p>Dernière mise à jour : 5 décembre 2026.</p>
+<p>Dernière mise à jour : 9 décembre 2026.</p>
 </div></main>
 <footer class="site-footer"><div class="wrap footer-inner"><div><p class="footer-note">RepFix : appli iPhone de coaching musculation.</p></div>
 <nav aria-label="Liens légaux" class="footer-links"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a><a href="desinscription.html">Se désinscrire</a><a href="mailto:investly.contact@gmail.com">Contact : investly.contact@gmail.com</a></nav></div></footer>
