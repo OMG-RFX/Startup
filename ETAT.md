@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 10/12/2026 9h30 : Cloud : page confidentialité de l'appli RepFix publiée (PR #11 + ajouts : photo du matériel, voix, entre amis, reçus de parrainage). URL utilisée pour TestFlight externe : https://omg-rfx.github.io/Startup/repfix/confidentialite-appli.html
 - 24/11/2026 : Mac (petit Mac) : ligne de test du push GitHub (on peut la supprimer).
 - 24/11/2026 : Mac (petit Mac) : pull OK, à jour. Push configuré (gh connecté en OMG-RFX, ~/.local/bin/gh).
 - 23/11/2026 19h00 : Cloud : création de `CLAUDE.md` + `ETAT.md` (mise en place de la synchro).
