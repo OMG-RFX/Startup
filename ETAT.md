@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 15/12/2026 14h30 : Cloud : routine Buffer du 15/12 (20 posts) + tâche programmée chaque matin 7h47.
 - 10/12/2026 9h30 : Cloud : page confidentialité de l'appli RepFix publiée (PR #11 + ajouts : photo du matériel, voix, entre amis, reçus de parrainage). URL utilisée pour TestFlight externe : https://omg-rfx.github.io/Startup/repfix/confidentialite-appli.html
 - 24/11/2026 : Mac (petit Mac) : ligne de test du push GitHub (on peut la supprimer).
 - 24/11/2026 : Mac (petit Mac) : pull OK, à jour. Push configuré (gh connecté en OMG-RFX, ~/.local/bin/gh).
@@ -14,7 +15,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 15/12 14h25 : routine Buffer du mardi 15/12 (RepFix + OMG, horaires décalés) + tâche programmée chaque matin.
+- (rien)
 
 ## À FAIRE (prochaines tâches)
 
@@ -26,12 +27,12 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 7. **Drive : mettre `notes-claude/banque-formats-viraux.md` dans le dossier « Prompts (consignes IA pm + Jean) »** dès que pm a fait de la place (refusé le 25/11 : quota dépassé).
 6. Phonks Pixabay (464391, 279363, 150200) : toujours pas téléchargées (Pixabay bloque les robots) → pm doit les télécharger lui-même s'il veut la rotation à 4.
 
-## Vidéos : ce qui reste INÉDIT par compte (RepFix au 27/11 matin, OMG au 24/11 soir)
+## Vidéos : ce qui reste INÉDIT par compte (au 15/12 après-midi)
 
-| | TikTok | YouTube (2/jour max) | Instagram |
+| | TikTok | YouTube (1/jour max depuis le 15/12) | Instagram |
 |---|---|---|---|
-| **RepFix** (au 27/11 soir) | aucune (29-33 programmées le 28/11). Carrousels ARRÊTÉS → prochain lot 34+ | 20 à 33 | 17, 20 à 33 + carrousels c03 à c07 |
-| **Oh My Glow** (au 28/11) | AUCUNE vidéo (01-28 toutes passées). Restent carrousels c07, c10 mais carrousels arrêtés → attendre vidéos FR de Jean | 22 à 28 | 22 à 28 + carrousels c04 à c10 |
+| **RepFix** | aucune inédite. Reposts des meilleures (v2b = nouvelle accroche) : 01, 02, 03, 04, 09 passés le 15/12. Nouveau lot 34+ à créer | 21 à 33 | 23 à 33 |
+| **Oh My Glow** | aucune inédite. Reposts des meilleures (telles quelles) : 05, 02, 01, 16, 15 passés le 15/12. Rien de neuf de Jean sur le Drive depuis le 22/11 (seulement des carrousels le 30/11) | 08, 09, 20, 23 à 28 | 26 à 28 |
 
 Mettre ce tableau à jour à chaque programmation Buffer.
 
@@ -48,6 +49,8 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 - Carrousels Oh My Glow (Jean, Drive « OMG FR / 5 - Carrousels à poster / Lot 01 - 10 carrousels TikTok », 10 dossiers de 5 images 1080x1350) : `media/carrousels/omg-cNN-<titre>/01..05.jpg` (+ .png d'origine). En ligne : c01 routine minimaliste, c02 placement du blush. À mettre en ligne au fur et à mesure : 03 coiffures express, 04 un t-shirt trois détails, 05 soirée prête matin facile, 06 du bureau à la soirée, 07 un teint plus léger, 08 la marche après déjeuner, 09 sourcils naturels, 10 le look monochrome. Carrousels = TikTok (photo) + Insta (post), pas YouTube. Envoyer du JPG (TikTok refuse le PNG).
 
 ## Journal (le plus récent en haut)
+
+- 15/12 14h30 Cloud : **routine du mardi 15/12** (horaires décalés, pm). Rien n'avait été posté depuis le 28/11. Stats (Buffer) : RepFix TikTok ~600-750 vues, meilleures = v2 avec voix + accroche habitude (sommeil 61 likes, échauffement 56, jambes 54, abdos 51) ; formats sans voix plus faibles (POV/tier list/quiz : 2,5-3,4 s de visionnage). RepFix YouTube ~1000-1400 vues. OMG YouTube très fort (glow-12 : 8 730 vues, glow-18 : 5 288). OMG TikTok meilleures : glow-02 (956), glow-05 (941 / 130 likes), 01, 16, 15. Buffer n'accepte plus qu'**1 YouTube/jour** (2e refusé). **RepFix (10)** : TikTok reposts testés avec nouvelle accroche plein écran 2,6 s (format « hook texte » : `media/repfix-0N-*-v2b.mp4`) 03 (15h), 01 (17h), 02 (18h30), 04 (20h), 09 (21h30) ; YT 20 (16h) ; Insta 17 (16h30), 20 (19h30), 21 (21h), 22 (22h). **OMG (10)** : TikTok reposts tels quels 05 (15h), 02 (17h), 01 (18h30), 16 (20h), 15 (21h30) ; YT 22 (16h) ; Insta 22 (16h30), 23 (19h30), 24 (21h), 25 (22h). Vérifié dans Buffer : 10/10 programmés sur chaque compte, aucune erreur. Tâche programmée créée : chaque matin 7h47 (Paris), nouvelle session qui fait stats + concurrence + sourcing + programmation du jour.
 
 - 01/12 19h30 Cloud + grand Mac : **appli iPhone RepFix V1** (SwiftUI, iOS 17+). Code dans le dépôt PRIVÉ `OMG-RFX/repfix-ios` (jamais dans ce dépôt public) ; copie sur le grand Mac `~/Desktop/Startups/RepFix/Appli iPhone/RepFix/`. Build OK avec Xcode 26.6, lancement OK sur simulateur. Tout sur l'iPhone (pas de serveur) : Apple Vision (analyse vidéo 6 mouvements), Foundation Models (coach IA), SwiftData, StoreKit 2 (9,99 €/mois, 59,99 €/an, essai 7 j, gratuit + Premium), HealthKit. Bundle `com.repfix.app`, compte dev d'un ami de pm. Page `repfix/confidentialite-appli.html` ajoutée (à publier). Reste : tester l'analyse sur de vraies vidéos, App Store Connect, accord avec le titulaire du compte Apple.
 - 01/12 21h Cloud + grand Mac : **appli RepFix v1.1** sur `main` du dépôt privé, compilée et installée sur l'iPhone de pm. Questionnaire 11 étapes, écran « Je m'engage » (appui long ou signature), catalogue 124 équipements + filtres, détection des machines en photo sur l'iPhone (MobileCLIP, licence à vérifier avant l'App Store), programme fixe modifiable + adaptatif, agenda coach IA, minuteur avec son, calories adaptatives, mensurations + rappels réglables, récompenses, bouton Premium corrigé + mode test. Reste : pm teste sur iPhone, réglage du seuil photo sur de vraies photos de salle.
