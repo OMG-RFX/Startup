@@ -36,6 +36,15 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 
 Mettre ce tableau à jour à chaque programmation Buffer.
 
+## Formats × plateforme (RepFix, à tenir à jour chaque matin)
+
+| Format | TikTok | YouTube | Insta | Décision |
+|---|---|---|---|---|
+| v2 fond noir + voix + accroche habitude (erreur/solution) | meilleur (~600-750 vues, 50-60 likes) | ~1000-1400 vues | à mesurer | GARDER |
+| v3 fond clair + voix (À ÉVITER / À FAIRE) | à mesurer | à mesurer | à mesurer | test |
+| Sans voix (POV, tier list, quiz, simulation) | faible (2,5-3,4 s vus) | à mesurer | à mesurer | à abandonner sur TikTok |
+| Mythe / vérité (36), piège / solution (38) | test 15/12 | - | - | test |
+
 ## Thèmes RepFix déjà faits (ne pas refaire)
 
 01 échauffement · 02 jambes · 03 sommeil · 04 protéines · 05 cardio sèche · 06 ego lifting · 07 trop d'exos bras · 08 repos (7j/7) · 09 abdos · 10 créatine · 11 demi-répétitions · 12 toujours la même charge · 13 lâcher la descente · 14 programme d'influenceur · 15 pas assez manger en prise de masse · 16 noter ses séances · 17 temps de repos · 18 étirements avant la séance · 19 oublier le dos · 20 boire pendant la séance · 21 que des machines · 22 changer de programme tout le temps · 23 toujours jusqu'à l'échec · 24 respiration · 25 séance trop longue · 26 squat (3 corrections) · 27 pompes (3 corrections) · 28 programme 3 jours/semaine · 29 lent vs rapide (simulation) · 30 POV jambes · 31 quiz vrai/faux (courbatures, sommeil, repas toutes les 3 h) · 32 sommeil 6 h vs 8 h (simulation) · 33 tier list prise de muscle · 34 téléphone entre les séries · 35 mêmes poids depuis un mois (surcharge progressive) · 36 cardio pour perdre le ventre (mythes) · 37 curls en balançant le dos · 38 sauter sa séance quand on est fatigué · carrousels : c01 courbatures (idées reçues), c02 test gainage
