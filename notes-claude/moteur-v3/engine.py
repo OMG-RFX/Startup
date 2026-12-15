@@ -9,6 +9,7 @@ INK = (11, 11, 15)        # #0B0B0F
 LIME = (182, 255, 59)     # #B6FF3B
 RED = (255, 59, 48)
 GREY = (222, 220, 212)
+TXT = INK                 # couleur du texte posé sur le fond (blanc cassé en mode sombre)
 FB = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
 FR = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 _fc = {}
@@ -59,6 +60,8 @@ def load_words(path):
     for item in open(path, encoding="utf-8").read().strip().split("|"):
         p = item.rsplit(" ", 2)
         if p[0] in (":", "«", "»"): continue
+        if p[0] in ("?", "!") and out:
+            out[-1] = (out[-1][0] + " " + p[0], out[-1][1], float(p[2])); continue
         out.append((p[0], float(p[1]), float(p[2])))
     return out
 
@@ -106,7 +109,7 @@ def render(cfg, words, dur, out_raw):
             lines = wrap(sec["big"].split(" "), 150, 940)
             y0 = 700 - (len(lines) * 170) / 2
             for i, ln in enumerate(lines):
-                paste_c(im, text_img(ln, 150, INK, 0.84), W / 2, y0 + i * 170)
+                paste_c(im, text_img(ln, 150, TXT, 0.84), W / 2, y0 + i * 170)
             if sec.get("x"):
                 sc = pop(t, 0.0, 0.25)
                 draw_x(d, W / 2, 1230, int(120 * sc), RED, 34)
@@ -131,7 +134,7 @@ def render(cfg, words, dur, out_raw):
                 paste_c(im, text_img(str(sec["num"]), 900, GREY, 0.9), W / 2, 1080)
             # pastille d'en-tête
             if kind in ("bad", "fix"):
-                lab = ("À ÉVITER" if kind == "bad" else "À FAIRE") + (f"  {sec['num']}/{cfg['n']}" if sec.get("num") else "")
+                lab = cfg.get("labels", ["À ÉVITER", "À FAIRE"])[0 if kind == "bad" else 1] + (f"  {sec['num']}/{cfg['n']}" if sec.get("num") else "")
                 li = text_img(lab, 64, (255, 255, 255) if kind == "bad" else INK, 0.9)
                 bw = li.width + 150
                 x0 = W / 2 - bw / 2
@@ -142,20 +145,25 @@ def render(cfg, words, dur, out_raw):
             elif kind in ("intro", "tip", "save"):
                 lab = {"intro": "LE PLAN", "tip": "RETIENS ÇA", "save": "📌 ENREGISTRE"}[kind]
                 if kind == "save": lab = "ENREGISTRE"
-                li = text_img(lab, 64, (255, 255, 255), 0.9)
+                dark = TXT != INK
+                li = text_img(lab, 64, INK if dark else (255, 255, 255), 0.9)
                 bw = li.width + 90
-                rrect(d, (W / 2 - bw / 2, 230, W / 2 + bw / 2, 340), 55, INK)
+                rrect(d, (W / 2 - bw / 2, 230, W / 2 + bw / 2, 340), 55, LIME if dark else INK)
                 paste_c(im, li, W / 2, 285)
             # titre de section (résumé en gros)
             if sec.get("title"):
                 sc = pop(t, sec["t"], 0.2)
                 lines = wrap(sec["title"].split(" "), 104, 960)
                 for i, ln in enumerate(lines):
-                    col = RED if kind == "bad" else INK
+                    col = RED if kind == "bad" else (INK if kind == "fix" else TXT)
                     ti = text_img(ln, 104, col, 0.84)
                     cy = 470 + i * 118
                     if kind == "fix":
-                        d.rectangle((W / 2 - ti.width * sc / 2 - 14, cy - 10, W / 2 + ti.width * sc / 2 + 14, cy + 50), fill=LIME)
+                        if TXT != INK:  # mode sombre : bloc vert plein derrière le texte noir
+                            h2 = ti.height * sc / 2
+                            d.rectangle((W / 2 - ti.width * sc / 2 - 18, cy - h2 - 8, W / 2 + ti.width * sc / 2 + 18, cy + h2 + 8), fill=LIME)
+                        else:
+                            d.rectangle((W / 2 - ti.width * sc / 2 - 14, cy - 10, W / 2 + ti.width * sc / 2 + 14, cy + 50), fill=LIME)
                     paste_c(im, ti, W / 2, cy, sc)
             # planning (vidéo 3 jours)
             if sec.get("plan"):
@@ -174,28 +182,32 @@ def render(cfg, words, dur, out_raw):
                 grp = ch[ci]
                 sz = 92
                 cap_y = 1500 if sec.get("plan") else 1330
-                imgs = [text_img(w[0].upper(), sz, INK, 0.86) for w in grp]
+                imgs = [text_img(w[0].upper(), sz, TXT, 0.86) for w in grp]
+                imgs_on = [text_img(w[0].upper(), sz, INK, 0.86) for w in grp]
                 gap = 26
                 total = sum(i.width for i in imgs) + gap * (len(imgs) - 1)
-                if total > 1000:
-                    sz = int(sz * 1000 / total); imgs = [text_img(w[0].upper(), sz, INK, 0.86) for w in grp]
+                if total > 940:
+                    sz = int(sz * 940 / total); imgs = [text_img(w[0].upper(), sz, TXT, 0.86) for w in grp]; imgs_on = [text_img(w[0].upper(), sz, INK, 0.86) for w in grp]
                     total = sum(i.width for i in imgs) + gap * (len(imgs) - 1)
                 x = W / 2 - total / 2
                 sc = pop(t, grp[0][1], 0.12)
-                for wi_, w in zip(imgs, grp):
+                for wi_, won, w in zip(imgs, imgs_on, grp):
                     active = w[1] <= t + 0.03
                     if active and w is [g for g in grp if g[1] <= t + 0.03][-1]:
+                        wi_ = won
                         d.rounded_rectangle((x - 12, cap_y - wi_.height / 2 - 10, x + wi_.width + 12, cap_y + wi_.height / 2 + 10), 18, fill=LIME)
                     im.alpha_composite(wi_ if active else Image.blend(wi_, Image.new("RGBA", wi_.size, (0, 0, 0, 0)), 0.55),
                                        (int(x), int(cap_y - wi_.height / 2)))
                     x += wi_.width + gap
         # signature
         if kind != "hook":
-            paste_c(im, text_img("REPFIX", 46, INK, 0.9), W / 2, 1800)
+            paste_c(im, text_img("REPFIX", 46, LIME if TXT != INK else INK, 0.9), W / 2, 1800)
         p.stdin.write(im.convert("RGB").tobytes())
     p.stdin.close(); p.wait()
 
 if __name__ == "__main__":
     cfg = json.load(open(sys.argv[1], encoding="utf-8"))
+    if cfg.get("dark"):  # mode sombre (style v2 qui a le mieux marché) : fond #0B0B0F
+        BG, TXT, GREY = INK, (242, 241, 236), (30, 30, 36)
     words = load_words(cfg["words"])
     render(cfg, words, cfg["dur"], cfg["out"])
