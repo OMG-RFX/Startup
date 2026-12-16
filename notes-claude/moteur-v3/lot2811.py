@@ -80,11 +80,14 @@ def simulation(n, cfg):
         if t >= T_CTA:
             cta(im, d, t, T_CTA, True, cfg["cta_extra"]); p.stdin.write(im.convert("RGB").tobytes()); continue
         # titre 2 couleurs (dès la 1re image)
-        ta = text_img(cfg["a"], 120, A, 0.84); tv = text_img(" vs ", 90, WHITE, 0.84); tb = text_img(cfg["b"], 120, B, 0.84)
+        fs = cfg.get("title_size", 120)
+        ta = text_img(cfg["a"], fs, A, 0.84); tv = text_img(" vs ", int(fs * 0.75), WHITE, 0.84); tb = text_img(cfg["b"], fs, B, 0.84)
         tot = ta.width + tv.width + tb.width; x = W / 2 - tot / 2
         for img in (ta, tv, tb):
             im.alpha_composite(img, (int(x), int(150 - img.height / 2))); x += img.width
-        paste_c(im, text_img(cfg["question"], 58, WHITE, 0.9, bold=False), W / 2, 260)
+        qi_ = text_img(cfg["question"], 58, WHITE, 0.9, bold=False)
+        if qi_.width > 1000: qi_ = qi_.resize((1000, int(qi_.height * 1000 / qi_.width)), Image.LANCZOS)
+        paste_c(im, qi_, W / 2, 260)
         # projecteurs
         for cx, col in ((290, A), (790, B)):
             cone = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(cone)
