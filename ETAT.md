@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 16/12/2026 08h05 : Cloud : routine du matin du 16/12 (20 posts, lot RepFix 39-43 sans voix).
 - 15/12/2026 14h45 : Cloud : routine Buffer du 15/12 (20 posts, dont 5 nouvelles vidéos RepFix 34-38) + tâche programmée chaque matin 7h47.
 - 10/12/2026 9h30 : Cloud : page confidentialité de l'appli RepFix publiée (PR #11 + ajouts : photo du matériel, voix, entre amis, reçus de parrainage). URL utilisée pour TestFlight externe : https://omg-rfx.github.io/Startup/repfix/confidentialite-appli.html
 - 24/11/2026 : Mac (petit Mac) : ligne de test du push GitHub (on peut la supprimer).
@@ -15,7 +16,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 16/12 07h50 : routine Buffer du matin (stats, création RepFix 39-43, programmation RepFix + OMG du 16/12)
+- (rien)
 
 ## À FAIRE (prochaines tâches)
 
@@ -27,12 +28,12 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 7. **Drive : mettre `notes-claude/banque-formats-viraux.md` dans le dossier « Prompts (consignes IA pm + Jean) »** dès que pm a fait de la place (refusé le 25/11 : quota dépassé).
 6. Phonks Pixabay (464391, 279363, 150200) : toujours pas téléchargées (Pixabay bloque les robots) → pm doit les télécharger lui-même s'il veut la rotation à 4.
 
-## Vidéos : ce qui reste INÉDIT par compte (au 15/12 après-midi)
+## Vidéos : ce qui reste INÉDIT par compte (au 16/12 matin)
 
-| | TikTok | YouTube (1/jour max depuis le 15/12) | Instagram |
+| | TikTok | YouTube (1/jour max) | Instagram |
 |---|---|---|---|
-| **RepFix** | aucune inédite (34-38 passées le 15/12). JAMAIS de repost RepFix (pm 15/12) : créer le lot 39+ | 21 à 33 | 23 à 33 |
-| **Oh My Glow** | aucune inédite. Repost autorisé seulement si rien de neuf (pm 15/12) : 05, 02, 01, 16, 15 repostées le 15/12. Rien de neuf de Jean sur le Drive depuis le 22/11 (seulement des carrousels le 30/11) | 08, 09, 20, 23 à 28 | 26 à 28 |
+| **RepFix** | aucune (39-43 passées le 16/12). JAMAIS de repost : créer le lot 44+ | 22 à 43 | 26 à 28, 30 à 43 |
+| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12). Prochains reposts possibles (pas 2 fois dans la semaine) : 07, 08, 09, 14, 17, 12. Rien de neuf de Jean sur le Drive (FR et EN) depuis le 22/11 | 08, 09, 24 à 28 | aucune inédite (26-28 passées le 16/12) → reposts Insta à partir du 17/12 (meilleures Insta : 18, 12, 11, 16) |
 
 Mettre ce tableau à jour à chaque programmation Buffer.
 
@@ -40,14 +41,17 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 
 | Format | TikTok | YouTube | Insta | Décision |
 |---|---|---|---|---|
-| v2 fond noir + voix + accroche habitude (erreur/solution) | meilleur (~600-750 vues, 50-60 likes) | ~1000-1400 vues | à mesurer | GARDER |
-| v3 fond clair + voix (À ÉVITER / À FAIRE) | à mesurer | à mesurer | à mesurer | test |
-| Sans voix (POV, tier list, quiz, simulation) | faible (2,5-3,4 s vus) | à mesurer | à mesurer | à abandonner sur TikTok |
-| Mythe / vérité (36), piège / solution (38) | test 15/12 | - | - | test |
+| v2 fond noir + voix + accroche habitude (erreur/solution) | 600-750 vues, 50-60 likes (meilleurs likes) | ~1000-1200 vues (20 boire : 1 186 le 15/12) | 110-145 vues, 5-10 s vus (le mieux retenu sur Insta) | GARDER partout |
+| v4 voix fond noir (34, 37) / fond clair (35, 38) / mythe (36) | 34 : 845 vues mais 3 s vus ; 35-38 : 176-237 vues en <1 jour (à revoir le 17/12) | - | - | à confirmer |
+| Simulation A vs B sans voix (29, 32) | 615-632 vues, **6,8-7,5 s vus** (meilleure rétention TikTok), 29 = 33 likes | - | test 16/12 (29) | GARDER (gagnant sans voix) |
+| Quiz, POV, tier list sans voix (30, 31, 33) | 577-617 vues, 2,5-3,4 s vus | - | - | ABANDONNER sur TikTok |
+| Croyance / réalité (41), checklist (42) | test 16/12 | - | - | test |
+
+Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
 
 ## Thèmes RepFix déjà faits (ne pas refaire)
 
-01 échauffement · 02 jambes · 03 sommeil · 04 protéines · 05 cardio sèche · 06 ego lifting · 07 trop d'exos bras · 08 repos (7j/7) · 09 abdos · 10 créatine · 11 demi-répétitions · 12 toujours la même charge · 13 lâcher la descente · 14 programme d'influenceur · 15 pas assez manger en prise de masse · 16 noter ses séances · 17 temps de repos · 18 étirements avant la séance · 19 oublier le dos · 20 boire pendant la séance · 21 que des machines · 22 changer de programme tout le temps · 23 toujours jusqu'à l'échec · 24 respiration · 25 séance trop longue · 26 squat (3 corrections) · 27 pompes (3 corrections) · 28 programme 3 jours/semaine · 29 lent vs rapide (simulation) · 30 POV jambes · 31 quiz vrai/faux (courbatures, sommeil, repas toutes les 3 h) · 32 sommeil 6 h vs 8 h (simulation) · 33 tier list prise de muscle · 34 téléphone entre les séries · 35 mêmes poids depuis un mois (surcharge progressive) · 36 cardio pour perdre le ventre (mythes) · 37 curls en balançant le dos · 38 sauter sa séance quand on est fatigué · carrousels : c01 courbatures (idées reçues), c02 test gainage
+01 échauffement · 02 jambes · 03 sommeil · 04 protéines · 05 cardio sèche · 06 ego lifting · 07 trop d'exos bras · 08 repos (7j/7) · 09 abdos · 10 créatine · 11 demi-répétitions · 12 toujours la même charge · 13 lâcher la descente · 14 programme d'influenceur · 15 pas assez manger en prise de masse · 16 noter ses séances · 17 temps de repos · 18 étirements avant la séance · 19 oublier le dos · 20 boire pendant la séance · 21 que des machines · 22 changer de programme tout le temps · 23 toujours jusqu'à l'échec · 24 respiration · 25 séance trop longue · 26 squat (3 corrections) · 27 pompes (3 corrections) · 28 programme 3 jours/semaine · 29 lent vs rapide (simulation) · 30 POV jambes · 31 quiz vrai/faux (courbatures, sommeil, repas toutes les 3 h) · 32 sommeil 6 h vs 8 h (simulation) · 33 tier list prise de muscle · 34 téléphone entre les séries · 35 mêmes poids depuis un mois (surcharge progressive) · 36 cardio pour perdre le ventre (mythes) · 37 curls en balançant le dos · 38 sauter sa séance quand on est fatigué · 39 3 vs 6 séances/semaine (simulation) · 40 2 000 vs 8 000 pas en sèche (simulation) · 41 glucides le soir (croyance/réalité) · 42 checklist séance qui fait progresser · 43 prise de masse sale vs propre (simulation) · carrousels : c01 courbatures (idées reçues), c02 test gainage
 
 ## Vidéos en ligne (`media/`)
 
@@ -58,6 +62,8 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 - Carrousels Oh My Glow (Jean, Drive « OMG FR / 5 - Carrousels à poster / Lot 01 - 10 carrousels TikTok », 10 dossiers de 5 images 1080x1350) : `media/carrousels/omg-cNN-<titre>/01..05.jpg` (+ .png d'origine). En ligne : c01 routine minimaliste, c02 placement du blush. À mettre en ligne au fur et à mesure : 03 coiffures express, 04 un t-shirt trois détails, 05 soirée prête matin facile, 06 du bureau à la soirée, 07 un teint plus léger, 08 la marche après déjeuner, 09 sourcils naturels, 10 le look monochrome. Carrousels = TikTok (photo) + Insta (post), pas YouTube. Envoyer du JPG (TikTok refuse le PNG).
 
 ## Journal (le plus récent en haut)
+
+- 16/12 08h05 Cloud : **routine du mercredi 16/12** (tâche programmée 7h47). Rien n'était programmé. Drive : rien de neuf (RepFix FR/US, OMG FR/US : derniers fichiers du 22/11, les versions EN de Jean ont toutes déjà leur version FR postée). **Outil voix ElevenLabs absent de la session** (seuls les outils « agents » sont branchés) → lot 39-43 SANS VOIX, en misant sur la simulation A vs B (meilleure rétention TikTok). Fichiers `media/repfix-39..43-*-v3.mp4`, moteur `notes-claude/moteur-v3/lot1612.py` + `mix_muet.sh`. **RepFix (10)** : TikTok 39 simulation 3 vs 6 séances (10h), 41 croyance/réalité glucides (12h), 40 simulation pas en sèche (15h), 42 checklist (18h), 43 simulation masse sale/propre (21h30) = 3 formats ; YT 21 que des machines (12h30) ; Insta 23 échec (12h), 24 respiration (16h), 25 séance trop longue (19h30), 29 lent vs rapide (21h). **OMG (10)** : TikTok reposts 04 (10h), 03 (12h), 06 (15h), 10 (18h), 11 (21h30) ; YT 23 (12h30) ; Insta 26 (12h), 27 (16h), 28 (19h30), repost 18 (21h). Vérifié dans Buffer : 10/10 programmés sur chaque compte, aucune erreur.
 
 - 15/12 14h30 Cloud : **routine du mardi 15/12** (horaires décalés, pm). Rien n'avait été posté depuis le 28/11. Stats (Buffer) : RepFix TikTok ~600-750 vues, meilleures = v2 avec voix + accroche habitude (sommeil 61 likes, échauffement 56, jambes 54, abdos 51) ; formats sans voix plus faibles (POV/tier list/quiz : 2,5-3,4 s de visionnage). RepFix YouTube ~1000-1400 vues. OMG YouTube très fort (glow-12 : 8 730 vues, glow-18 : 5 288). OMG TikTok meilleures : glow-02 (956), glow-05 (941 / 130 likes), 01, 16, 15. Buffer n'accepte plus qu'**1 YouTube/jour** (2e refusé). **RepFix (10)** : pm a refusé les reposts (« sur RepFix tu ne dois jamais republier, s'il n'y a pas, tu crées ») → **5 nouvelles vidéos 34-38** créées dans le cloud (voix Hugo ElevenLabs, moteur v3 + nouveau mode sombre) : 34 téléphone entre les séries (fond noir, 3 corrections) 15h30, 35 mêmes poids depuis un mois (fond clair) 17h, 36 cardio pour le ventre (fond noir, format MYTHE / LA VÉRITÉ) 18h30, 37 curls en balançant le dos (fond noir) 20h, 38 sauter sa séance (fond clair, LE PIÈGE / LA SOLUTION) 21h30 ; fichiers media/repfix-3N-*-v4.mp4, configs notes-claude/moteur-v3/lot1512/. Les v2b (reposts) ne sont pas utilisées; YT 20 (16h) ; Insta 17 (16h30), 20 (19h30), 21 (21h), 22 (22h). **OMG (10)** : TikTok reposts tels quels 05 (15h), 02 (17h), 01 (18h30), 16 (20h), 15 (21h30) ; YT 22 (16h) ; Insta 22 (16h30), 23 (19h30), 24 (21h), 25 (22h). Vérifié dans Buffer : 10/10 programmés sur chaque compte, aucune erreur. Tâche programmée (refaite 14h45 avec la règle sans repost RepFix) : chaque matin 7h47 (Paris), nouvelle session qui fait stats + concurrence + sourcing + création RepFix + programmation du jour. Règle pm : 10 vidéos/jour PAR appli, tous réseaux confondus.
 

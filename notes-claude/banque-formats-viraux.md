@@ -131,3 +131,10 @@ Rappels : Oh My Glow, on ne crée rien → les idées OMG sont des **suggestions
 ## Fiches à ajouter (veille)
 
 Format : `### NN. Nom (date, lien d'origine)` + pourquoi + idée RepFix + idée OMG.
+
+### 12. « Ce que tu crois / la réalité » (écran partagé) et checklist à cocher (16/12, veille + stats Buffer)
+
+**Pourquoi** : en 2026 les accroches « arrête de… / stop doing » et la correction d'une croyance retiennent mieux qu'un « comment faire » (sources : blitzcutai.com, vidiq.com, dev.to « Hook Engineering 2026 »). La checklist pousse à **enregistrer** (signal fort sur TikTok et Insta). Testés pour la 1re fois le 16/12 (repfix-41, repfix-42).
+- **Croyance / réalité** : en haut « CE QUE TU CROIS » (rouge, barré), en bas « LA RÉALITÉ » (vert citron), 3 paires. Moteur : `moteur-v3/lot1612.py` (fonction `croyance`).
+- **Checklist** : fond clair, 6 cases qui se cochent une à une + « Combien de cases tu coches ? » en CTA. Moteur : `lot1612.py` (fonction `checklist`).
+- **OMG (idée pour Jean)** : « Ce que tu crois sur ta peau / la réalité » ; « Checklist routine du soir : 6 cases ».
