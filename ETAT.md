@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 16/12/2026 21h35 : Cloud : YouTube RepFix + OMG du 16/12 en erreur (« daily posting limit » : moins de 24 h après ceux du 15/12 à 16h) → republiés à 21h32 (RepFix OK, https://www.youtube.com/watch?v=fZFddKRmw2k ; OMG légende passée en « Télécharge l'appli »). YouTube désormais à 22h00. Routine v4 (trig_018G3rHrvtgeN2y8ZFoQaCb2) avec bilan quotidien de la veille ; v3 désactivée.
 - 16/12/2026 21h25 : Cloud : diagnostic TikTok RepFix (0-1 vue) : pas de shadowban mais compte bridé par la rafale de posts (6 en 6 h le 15/12 après 17 j sans post) + vidéos sans voix + légendes identiques. Novembre ≈ 650 vues/vidéo, 15/12 ≈ 220, 16/12 12h/15h/18h = 0-1. pm valide : 3 TikTok RepFix/jour, voix toujours, légendes variées, qualité (10-12 Mbps) + étude concurrents chaque matin (voir CLAUDE.md §9). Nouvelle tâche programmée 7h47 « v3 » ; l'ancienne est désactivée.
 - 16/12/2026 08h05 : Cloud : routine du matin du 16/12 (20 posts, lot RepFix 39-43 sans voix).
 - 15/12/2026 14h45 : Cloud : routine Buffer du 15/12 (20 posts, dont 5 nouvelles vidéos RepFix 34-38) + tâche programmée chaque matin 7h47.
