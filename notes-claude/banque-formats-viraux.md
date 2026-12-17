@@ -138,3 +138,12 @@ Format : `### NN. Nom (date, lien d'origine)` + pourquoi + idée RepFix + idée 
 - **Croyance / réalité** : en haut « CE QUE TU CROIS » (rouge, barré), en bas « LA RÉALITÉ » (vert citron), 3 paires. Moteur : `moteur-v3/lot1612.py` (fonction `croyance`).
 - **Checklist** : fond clair, 6 cases qui se cochent une à une + « Combien de cases tu coches ? » en CTA. Moteur : `lot1612.py` (fonction `checklist`).
 - **OMG (idée pour Jean)** : « Ce que tu crois sur ta peau / la réalité » ; « Checklist routine du soir : 6 cases ».
+
+---
+
+## 12. Simulation A vs B + accroche « habitude » en surimpression (17/12/2026)
+
+**Source** : croisement de nos stats (simulation A vs B = meilleure rétention TikTok sans voix, 5,8-7,5 s vus) et des données virlo.ai (accroche question / « état avant » en 1re image = meilleur taux de percée).
+**Comment** : la simulation tourne dès la 1re image, mais pendant 2 s un gros encadré rouge pose la question sur l'HABITUDE du spectateur (« TU FAIS 1 SEULE SÉRIE PAR EXO ? »), puis disparaît. Bandeau « TON PRONO ? DIS-LE EN COMMENTAIRE » pendant la simulation, verdict sourcé (étude), CTA. 16,5 s.
+**Moteur** : `notes-claude/moteur-v3/lot1712.py` (`simulation2`). Lot 44-45.
+**OMG (idée pour Jean)** : « Tu te démaquilles à l'eau ? » en surimpression sur une simulation « eau seule vs huile + gel » (barres éclat / pores / irritation).
