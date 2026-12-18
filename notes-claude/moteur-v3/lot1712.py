@@ -14,7 +14,7 @@ from lot2811 import DARK, WHITE, ORANGE, MID, out_pipe, progress, lines_c, cta, 
 def simulation2(n, cfg):
     dur = cfg["dur"]; p = out_pipe(f"v{n}_video.mp4")
     A, B = cfg.get("colA", LIME), cfg.get("colB", ORANGE)
-    T_HOOK, T_SIM, T_VERD, T_CTA = 2.0, 2.2, 10.8, 13.8
+    T_HOOK, T_SIM, T_VERD, T_CTA = cfg.get("t_hook", 2.0), cfg.get("t_sim", 2.2), 10.8, 13.8
     for fi in range(int(dur * FPS)):
         t = fi / FPS
         im = Image.new("RGBA", (W, H), DARK + (255,)); d = ImageDraw.Draw(im)
