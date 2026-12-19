@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 19/12/2026 08h10 : Cloud : routine du matin du 19/12 (RepFix 7 posts, 3 NOUVELLES vidéos style 3D 48-50 avec voix Hugo ; OMG 10 posts).
 - 18/12/2026 08h05 : Cloud : routine du matin du 18/12 (RepFix 7 posts dont 46-47 nouvelles simulations sans voix ; OMG 10 posts). Voix ElevenLabs toujours absente de la tâche programmée (3e jour).
 - 17/12/2026 08h05 : Cloud : routine du matin du 17/12 (RepFix 7 posts dont 44-45 nouvelles simulations sans voix ; OMG 10 posts). Voix ElevenLabs toujours absente de la tâche programmée.
 - 16/12/2026 21h35 : Cloud : YouTube RepFix + OMG du 16/12 en erreur (« daily posting limit » : moins de 24 h après ceux du 15/12 à 16h) → republiés à 21h32 (RepFix OK, https://www.youtube.com/watch?v=fZFddKRmw2k ; OMG légende passée en « Télécharge l'appli »). YouTube désormais à 22h00. Routine v4 (trig_018G3rHrvtgeN2y8ZFoQaCb2) avec bilan quotidien de la veille ; v3 désactivée.
@@ -20,7 +21,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 19/12 07h51 : routine Buffer du matin (RepFix nouveau style 3D + OMG)
+- (rien)
 
 ## À FAIRE (prochaines tâches)
 
@@ -36,8 +37,8 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 
 | | TikTok | YouTube (1/jour max, 22h) | Instagram |
 |---|---|---|---|
-| **RepFix** | aucune (46-47 passées le 18/12). JAMAIS de repost : créer le lot 48+ | 24 à 47 (23 passée le 18/12) | 30 à 33, 39 à 47 (36, 28, 37, 38 passées le 18/12). Plus aucune vidéo AVEC voix inédite sur Insta → il faut la voix Hugo |
-| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12) ; 17, 12, 08, 07, 09 (17/12) ; 19, 14, 13, 20, 18 (18/12). Prochains reposts possibles (pas 2 fois dans la semaine) : 21-28. Rien de neuf de Jean sur le Drive (FR et EN) depuis le 22/11 | 08, 09, 26 à 28 (25 passée le 18/12) | aucune inédite → reposts (18/12 : 17, 15, 13, 19) |
+| **RepFix** | aucune (48-50 passées le 19/12). Nouvelle règle 18/12 : SEULEMENT du neuf style 3D (51+) | anciennes interdites (règle 18/12). Neuf : 49, 50 (48 passée le 19/12) | anciennes interdites. 48-50 passées le 19/12 |
+| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12) ; 17, 12, 08, 07, 09 (17/12) ; 19, 14, 13, 20, 18 (18/12) ; 21, 22, 23, 24, 27 (19/12). Prochains possibles (pas 2 fois dans la semaine) : 25, 26, 28 puis 05, 02, 01… à partir du 22/12. Rien de neuf de Jean sur le Drive (FR et EN) | 08, 09, 27, 28 (26 passée le 19/12) | aucune inédite → reposts (18/12 : 17, 15, 13, 19 ; 19/12 : 07, 10, 21, 24) |
 
 Mettre ce tableau à jour à chaque programmation Buffer.
 
@@ -52,9 +53,36 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | Croyance / réalité (41), checklist (42) | 41 : 1 vue, 42 : 1 vue (stats du 17/12 11h, donc réelles) : postés à 12h et 18h le 16/12 en pleine rafale | - | - | ABANDONNER pour l'instant (sans voix) |
 | Simulation 39 (3 vs 6 séances, 16/12 10h) | 211 vues, 10 likes, 5,8 s vus en 3 h (meilleur du 16/12) | - | - | GARDER |
 | Simulation + accroche habitude en surimpression (44, 45) | 44 : 73 vues / 2,7 s vus en 17 min (prometteur) ; 45 : pas encore de stats (Buffer figé) | - | - | à confirmer 19/12 |
-| Simulation + accroche courte 1,3 s, mouvement dès 0,8 s (46, 47) | test 18/12 (12h, 18h) | - | - | test |
+| Simulation + accroche courte 1,3 s, mouvement dès 0,8 s (46, 47) | stats pas encore remontées par Buffer le 19/12 matin | - | - | test |
+| 17/12 simulation 44 (1 vs 3 séries) / 45 (lourd vs léger) | 44 : 231 vues, 3,6 s vus ; **45 : 756 vues** (meilleur TikTok RepFix depuis 15 j), 3,8 s vus | - | 34-37 : 4 à 61 vues (en baisse) | garder « question qui divise » |
+| **NOUVEAU 3D** mythe ou vérité (48 squat, rouge) | test 19/12 12h | test 22h40 | test 16h | test |
+| **NOUVEAU 3D** A vs B tranché par une étude (49 pompes, bleu) | test 19/12 18h | - | test 19h30 | test |
+| **NOUVEAU 3D** chrono / chiffre choc (50 gainage, ambre, caméra en orbite) | test 19/12 21h | - | test 21h30 | test (style jamais testé) |
 
 Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
+
+## Bilan du 18/12 (fait le 19/12 matin)
+
+⚠️ Stats TikTok des 18/12 (RepFix) encore à 0 : Buffer ne les a pas rafraîchies (metricsUpdatedAt = 18/12 06h57). OMG TikTok rafraîchi jusqu'au 18/12 15h51 seulement. YouTube du 18/12 (22h20) : 0 vue, trop récent.
+
+**3 réussites**
+1. TikTok RepFix 45 « lourd ou léger : t'es dans quelle team ? » (17/12 18h) : **756 vues**, meilleur score RepFix depuis le 15/12 → la question qui divise marche (comme languedemuscu « lourd ou léger », 81 k).
+2. Insta OMG glow-15 « Les marques ne te diront jamais ça » (18/12 16h) : **1 181 vues, 32 likes, 13 s vus** (8× la moyenne Insta OMG).
+3. TikTok OMG reposts 14 (690 vues, 34 likes) et 13 (316) ; YouTube OMG glow-24 (17/12) : 997 vues / 31 likes.
+
+**3 ratés**
+1. Insta RepFix s'effondre : 18/12 = 4, 15, 20 vues (contre 110-130 le 16/12) ; les anciennes vidéos ne marchent plus là-bas → règle de pm appliquée : plus que du neuf.
+2. YouTube RepFix : 16/12 = 1 vue, 17/12 = 0 vue (les anciens formats ne prennent plus sur la chaîne).
+3. Moyenne TikTok RepFix 3 jours (16-17-18/12) ≈ 220 vues/vidéo (16/12 : 91 ; 17/12 : 494 ; 18/12 : non remonté) : loin des 500.
+
+**3 améliorations appliquées aujourd'hui (19/12)**
+1. Nouveau style 3D (mascotte + motion design) avec voix Hugo sur les 3 TikTok, 3 formats différents : mythe/vérité, A vs B étude, chrono.
+2. Accroches en « question qui divise » écrite dès la 1re image (idée languedemuscu) + légendes « t'es team A ou B ? / tu tiens combien ? ».
+3. Insta RepFix réduit à 3 Reels (seulement le neuf) ; YouTube des 2 comptes à 22h40 (24 h 20 après ceux du 18/12, partis à 22h20).
+
+À vérifier le 20/12 : vues 48/49/50 vs 45 (756) ; Insta RepFix des vidéos 3D > 40 vues ? ; stats 46-47.
+
+Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste à 3 TikTok/jour.
 
 ## Bilan du 17/12 (fait le 18/12 matin)
 
@@ -112,6 +140,7 @@ Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A 
 
 ## Journal (le plus récent en haut)
 
+- 19/12 08h10 Cloud : **routine du samedi 19/12** (tâche 7h47). Rien n'était programmé, aucune erreur Buffer. Drive : rien de neuf (aucun fichier créé depuis le 16/12). Voix : stock voix-stock/ v1-v3 utilisées. **Lot 48-50 nouveau style 3D** (rendus MakeHuman de la nuit + page HTML filmée, moteur `notes-claude/moteur-3d-lot1912/`) : `media/repfix-48-genoux-squat-3d.mp4` (mythe/vérité, accent rouge, vues profil + 3/4, source Fry 2003), `repfix-49-pompes-vs-couche-3d.mp4` (A vs B étude, accent bleu, grille, source Calatayud 2015), `repfix-50-gainage-10s-3d.mp4` (chrono, accent ambre, caméra en orbite, source McGill). 15-17 s, ~10 Mbps, AAC 256k, 19-22 Mo, planches 4 img/s vérifiées en entier, zone sûre OK. Fin = « RepFix, ton coach muscu, sort dans moins d'une semaine » + « Abonne-toi pour pas la rater ». **RepFix (7)** : TikTok 48 (12h), 49 (18h), 50 (21h) ; Insta 48 (16h), 49 (19h30), 50 (21h30) ; YT 48 (22h40). **OMG (10)** : TikTok reposts 21 (10h), 22 (12h), 23 (15h), 24 (18h), 27 (21h30) ; YT 26 miroir ou selfie (22h40) ; Insta reposts 07 (12h), 10 (16h), 21 (19h30), 24 (21h). Vérifié dans Buffer : 7/7 RepFix et 10/10 OMG programmés, aucune erreur.
 - 18/12 08h05 Cloud : **routine du vendredi 18/12** (tâche 7h47). Rien n'était programmé ; seules erreurs Buffer = anciennes (19-28/11). Drive : rien de neuf depuis le 16/12 (RepFix FR/US, OMG FR/US). **Voix ElevenLabs absente** (3e jour) → 2 TikTok RepFix en simulation A vs B. Lot **46-47** (`media/repfix-46-une-vs-deux-fois-semaine-v3.mp4`, `repfix-47-matin-vs-soir-v3.mp4`, moteur `notes-claude/moteur-v3/lot1812.py`, 16,5 s, 8,8 Mbps, AAC 256k, images vérifiées). **RepFix (7)** : TikTok 46 (12h, format simulation), 47 (18h, simulation) ; YT 23 échec (22h20) ; Insta 36 cardio ventre (12h), 28 programme 3 jours (16h), 37 curls dos (19h30), 38 sauter séance (21h). **OMG (10)** : TikTok reposts 19 (10h), 14 (12h), 13 (15h), 20 (18h), 18 (21h30) ; YT 25 j'ai failli abandonner (22h20) ; Insta reposts 17 (12h), 15 (16h), 13 (19h30), 19 (21h). Légendes OMG = « Télécharge l'appli ». Vérifié dans Buffer : 7/7 RepFix et 10/10 OMG programmés, aucune nouvelle erreur.
 
 - 17/12 08h05 Cloud : **routine du jeudi 17/12** (tâche 7h47). Rien n'était programmé ; seules erreurs Buffer = anciennes (19-28/11). Drive : rien de neuf (RepFix FR/US, OMG FR/US). **Voix ElevenLabs absente** de la session (seulement les outils « agents ») → règle pm : 2 TikTok RepFix en simulation A vs B. Lot **44-45** (`media/repfix-44-une-vs-trois-series-v3.mp4`, `repfix-45-lourd-vs-leger-v3.mp4`, moteur `notes-claude/moteur-v3/lot1712.py`, 16,5 s, 10,4-10,8 Mbps, AAC 256k, 3 images vérifiées). **RepFix (7)** : TikTok 44 (12h), 45 (18h) ; YT 22 changer de programme (22h) ; Insta 26 squat (12h), 34 téléphone (16h), 27 pompes (19h30), 35 mêmes poids (21h). **OMG (10)** : TikTok reposts 17 (10h), 12 (12h), 08 (15h), 07 (18h), 09 (21h30) ; YT 24 fille banale (22h) ; Insta reposts 12 (12h), 11 (16h), 16 (19h30), 14 (21h). Toutes les légendes OMG = « Télécharge l'appli ». Vérifié dans Buffer : 7/7 RepFix et 10/10 OMG programmés, aucune erreur. Étude concurrents : `notes-claude/etude-concurrents-repfix.md` ; nouveau format n°12 dans la banque.

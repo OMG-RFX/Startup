@@ -1,5 +1,15 @@
 # Étude concurrents RepFix (une entrée par matin, la plus récente en haut)
 
+## 19/12/2026 (routine du matin)
+
+**@kai.musculation** (12 dernières vidéos, yt-dlp) : 4 k à 36 k vues, 70-90 s (quelques formats longs de 6 min). Les meilleurs : « Bas des pecs : le trait net sous le pec… » (36,2 k), « Prendre du muscle en faisant le minimum : 3 séances » (29,1 k), « Courbatures heure par heure » (15,9 k), « Triceps : les 3 exercices… » (15 k), « Bas du dos qui tire le matin ? C'est pas ton matelas » (10,3 k). → Zone précise du corps + contre-pied (« c'est pas X, c'est Y ») + promesse minimale.
+**@languedemuscu** (12 dernières) : 2 k à 138 k vues, ~60 s. Cartons : « Si tu as cette génétique tu as vraiment de la chance » (138 k), « C'est quoi le mieux, lourd ou léger ? » (81,5 k), physiques de stars (46-70 k). → Question qui divise en accroche + génétique/morphotype.
+
+**Idées reprises aujourd'hui (sans copier)** :
+1. Question qui divise écrite en gros dès la 1re image (« Genoux jamais devant les pieds ? », « Les pompes, c'est pour les débutants ? », « 3 min de planche ? ») + légendes « t'es team A ou B ? / tu tiens combien ? ». Ça rejoint notre meilleur TikTok récent (45 « lourd ou léger », 756 vues).
+2. Contre-pied tranché par une source (« Faux. » en tampon rouge, étude à l'écran) comme kai (« c'est pas ton matelas »).
+À tester ensuite : zone précise (bas des pecs, V du bas-ventre) et morphotype/génétique en 3D.
+
 ## 18/12/2026 (routine du matin)
 
 **@winterarc.ios** : relancé dans l'outil Process (analyse en file d'attente, pas de résultat à temps) ; tendances TikTok FR de la semaine : aucune utilisable pour la muscu. Repli sur les études de formats.
