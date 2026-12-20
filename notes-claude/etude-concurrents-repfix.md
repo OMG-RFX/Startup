@@ -1,5 +1,16 @@
 # Étude concurrents RepFix (une entrée par matin, la plus récente en haut)
 
+## 20/12/2026 (routine du matin)
+
+**@languedemuscu** (12 dernières, yt-dlp) : 2,5 k à 145 k vues, toutes ~60-78 s. Cartons : « Si tu as cette génétique tu as vraiment de la chance » (145 k), « Le nouveau physique de Nael est juste dingue » (71 k), « Est-ce que X est vraiment naturel ?? » (68 k), « Les produits dop* sont vraiment trop forts » (66 k). Les moins vus (2,5-3 k) sont les sujets « génétique fine » ou « conséquences » sans personne connue. → Accroche = QUESTION fermée qui divise (« est-ce que… ? », « qui est le plus fort ? ») + visage/physique connu ; « !! / ?? » partout.
+**@human.code.ego** (12 dernières) : 2 k à 114 k vues, 60-125 s. Une SÉRIE numérotée par un chiffre (« L'idée à 1 000 000 000 € » 114 k, « L'idée à 46 milliards » 37 k, « L'idée à un milliard » 38 k) : même titre-moule, seul le chiffre change → le spectateur reconnaît la série et attend la suite. Le hors-série « Comment trouver ton 1er client » (32 k) marche aussi grâce au « je vais te montrer ».
+
+**Idées reprises aujourd'hui (sans copier)** :
+1. Série à titre-moule avec un gros chiffre (human.code.ego) → nouveau format « DÉFI 30 JOURS · ÉPISODE 1 » (« 100 × 30 » en énorme dès la 1re image, calendrier J1→J30 qui se remplit) : vidéo 53. Épisode 2 prévu si ça prend.
+2. Question fermée qui divise (languedemuscu « c'est quoi le mieux, lourd ou léger », 81 k) → vidéo 52 « T'ES TEAM QUOI ? » avec 2 cartes TEAM LOURD / TEAM LÉGER et appel au vote en commentaire.
+3. On garde le format gagnant d'hier (mythe ou vérité, 48 = 746 vues / 17 likes) → 51 « Pas de courbatures = séance ratée ? FAUX ».
+À tester ensuite : un physique « génétique » / morphotype en 3D (2 mannequins côte à côte), sans personne réelle.
+
 ## 19/12/2026 (routine du matin)
 
 **@kai.musculation** (12 dernières vidéos, yt-dlp) : 4 k à 36 k vues, 70-90 s (quelques formats longs de 6 min). Les meilleurs : « Bas des pecs : le trait net sous le pec… » (36,2 k), « Prendre du muscle en faisant le minimum : 3 séances » (29,1 k), « Courbatures heure par heure » (15,9 k), « Triceps : les 3 exercices… » (15 k), « Bas du dos qui tire le matin ? C'est pas ton matelas » (10,3 k). → Zone précise du corps + contre-pied (« c'est pas X, c'est Y ») + promesse minimale.
