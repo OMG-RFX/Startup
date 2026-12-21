@@ -9,7 +9,7 @@ css='''#day{display:flex;gap:6px;margin-top:34px}
 .lg b{display:inline-block;width:22px;height:22px;border-radius:6px;margin-right:10px;vertical-align:-3px}
 .ic{display:inline-flex;align-items:center;gap:12px;font-family:Inter;font-weight:800;font-size:34px;color:var(--bg);background:var(--off);padding:12px 22px;border-radius:40px;margin:0 12px 14px 0}
 #kc{font-family:Arch;font-stretch:125%;font-weight:900;font-size:190px;color:var(--acc);letter-spacing:-6px;line-height:.9;white-space:nowrap;margin-top:20px}
-#ring{position:absolute;right:0;top:250px}
+#ring{position:absolute;right:0;top:300px}
 .vs2{display:flex;align-items:center;gap:16px;margin-top:20px;font-family:Inter;font-weight:800;font-size:36px;color:var(--off)}
 .vs2 .t{padding:10px 18px;border-radius:12px}'''
 day=''.join('<i></i>' for _ in range(24))
@@ -31,7 +31,7 @@ html=r'''
  <div class="mono">// le plus simple pour sécher</div>
  <div class="h" style="font-size:84px;margin-top:12px"><span class="line"><span>Marche</span></span><span class="line"><span class="acc">plus.</span></span></div>
  <div class="vs2" id="cmp"><span class="t" style="background:var(--acc);color:var(--bg)">+ de pas chaque jour</span><span>&gt;</span><span class="t" style="background:rgba(242,241,236,.1)">+1 séance cardio</span></div>
- <svg id="ring" width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="120" stroke="rgba(242,241,236,.1)" stroke-width="26" fill="none"/><circle id="rc" cx="150" cy="150" r="120" stroke="var(--acc)" stroke-width="26" fill="none" stroke-linecap="round" stroke-dasharray="754" stroke-dashoffset="754" transform="rotate(-90 150 150)"/><text id="rt" x="150" y="158" text-anchor="middle" font-family="Arch" font-stretch="125%" font-weight="900" font-size="54" fill="#F2F1EC">0</text><text x="150" y="200" text-anchor="middle" font-family="Mono" font-size="20" letter-spacing="3" fill="rgba(242,241,236,.6)">PAS</text></svg>
+ <svg id="ring" width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="120" stroke="rgba(242,241,236,.1)" stroke-width="26" fill="none"/><circle id="rc" cx="150" cy="150" r="120" stroke="var(--acc)" stroke-width="26" fill="none" stroke-linecap="round" stroke-dasharray="754" stroke-dashoffset="754" transform="rotate(-90 150 150)"/><text id="rt" x="150" y="158" text-anchor="middle" font-family="Arch" font-stretch="125%" font-weight="900" font-size="40" fill="#F2F1EC">0</text><text x="150" y="200" text-anchor="middle" font-family="Mono" font-size="20" letter-spacing="3" fill="rgba(242,241,236,.6)">PAS</text></svg>
 </div>'''.replace('DAY',day)
 cam=[[0,'main',1280,0.95,0,.55],[4.35,'main',1260,1.0,0,.55],
  [4.4,'main',1330,0.9,-170,.45],[9.35,'main',1310,0.95,-170,.45],
