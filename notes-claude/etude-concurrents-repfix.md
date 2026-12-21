@@ -53,3 +53,16 @@ Sources : https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026 · https://b
 À tester ensuite : un listicle court (« 3 trucs que tu fais mal au… », 15 s) et un « avant/après 8 semaines » illustré, dès que la voix Hugo est de nouveau disponible.
 
 Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026
+
+## 21/12/2026 (routine du matin)
+
+**@kai.musculation** (~80 s, voix off + démo) : les zones du corps cartonnent. « Poignets fins » 109 k, « gainage 1 min/jour » 110,9 k, « dos en V » 51,8 k, « avant-bras » 35 k, « gros bras au repos… coudes » 18,4 k, « triceps 3 exos » 18,1 k, « bras qui remplissent tes manches » 15,3 k.
+→ Accroche = une partie du corps + le complexe du spectateur (« tes bras… », « tes poignets… »).
+
+**@mindsetandupgrade** (~70 s) : « 3 signes que ton corps manque de sommeil… et le 3e » 75,9 k ; « Fais ce bilan avant le 31 décembre » 43,5 k ; « 3 signes cerveau épuisé » 12 k.
+→ Listes « 3 signes » avec teaser sur le dernier + urgence datée (fin d'année).
+
+**Idées reprises aujourd'hui (sans copier)** :
+1. Accroche zone du corps : « TES BRAS GROSSISSENT PAS ? » (vidéo 54, duel esprit-muscle).
+2. Série « défi 30 jours » continuée (ép. 2, vidéo 55) : format feuilleton daté.
+3. Scripts écrits pour la suite (voix à générer) : « 3 signes… et le 3e » (V12) et « test pompes avant le 31/12 » (V14), voir repfix-videos/voix-stock/scripts-lot-2212.md.
