@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 21/12/2026 08h25 : Cloud : routine du matin du 21/12 (RepFix 7 posts, 3 NOUVELLES vidéos 3D 54-56 dont 2 formats jamais testés ; OMG 10 posts). Stock voix : v4, v6 seulement (outil voix absent de la tâche).
 - 20/12/2026 08h45 : Cloud : routine du matin du 20/12 (RepFix 7 posts, 3 NOUVELLES vidéos 3D 51-53 ; OMG 8 posts : seulement 3 TikTok possibles sans repost dans la semaine). 4 voix Hugo en stock (v6, v9, v10, v11).
 - 19/12/2026 08h10 : Cloud : routine du matin du 19/12 (RepFix 7 posts, 3 NOUVELLES vidéos style 3D 48-50 avec voix Hugo ; OMG 10 posts).
 - 18/12/2026 08h05 : Cloud : routine du matin du 18/12 (RepFix 7 posts dont 46-47 nouvelles simulations sans voix ; OMG 10 posts). Voix ElevenLabs toujours absente de la tâche programmée (3e jour).
@@ -22,7 +23,6 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 21/12 07h50 : routine du matin du 21/12 (Buffer RepFix + OMG, lot 3D 54+)
 
 ## À FAIRE (prochaines tâches)
 
@@ -38,8 +38,8 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 
 | | TikTok | YouTube (1/jour max, 22h) | Instagram |
 |---|---|---|---|
-| **RepFix** | aucune (51-53 passées le 20/12). SEULEMENT du neuf style 3D (54+) | anciennes interdites. Neuf : 49, 50, 51, 53 (48 le 19/12, 52 le 20/12) | anciennes interdites. 48-53 passées |
-| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12) ; 17, 12, 08, 07, 09 (17/12) ; 19, 14, 13, 20, 18 (18/12) ; 21, 22, 23, 24, 27 (19/12). 25, 26, 28 (20/12). Prochains possibles (pas 2 fois dans la semaine) : 05, 02, 01, 16, 15 à partir du 22/12 ; le 21/12 il n'y a AUCUNE vidéo possible sans repost < 7 j (04, 03, 06, 10, 11 reposts du 16/12 → libres le 23/12). Rien de neuf de Jean sur le Drive (FR et EN) | 08, 09, 27 (28 passée le 20/12) | aucune inédite → reposts (19/12 : 07, 10, 21, 24 ; 20/12 : 20, 22, 23, 25) |
+| **RepFix** | aucune (54-56 passées le 21/12). SEULEMENT du neuf style 3D (57+) | anciennes interdites. Neuf : 49, 50, 51, 53, 55, 56 (48 le 19/12, 52 le 20/12, 54 le 21/12) | anciennes interdites. 48-56 passées |
+| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12) ; 17, 12, 08, 07, 09 (17/12) ; 19, 14, 13, 20, 18 (18/12) ; 21, 22, 23, 24, 27 (19/12). 25, 26, 28 (20/12) ; 05, 02, 01, 16, 15 (21/12, reposts du lundi 15/12 = semaine précédente). Prochains possibles (pas 2 fois dans la semaine) : 05, 02, 01, 16, 15 à partir du 22/12 ; le 21/12 il n'y a AUCUNE vidéo possible sans repost < 7 j (04, 03, 06, 10, 11 reposts du 16/12 → libres le 23/12). Rien de neuf de Jean sur le Drive (FR et EN) | 08, 09 (28 le 20/12, 27 le 21/12) | aucune inédite → reposts (19/12 : 07, 10, 21, 24 ; 20/12 : 20, 22, 23, 25 ; 21/12 : 26, 28, 18, 05) |
 
 Mettre ce tableau à jour à chaque programmation Buffer.
 
@@ -65,7 +65,30 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | **3D NOUVEAU** « T'es team quoi ? » vote + étude (52 lourd/léger, orange) | test 20/12 18h | test 23h | test 19h30 | test (inspiré languedemuscu) |
 | **3D NOUVEAU** série « Défi 30 jours » ép.1 (53 100 pompes, violet, calendrier + escalier) | test 20/12 21h | - | test 21h30 | test (série inspirée human.code.ego) |
 
+| **3D NOUVEAU** duel en écran partagé, étude (54 esprit-muscle, cyan, nouvelle pose curl) | test 21/12 12h | test 23h20 | test 16h | test (accroche zone du corps, inspirée kai.musculation) |
+| **3D** série « Défi 30 jours » ép.2 (55 50 squats, violet) | test 21/12 18h | - | test 19h30 | test (suite de 53) |
+| **3D NOUVEAU** tableau de bord de ta journée (56 NEAT, rose, nouvelle pose marche) | test 21/12 21h | - | test 21h | test |
+
 Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
+
+## Bilan du 20/12 (fait le 21/12 matin)
+
+Réussites :
+1. Insta RepFix 3D stable : 51 = 117 vues, 52 = 155, 53 = 135 vues avec **7,4 s vus** (meilleure rétention Insta RepFix du mois) ; le format série « Défi 30 jours » retient le mieux.
+2. YouTube RepFix 48 (19/12) = 1 295 vues / 16 likes : le 3D marche sur YouTube.
+3. OMG : TikTok repost 25 = 785 vues / 27 likes ; Insta 20 = 172 vues, 9,1 s vus, 3 enregistrements.
+
+Ratés :
+1. Stats TikTok RepFix du 20/12 (51-53) pas rafraîchies par Buffer (dernière mise à jour 20/12 07h) : impossible de valider la moyenne > 500 sur 3 jours.
+2. Insta 51 et 52 : 3,5-3,7 s vus seulement (accroche trop lente sur Insta).
+3. YouTube RepFix 52 et OMG 28 = 0 vue au contrôle (partis à 23h01, trop récents) ; OMG TikTok 26 = 409 vues, 28 sans stats.
+
+Améliorations appliquées le 21/12 :
+1. Accroche « zone du corps » + question (« TES BRAS GROSSISSENT PAS ? ») reprise de kai.musculation (54), texte dès la 1re image.
+2. 2 formats jamais testés : duel en écran partagé (54) et tableau de bord de la journée (56) ; on continue la série défi (55) qui retient le mieux sur Insta.
+3. YouTube des 2 comptes à 23h20 (les derniers sont partis à 23h01 : il faut plus de 24 h).
+
+Moyenne vues TikTok RepFix par jour : 17/12 ≈ 495 · 18/12 ≈ 752 · 19/12 ≈ 759 · 20/12 inconnue (Buffer pas à jour). On reste à 3 TikTok/jour. À revoir le 22/12 : si 20/12 et 21/12 > 500, passer à 5/jour (prévenir pm ; il faut d'abord des voix).
 
 ## Bilan du 19/12 (fait le 20/12 matin)
 
@@ -153,7 +176,7 @@ Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste 
 
 ## Thèmes RepFix déjà faits (ne pas refaire)
 
-01 échauffement · 02 jambes · 03 sommeil · 04 protéines · 05 cardio sèche · 06 ego lifting · 07 trop d'exos bras · 08 repos (7j/7) · 09 abdos · 10 créatine · 11 demi-répétitions · 12 toujours la même charge · 13 lâcher la descente · 14 programme d'influenceur · 15 pas assez manger en prise de masse · 16 noter ses séances · 17 temps de repos · 18 étirements avant la séance · 19 oublier le dos · 20 boire pendant la séance · 21 que des machines · 22 changer de programme tout le temps · 23 toujours jusqu'à l'échec · 24 respiration · 25 séance trop longue · 26 squat (3 corrections) · 27 pompes (3 corrections) · 28 programme 3 jours/semaine · 29 lent vs rapide (simulation) · 30 POV jambes · 31 quiz vrai/faux (courbatures, sommeil, repas toutes les 3 h) · 32 sommeil 6 h vs 8 h (simulation) · 33 tier list prise de muscle · 34 téléphone entre les séries · 35 mêmes poids depuis un mois (surcharge progressive) · 36 cardio pour perdre le ventre (mythes) · 37 curls en balançant le dos · 38 sauter sa séance quand on est fatigué · 39 3 vs 6 séances/semaine (simulation) · 40 2 000 vs 8 000 pas en sèche (simulation) · 41 glucides le soir (croyance/réalité) · 42 checklist séance qui fait progresser · 43 prise de masse sale vs propre (simulation) · 44 1 série vs 3 séries par exo (simulation + accroche habitude) · 45 lourd vs léger (simulation + accroche habitude) · 46 chaque muscle 1× vs 2× par semaine (simulation) · 47 séance le matin vs le soir (simulation) · 48 genoux qui dépassent au squat (3D mythe) · 49 pompes vs couché (3D A vs B) · 50 gainage 10 s (3D chrono) · 51 courbatures = muscle ? (3D mythe n°2) · 52 lourd ou léger (3D team) · 53 défi 100 pompes × 30 jours (3D série) · carrousels : c01 courbatures (idées reçues), c02 test gainage
+01 échauffement · 02 jambes · 03 sommeil · 04 protéines · 05 cardio sèche · 06 ego lifting · 07 trop d'exos bras · 08 repos (7j/7) · 09 abdos · 10 créatine · 11 demi-répétitions · 12 toujours la même charge · 13 lâcher la descente · 14 programme d'influenceur · 15 pas assez manger en prise de masse · 16 noter ses séances · 17 temps de repos · 18 étirements avant la séance · 19 oublier le dos · 20 boire pendant la séance · 21 que des machines · 22 changer de programme tout le temps · 23 toujours jusqu'à l'échec · 24 respiration · 25 séance trop longue · 26 squat (3 corrections) · 27 pompes (3 corrections) · 28 programme 3 jours/semaine · 29 lent vs rapide (simulation) · 30 POV jambes · 31 quiz vrai/faux (courbatures, sommeil, repas toutes les 3 h) · 32 sommeil 6 h vs 8 h (simulation) · 33 tier list prise de muscle · 34 téléphone entre les séries · 35 mêmes poids depuis un mois (surcharge progressive) · 36 cardio pour perdre le ventre (mythes) · 37 curls en balançant le dos · 38 sauter sa séance quand on est fatigué · 39 3 vs 6 séances/semaine (simulation) · 40 2 000 vs 8 000 pas en sèche (simulation) · 41 glucides le soir (croyance/réalité) · 42 checklist séance qui fait progresser · 43 prise de masse sale vs propre (simulation) · 44 1 série vs 3 séries par exo (simulation + accroche habitude) · 45 lourd vs léger (simulation + accroche habitude) · 46 chaque muscle 1× vs 2× par semaine (simulation) · 47 séance le matin vs le soir (simulation) · 48 genoux qui dépassent au squat (3D mythe) · 49 pompes vs couché (3D A vs B) · 50 gainage 10 s (3D chrono) · 51 courbatures = muscle ? (3D mythe n°2) · 52 lourd ou léger (3D team) · 53 défi 100 pompes × 30 jours (3D série) · 54 penser au muscle / connexion esprit-muscle (3D duel) · 55 défi 50 squats × 30 jours, surcharge (3D série ép.2) · 56 NEAT / marcher plus pour sécher (3D tableau de bord) · carrousels : c01 courbatures (idées reçues), c02 test gainage
 
 ## Vidéos en ligne (`media/`)
 
@@ -165,6 +188,7 @@ Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste 
 
 ## Journal (le plus récent en haut)
 
+- 21/12 08h25 Cloud : **routine du lundi 21/12** (tâche 7h47). Rien n'était programmé ; erreurs Buffer = anciennes (novembre) seulement. Drive : rien de neuf (RepFix FR, OMG FR/US). Étude concurrents : kai.musculation + mindsetandupgrade. **Outil voix ElevenLabs absent** → voix du stock (v9, v10, v11). **Lot 54-56 style 3D** (moteur `notes-claude/moteur-3d-lot2112/`, 2 nouvelles poses `mh_curl.py` curl haltères biceps en vert et `mh_walk.py` marche en boucle, vérifiées sous 4 angles) : `media/repfix-54-esprit-muscle-duel-3d.mp4` (duel écran partagé, cyan, Schoenfeld 2018), `repfix-55-defi-30-jours-squats-3d.mp4` (défi ép.2, violet, surcharge progressive), `repfix-56-neat-marche-3d.mp4` (tableau de bord journée, rose, Levine 1999). 17,9-19,8 s, 9 Mbps, AAC, 20,6-22,8 Mo, planches 4 img/s vues en entier, zone sûre OK. **RepFix (7)** : TikTok 54 (12h), 55 (18h), 56 (21h) ; Insta 54 (16h), 55 (19h30), 56 (21h) ; YT 54 (23h20). **OMG (10)** : TikTok reposts 05 (10h), 02 (12h), 01 (15h), 16 (18h), 15 (21h30) ; Insta reposts 26 (12h), 28 (16h), 18 (19h30), 05 (21h) ; YT 27 ta routine (23h20). Vérifié dans Buffer : 7/7 RepFix et 10/10 OMG programmés, aucune nouvelle erreur. Voix restantes : v4, v6 ; scripts V12-V15 prêts dans `repfix-videos/voix-stock/scripts-lot-2212.md`.
 - 20/12 08h45 Cloud : **routine du dimanche 20/12** (tâche 7h47). Rien n'était programmé, aucune erreur Buffer. Drive : rien de neuf (RepFix FR, OMG FR/US : derniers fichiers du 22/11). Étude concurrents : languedemuscu + human.code.ego (`notes-claude/etude-concurrents-repfix.md`). **Lot 51-53 style 3D** (moteur `notes-claude/moteur-3d-lot2012/`) : `media/repfix-51-courbatures-mythe-3d.mp4` (mythe n°2, rouge, graphe, Schoenfeld & Contreras 2013), `repfix-52-lourd-ou-leger-team-3d.mp4` (team vote, orange, Schoenfeld 2015), `repfix-53-defi-30-jours-pompes-3d.mp4` (série défi 30 jours ép.1, violet, surcharge progressive). 15,6-19,1 s, ~10 Mbps, AAC 256k, 20-24 Mo, planches 4 img/s vues en entier, zone sûre OK. **RepFix (7)** : TikTok 51 (12h), 52 (18h), 53 (21h) ; Insta 51 (16h), 52 (19h30), 53 (21h30) ; YT 52 (23h). **OMG (8)** : TikTok reposts 25 (10h), 26 (12h), 28 (15h) — seulement 3 car toutes les autres ont été repostées il y a moins de 7 jours ; YT 28 je parie (23h) ; Insta reposts 20 (12h), 22 (16h), 23 (19h30), 25 (21h). Vérifié dans Buffer : 7/7 RepFix et 8/8 OMG programmés, aucune erreur. Voix en stock pour les prochains jours : v4, v6, v9, v10, v11 (`/mnt/project-files/repfix-videos/voix-stock/`).
 - 19/12 08h10 Cloud : **routine du samedi 19/12** (tâche 7h47). Rien n'était programmé, aucune erreur Buffer. Drive : rien de neuf (aucun fichier créé depuis le 16/12). Voix : stock voix-stock/ v1-v3 utilisées. **Lot 48-50 nouveau style 3D** (rendus MakeHuman de la nuit + page HTML filmée, moteur `notes-claude/moteur-3d-lot1912/`) : `media/repfix-48-genoux-squat-3d.mp4` (mythe/vérité, accent rouge, vues profil + 3/4, source Fry 2003), `repfix-49-pompes-vs-couche-3d.mp4` (A vs B étude, accent bleu, grille, source Calatayud 2015), `repfix-50-gainage-10s-3d.mp4` (chrono, accent ambre, caméra en orbite, source McGill). 15-17 s, ~10 Mbps, AAC 256k, 19-22 Mo, planches 4 img/s vérifiées en entier, zone sûre OK. Fin = « RepFix, ton coach muscu, sort dans moins d'une semaine » + « Abonne-toi pour pas la rater ». **RepFix (7)** : TikTok 48 (12h), 49 (18h), 50 (21h) ; Insta 48 (16h), 49 (19h30), 50 (21h30) ; YT 48 (22h40). **OMG (10)** : TikTok reposts 21 (10h), 22 (12h), 23 (15h), 24 (18h), 27 (21h30) ; YT 26 miroir ou selfie (22h40) ; Insta reposts 07 (12h), 10 (16h), 21 (19h30), 24 (21h). Vérifié dans Buffer : 7/7 RepFix et 10/10 OMG programmés, aucune erreur.
 - 18/12 08h05 Cloud : **routine du vendredi 18/12** (tâche 7h47). Rien n'était programmé ; seules erreurs Buffer = anciennes (19-28/11). Drive : rien de neuf depuis le 16/12 (RepFix FR/US, OMG FR/US). **Voix ElevenLabs absente** (3e jour) → 2 TikTok RepFix en simulation A vs B. Lot **46-47** (`media/repfix-46-une-vs-deux-fois-semaine-v3.mp4`, `repfix-47-matin-vs-soir-v3.mp4`, moteur `notes-claude/moteur-v3/lot1812.py`, 16,5 s, 8,8 Mbps, AAC 256k, images vérifiées). **RepFix (7)** : TikTok 46 (12h, format simulation), 47 (18h, simulation) ; YT 23 échec (22h20) ; Insta 36 cardio ventre (12h), 28 programme 3 jours (16h), 37 curls dos (19h30), 38 sauter séance (21h). **OMG (10)** : TikTok reposts 19 (10h), 14 (12h), 13 (15h), 20 (18h), 18 (21h30) ; YT 25 j'ai failli abandonner (22h20) ; Insta reposts 17 (12h), 15 (16h), 13 (19h30), 19 (21h). Légendes OMG = « Télécharge l'appli ». Vérifié dans Buffer : 7/7 RepFix et 10/10 OMG programmés, aucune nouvelle erreur.
