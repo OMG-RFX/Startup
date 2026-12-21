@@ -22,7 +22,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- (rien)
+- [Cloud] 21/12 07h50 : routine du matin du 21/12 (Buffer RepFix + OMG, lot 3D 54+)
 
 ## À FAIRE (prochaines tâches)
 
