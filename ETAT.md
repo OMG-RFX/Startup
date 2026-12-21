@@ -64,7 +64,6 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | **3D** mythe ou vérité n°2 + graphe (51 courbatures, rouge) | test 20/12 12h | - | test 16h | test |
 | **3D NOUVEAU** « T'es team quoi ? » vote + étude (52 lourd/léger, orange) | test 20/12 18h | test 23h | test 19h30 | test (inspiré languedemuscu) |
 | **3D NOUVEAU** série « Défi 30 jours » ép.1 (53 100 pompes, violet, calendrier + escalier) | test 20/12 21h | - | test 21h30 | test (série inspirée human.code.ego) |
-
 | **3D NOUVEAU** duel en écran partagé, étude (54 esprit-muscle, cyan, nouvelle pose curl) | test 21/12 12h | test 23h20 | test 16h | test (accroche zone du corps, inspirée kai.musculation) |
 | **3D** série « Défi 30 jours » ép.2 (55 50 squats, violet) | test 21/12 18h | - | test 19h30 | test (suite de 53) |
 | **3D NOUVEAU** tableau de bord de ta journée (56 NEAT, rose, nouvelle pose marche) | test 21/12 21h | - | test 21h | test |
