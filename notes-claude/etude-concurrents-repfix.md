@@ -66,3 +66,15 @@ Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/vir
 1. Accroche zone du corps : « TES BRAS GROSSISSENT PAS ? » (vidéo 54, duel esprit-muscle).
 2. Série « défi 30 jours » continuée (ép. 2, vidéo 55) : format feuilleton daté.
 3. Scripts écrits pour la suite (voix à générer) : « 3 signes… et le 3e » (V12) et « test pompes avant le 31/12 » (V14), voir repfix-videos/voix-stock/scripts-lot-2212.md.
+
+## 22/12/2026 (routine du matin)
+
+**@winterarc.ios** (~55 s, série « X par jour pendant 30 jours ») : « 1 min de planche/jour × 30 j » 5 342 vues, « corde à sauter 10 min/jour » 2 761, le reste 330-720 (tractions, burpees, squats, pompes, chaise). Vidéos courtes « question » (22-33 s) : 540-1 140 vues. Légende = question au spectateur (« t'en passes combien d'affilée ? »).
+→ La série défi marche quand l'exo est simple et que chacun peut se tester (planche, corde). Notre série défi (53, 55) est dans la même zone de vues (~750-770).
+
+**@muscles.tips** (66-85 s, vulgarisation scientifique) : « Une traction ne demande pas 100 % de ton poids » 129,3 k, sujet tabou 231,5 k, posture/épaules 84,2 k et 39,7 k, leg extension penché 22,9 k. Accroche = un chiffre ou une idée reçue + « les données disent… ».
+→ Le chiffre biomécanique surprenant (« tu soulèves X % de ton poids ») et la zone précise du muscle font les gros scores.
+
+**Idées reprises aujourd'hui (sans copier)** :
+1. Chiffre biomécanique surprenant à l'écran dans la vidéo pompes (57) : « une pompe = ~64 % de ton poids en haut, ~75 % en bas » (Ebben et al. 2011, JSCR).
+2. Zone précise mise en lumière (bas des pecs seul en vert, vidéo 58) et légendes en question directe au spectateur (« tu fais tes pompes mains comment ? »).
