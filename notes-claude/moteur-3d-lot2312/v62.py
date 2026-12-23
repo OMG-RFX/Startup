@@ -3,7 +3,7 @@
 import sys; sys.path.insert(0,'/tmp/rf/tools'); from base import build
 R='/mnt/project-files/repfix-videos/'
 DUR=18.4; ENDT=13.35
-css='''#wall{position:absolute;top:0;width:26px;height:1920px;background:linear-gradient(90deg,rgba(77,124,255,.0),rgba(77,124,255,.35));border-right:4px solid var(--acc);box-shadow:8px 0 30px rgba(77,124,255,.35)}
+css='''#wall{position:absolute;top:0;width:26px;height:600px;background:linear-gradient(90deg,rgba(77,124,255,.0),rgba(77,124,255,.35));border-right:4px solid var(--acc);box-shadow:8px 0 30px rgba(77,124,255,.35)}
 #ang{position:absolute;width:220px;height:220px}
 #ang path{fill:none;stroke:var(--lime);stroke-width:6;stroke-linecap:round}
 #angl{position:absolute;font-family:Arch;font-stretch:125%;font-weight:900;font-size:64px;color:var(--lime);text-shadow:0 0 20px rgba(182,255,59,.6)}
@@ -36,15 +36,15 @@ html=r'''
  <div class="h" style="font-size:96px;margin-top:20px"><span class="line"><span>Ton temps</span></span><span class="line"><span class="acc" style="font-size:74px">en commentaire</span></span></div>
  <div class="bub" id="bub"><span class="av"></span><span>1:12 🔥</span></div>
 </div>'''
-cam=[[0,'side',1080,1.05,60,1],[4.4,'side',1065,1.12,60,1],
- [4.44,'side',1150,0.9,170,.55],[11.84,'side',1130,0.95,170,.55],
+cam=[[0,'side',1080,1.05,35,1],[4.4,'side',1065,1.12,35,1],
+ [4.44,'side',1150,0.9,90,.55],[11.84,'side',1130,0.95,90,.55],
  [11.88,'side',1180,0.85,80,.3],[13.3,'side',1170,0.88,80,.3],
  [13.35,'main',1180,0.75,0,.16],[DUR,'main',1180,0.78,0,.16]]
-framejs=r'''function FRAME(t,c){ if(t>=13.35){const ph=(t*0.6)%1; return 16*(0.5-0.5*Math.cos(ph*2*Math.PI));} const down=eio(cl(t/0.9)); return 12*down + (t>1?0.25*Math.sin(t*40)*cl((t-6)/6):0); }'''
+framejs=r'''function FRAME(t,c){ if(t>=13.35){const ph=(t*0.6)%1; return 16*(0.5-0.5*Math.cos(ph*2*Math.PI));} const down=eio(cl(t/0.9)); return 16*down + (t>1?0.25*Math.sin(t*40)*cl((t-6)/6):0); }'''
 renderjs=r'''
  const c=camAt(t); const S=c.s, X=540+c.x, Y=c.y;
  // mur derrière le dos de la mascotte (profil) + angle au genou, calés sur les stills
- const won=t<ENDT; $('wall').style.display=won?'block':'none'; $('wall').style.left=(X+WX*S-26)+'px'; $('wall').style.opacity=eo(t/.4)*c.o*1.0;
+ const won=t<ENDT; $('wall').style.display=won?'block':'none'; $('wall').style.left=(X+WX*S-26)+'px'; $('wall').style.top=(Y+(270-540)*S)+'px'; $('wall').style.height=(570*S)+'px'; $('wall').style.opacity=eo(t/.4)*c.o*1.0;
  const aon=t>0.9&&t<4.44; $('ang').style.display=$('angl').style.display=aon?'block':'none';
  if(aon){ const k=eb((t-0.95)/.4); $('ang').style.left=(X+KX*S-110)+'px'; $('ang').style.top=(Y+KY*S-110)+'px'; $('ang').style.transform=`scale(${0.6+0.4*cl(k,0,1.1)})`; $('ang').style.opacity=cl(k);
    $('angl').style.left=(X+KX*S+40)+'px'; $('angl').style.top=(Y+KY*S-150)+'px'; $('angl').style.opacity=eo((t-1.3)/.3); }
@@ -55,10 +55,10 @@ renderjs=r'''
    $('src').style.opacity=eo((t-9.8)/.4); }
  if(scene($('s3'),t,11.88,13.35,'slide')){ const b=eb((t-12.1)/.4); $('bub').style.transform=`scale(${0.7+0.3*cl(b,0,1.1)})`; $('bub').style.opacity=cl(b); }
 '''
-build(dict(figdir=R+'rendus-3d/squat',words='/tmp/rf/vx/v17.words.json',accent='#4D7CFF',
+build(dict(figdir='/tmp/mh/ws',words='/tmp/rf/vx/v17.words.json',accent='#4D7CFF',
   bg='radial-gradient(ellipse 60% 32% at 50% 60%,rgba(77,124,255,.09) 0%,transparent 70%),linear-gradient(#08090e,#0B0B0F 40%,#090a10 60%,#08080a)',
   spot='rgba(77,124,255,.13)',hudl='LABO REPFIX · LE TEST',hudr='QUADRICEPS',html=html,css=css,dur=DUR,endt=ENDT,fh=1080,
   seq={'main':'main','side':'side'},cam=cam,cuts=[4.44,11.88,13.35],framejs=framejs,renderjs=renderjs),'/tmp/rf/v62')
 p='/tmp/rf/v62/index.html'; s=open(p).read()
-s=s.replace('const DUR=','const WX=WXV,KX=KXV,KY=KYV;const DUR=',1).replace('WXV','-150',1).replace('KXV','60',1).replace('KYV','60',1)
+s=s.replace('const DUR=','const WX=WXV,KX=KXV,KY=KYV;const DUR=',1).replace('WXV','-108',1).replace('KXV','35',1).replace('KYV','85',1)
 open(p,'w').write(s)

@@ -36,12 +36,12 @@ html=r'''<div id="scan"></div>
  <div id="rx"><b>1-2</b><span>reps de l'échec</span></div>
  <div class="mono" id="src" style="margin-top:22px;font-size:19px">Refalo et al. 2023 · Sports Med · échelle RIR</div>
 </div>'''
-cam=[[0,'main',1110,0.95,30,.9],[5.15,'main',1090,1.0,30,.9],
- [5.2,'main',1150,0.82,160,.6],[8.25,'main',1140,0.86,160,.6],
- [8.28,'main',1150,0.82,-150,.6],[11.32,'main',1140,0.86,-150,.6],
- [11.36,'main',1170,0.78,160,.55],[15.24,'main',1160,0.82,160,.55],
- [15.28,'main',1130,0.92,0,.75],[19.05,'main',1110,0.98,0,.75],
- [19.1,'main',1180,0.72,0,.16],[DUR,'main',1180,0.75,0,.16]]
+cam=[[0,'main',980,0.95,30,.9],[5.15,'main',960,1.0,30,.9],
+ [5.2,'main',1020,0.82,110,.6],[8.25,'main',1010,0.86,110,.6],
+ [8.28,'main',1020,0.82,-130,.6],[11.32,'main',1010,0.86,-130,.6],
+ [11.36,'main',1040,0.78,110,.55],[15.24,'main',1030,0.82,110,.55],
+ [15.28,'main',1000,0.92,0,.75],[19.05,'main',980,0.98,0,.75],
+ [19.1,'main',1050,0.72,0,.16],[DUR,'main',1050,0.75,0,.16]]
 framejs=r'''function FRAME(t,c){ let sp=0.55; if(t>=11.36&&t<15.24) sp=0.95; if(t>=15.28&&t<19.1) sp=0.4; const ph=(t*sp)%1; return 16*(0.5-0.5*Math.cos(ph*2*Math.PI)); }'''
 renderjs=r'''
  const sc=$('scan'); const son=t<5.15&&t>0.2; sc.style.display=son?'block':'none'; if(son){ const y=900+500*(0.5-0.5*Math.cos((t-0.2)*1.6)); sc.style.top=y+'px'; sc.style.opacity=0.8; }
