@@ -78,3 +78,9 @@ Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/vir
 **Idées reprises aujourd'hui (sans copier)** :
 1. Chiffre biomécanique surprenant à l'écran dans la vidéo pompes (57) : « une pompe = ~64 % de ton poids en haut, ~75 % en bas » (Ebben et al. 2011, JSCR).
 2. Zone précise mise en lumière (bas des pecs seul en vert, vidéo 58) et légendes en question directe au spectateur (« tu fais tes pompes mains comment ? »).
+
+## 23/12 (routine cloud)
+- **languedemuscu** : vidéos 60-78 s, « est-il naturel ? » / analyse d'un physique, 20-246 k vues. Accroche = question sur une personne ou une génétique, le spectateur veut donner son avis → beaucoup de commentaires.
+- **kai.musculation** : 77-93 s, accroche sur une zone du corps qu'on veut voir (« Le bras plié, tu remplis ta manche… » 24,9 k ; dos en V 134 k ; poignets fins 183 k ; plus gros pecs 36 k).
+- Idées reprises (sans copier) : zone du corps + contre-pied (v63 triceps « tes bras ne remplissent pas tes manches ») ; question au spectateur + score en commentaire (v59 test des pompes, v62 chaise contre le mur).
+- À tester plus tard : format plus long (40-60 s) façon « analyse » sur un seul sujet, pm a dit que la durée était libre.
