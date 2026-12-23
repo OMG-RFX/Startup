@@ -2,7 +2,7 @@
 # Sources : Holzbaur et al. 2007, J Biomech 40(4):742-9 (volumes des muscles du membre supérieur : extenseurs du coude > fléchisseurs) ; Maeo et al. 2023, Eur J Sport Sci 23(7):1240-50 (extension triceps bras au-dessus de la tête = plus d'hypertrophie qu'en bras le long du corps).
 import sys; sys.path.insert(0,'/tmp/rf/tools'); from base import build
 DUR=17.3; ENDT=12.25
-css='''#stamp{position:absolute;left:330px;top:120px;font-family:Arch;font-stretch:125%;font-weight:900;font-size:86px;color:var(--red);border:8px solid var(--red);border-radius:16px;padding:4px 22px;transform:rotate(-12deg);opacity:0;letter-spacing:2px}
+css='''#stamp{position:absolute;left:110px;top:300px;white-space:nowrap;font-family:Arch;font-stretch:125%;font-weight:900;font-size:68px;color:var(--red);border:8px solid var(--red);border-radius:16px;padding:4px 22px;transform:rotate(-12deg);opacity:0;letter-spacing:2px}
 .vb{display:flex;align-items:center;gap:20px;margin-top:26px}
 .vb .lb{width:230px;font-family:Inter;font-weight:800;font-size:40px;color:var(--off)}
 .vb .tr{width:560px;height:56px;border-radius:14px;background:rgba(242,241,236,.06);overflow:hidden}
@@ -33,11 +33,11 @@ html=r'''
  <div class="ex" id="e2"><div class="n">2</div><div class="tx">Dips<small>poids du corps · barres</small></div></div>
  <div class="h" id="vol" style="font-size:72px;margin-top:34px"><span class="line"><span>= du <span class="lime">volume.</span></span></span></div>
 </div>'''
-cam=[[0,'main',1120,0.92,40,.95],[1.8,'main',1100,0.97,40,.95],
- [1.84,'main',1140,0.88,150,.95],[3.28,'main',1130,0.92,150,.95],
- [3.32,'tri',1150,0.92,120,.8],[7.86,'tri',1130,0.98,120,.8],
- [7.92,'tri',1150,0.86,140,.55],[12.2,'tri',1140,0.9,140,.55],
- [12.25,'main',1180,0.72,0,.16],[DUR,'main',1180,0.75,0,.16]]
+cam=[[0,'main',980,0.92,40,.95],[1.8,'main',960,0.97,40,.95],
+ [1.84,'main',1000,0.88,100,.95],[3.28,'main',990,0.92,100,.95],
+ [3.32,'tri',1010,0.92,60,.8],[7.86,'tri',990,0.98,60,.8],
+ [7.92,'tri',1010,0.86,60,.55],[12.2,'tri',1000,0.9,60,.55],
+ [12.25,'main',1040,0.72,0,.16],[DUR,'main',1040,0.75,0,.16]]
 framejs=r'''function FRAME(t,c){ const sp=t<3.32?0.9:0.5; const ph=(t*sp)%1; return 16*(0.5-0.5*Math.cos(ph*2*Math.PI)); }'''
 renderjs=r'''
  scene($('s1'),t,0.0,1.84);
