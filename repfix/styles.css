@@ -1,4 +1,4 @@
-/* REPS : page liste d'attente. Styles hors couches => prioritaires sur le gabarit. */
+/* RepFix : page liste d'attente. Styles hors couches => prioritaires sur le gabarit. */
 @font-face {
   font-family: "Oswald";
   src: url("fonts/oswald-latin.woff2") format("woff2");
@@ -138,6 +138,7 @@ body {
   gap: 8px;
   font-size: 0.8rem;
   font-weight: 600;
+  justify-self: start;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
@@ -1554,3 +1555,16 @@ body {
 }
 
 @media (max-width: 420px) { .btn-hero { font-size: 1.02rem; padding: 0 18px; white-space: nowrap; } .btn-submit { font-size: 1rem; white-space: nowrap; } }
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.legal-body a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.legal-body .faq-list {
+  margin-top: 0;
+}
