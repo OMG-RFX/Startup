@@ -5,7 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
-- 24/12/2026 19h00 : Cloud : pages RepFix pour l'App Store en demande de fusion, PAS encore en ligne : aide (FR `aide.html`, EN `support.html`), confidentialité de l'appli à jour du build 42 (FR) + version anglaise (`privacy-app.html`), page d'accueil sans les anciens prix (9,99 / 59,99 €, essai 7 jours) et REPS → RepFix. Fusion = mise en ligne, avec le oui de pm.
+- 24/12/2026 18h10 : Cloud : pages RepFix pour l'App Store en demande de fusion, PAS encore en ligne : aide (FR `aide.html`, EN `support.html`), confidentialité de l'appli à jour du build 42 (FR) + version anglaise (`privacy-app.html`), page d'accueil sans les anciens prix (9,99 / 59,99 €, essai 7 jours) et REPS → RepFix. Fusion = mise en ligne, avec le oui de pm.
 - 24/12/2026 08h25 : Cloud : routine du matin du 24/12 (RepFix 10 posts : 5 NOUVELLES vidéos 3D 64-68, 5 formats jamais testés, 5 TikTok/jour maintenus ; OMG 10 posts). Voix du stock V18-V22 générées (~770 crédits) ; stock de nouveau vide.
 - 23/12/2026 08h25 : Cloud : routine du matin du 23/12 (RepFix 10 posts : 5 NOUVELLES vidéos 3D 59-63, 4 formats jamais testés, **passage à 5 TikTok/jour** ; OMG 10 posts). 5 voix Hugo générées (outil voix présent) ; stock de nouveau vide, scripts V16-V22 prêts.
 - 22/12/2026 08h30 : Cloud : routine du matin du 22/12 (RepFix 5 posts : 2 NOUVELLES vidéos 3D 57-58, 2 formats jamais testés ; OMG 10 posts). Stock voix VIDE (v4, v6 utilisées) ; condition 5 TikTok/jour atteinte mais pas de voix.
