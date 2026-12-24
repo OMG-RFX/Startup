@@ -84,3 +84,9 @@ Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/vir
 - **kai.musculation** : 77-93 s, accroche sur une zone du corps qu'on veut voir (« Le bras plié, tu remplis ta manche… » 24,9 k ; dos en V 134 k ; poignets fins 183 k ; plus gros pecs 36 k).
 - Idées reprises (sans copier) : zone du corps + contre-pied (v63 triceps « tes bras ne remplissent pas tes manches ») ; question au spectateur + score en commentaire (v59 test des pompes, v62 chaise contre le mur).
 - À tester plus tard : format plus long (40-60 s) façon « analyse » sur un seul sujet, pm a dit que la durée était libre.
+
+## 24/12 (routine cloud)
+- **muscles.tips** (63-252 s, vulgarisation « X ne veut pas dire Y : les données… ») : traction ≠ 100 % du poids 129,8 k ; leg extension penché 23 k ; « jamais trop tard » 13,5 k ; haltère plus lourd ≠ plus de travail 10,1 k ; créatine « ne construit pas du muscle à elle seule » 6,3 k ; courbatures 2,2 k. Accroche = idée reçue cassée dans la 1re phrase, puis un chiffre d'étude.
+- **mindsetandupgrade** (60-89 s) : « Fais ce bilan avant le 31 décembre » 80,4 k ; « 3 signes cerveau épuisé… et le 3e » 12,8 k ; « 3 signes que tu vas réussir en 2027 » 5,4 k. L'urgence datée fin d'année + la liste à teaser restent ses meilleurs scores.
+- (human.code.ego : compte inaccessible à yt-dlp aujourd'hui.)
+- Idées reprises (sans copier) : 1) idée reçue cassée dès la 1re phrase + chiffre d'étude à l'écran (v67 créatine « phase de charge obligatoire ? », v64 repos « 1 min ou 3 min ? ») ; 2) ancrage fin d'année / réveillon dans les accroches et légendes (v66 sommeil « une nuit blanche », légendes « avant 2027 »).
