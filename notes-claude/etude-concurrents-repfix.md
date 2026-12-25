@@ -90,3 +90,9 @@ Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/vir
 - **mindsetandupgrade** (60-89 s) : « Fais ce bilan avant le 31 décembre » 80,4 k ; « 3 signes cerveau épuisé… et le 3e » 12,8 k ; « 3 signes que tu vas réussir en 2027 » 5,4 k. L'urgence datée fin d'année + la liste à teaser restent ses meilleurs scores.
 - (human.code.ego : compte inaccessible à yt-dlp aujourd'hui.)
 - Idées reprises (sans copier) : 1) idée reçue cassée dès la 1re phrase + chiffre d'étude à l'écran (v67 créatine « phase de charge obligatoire ? », v64 repos « 1 min ou 3 min ? ») ; 2) ancrage fin d'année / réveillon dans les accroches et légendes (v66 sommeil « une nuit blanche », légendes « avant 2027 »).
+
+## 25/12 (routine cloud)
+- **winterarc.ios** (21-66 s, série « X par jour pendant 30 jours ») : énorme pic « Toi et ton meilleur pote, une pompe le 1er janvier et une de plus chaque jour… » **199,5 k** (le reste 450-2 900). « Pense à tes coudes ! #tractions » 1,9 k. → Le combo **défi à deux (« toi et ton pote ») + date de départ 1er janvier** fait x100 : on tague un ami = partage.
+- **languedemuscu** (60-78 s) : « X est-il naturel ? » 13-280 k, « salle la plus dangereuse d'Amérique » 134-221 k, « meilleure transformation » 195 k. → Débat sur une personne connue + question fermée = commentaires en masse (pas transposable tel quel : pas de personnes réelles chez nous).
+- Idées reprises aujourd'hui (sans copier) : 1) appel à taguer un pote à l'écran et en légende (v69 lendemain de réveillon « tague ton pote du réveillon », v71 « compte tes séries avec ton pote ») ; 2) question fermée qui pousse à répondre en commentaire (v71 « t'es à combien de séries ? », v70 « team shaker direct ou pas ? »).
+- Script écrit pour demain : défi à deux qui démarre le 1er janvier (V27, voix-stock/scripts-lot-2612.md).
