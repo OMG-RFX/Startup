@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 26/12/2026 08h00 : Cloud : routine du matin du 26/12. **Outil voix ElevenLabs absent + stock vide → aucune vidéo RepFix créée, 0 TikTok RepFix** (règle : jamais sans voix). RepFix 2 posts (Insta 60 + YT 65 déjà programmé), OMG 8 posts (seulement 3 TikTok possibles sans repost dans la semaine).
 - 25/12/2026 08h15 : Cloud : routine du matin du 25/12 (RepFix 8 posts : 3 NOUVELLES vidéos 3D 69-71, 3 formats jamais testés ; OMG 10 posts). Voix V23-V25 générées (~485 crédits).
 - 25/12/2026 00h05 : Cloud : FAIT, pages RepFix pour l'App Store mises en ligne (oui de pm) : aide (FR `aide.html`, EN `support.html`), confidentialité de l'appli à jour du build 42 (FR) + version anglaise (`privacy-app.html`), page d'accueil sans les anciens prix (9,99 / 59,99 €, essai 7 jours) et REPS → RepFix. Ne pas supprimer ni renommer ces pages : l'appli les ouvre.
 - 24/12/2026 08h25 : Cloud : routine du matin du 24/12 (RepFix 10 posts : 5 NOUVELLES vidéos 3D 64-68, 5 formats jamais testés, 5 TikTok/jour maintenus ; OMG 10 posts). Voix du stock V18-V22 générées (~770 crédits) ; stock de nouveau vide.
@@ -28,7 +29,6 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 26/12 07h50 : routine du matin du 26/12 (bilan 25/12, lot RepFix 72+, Buffer 2 comptes)
 
 
 
@@ -49,8 +49,8 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 
 | | TikTok | YouTube (1/jour max, 22h) | Instagram |
 |---|---|---|---|
-| **RepFix** | aucune (69-71 passées le 25/12). SEULEMENT du neuf style 3D (72+) | anciennes interdites. Neuf : 49, 50, 51, 53, 55, 56, 57, 60, 61, 62, 63, 66, 67, 68, 69, 70, 71 (64 le 25/12 00h15, **65 le 26/12 22h00** → le run du 26/12 ne programme PAS de YouTube : prochain le 27/12 22h00) | anciennes interdites. 48-59, 61-71 passées ; seule 60 encore inédite |
-| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12) ; 17, 12, 08, 07, 09 (17/12) ; 19, 14, 13, 20, 18 (18/12) ; 21, 22, 23, 24, 27 (19/12). 25, 26, 28 (20/12) ; 05, 02, 01, 16, 15 (21/12, reposts du lundi 15/12 = semaine précédente). 22/12 : 04, 03, 06, 10, 11. 23/12 : 17, 12, 08, 07, 09. Le 24/12 : 19, 14, 13, 20, 18 (reposts du 18/12). Le 25/12 : 21, 22, 23, 24, 27 → restent 25, 26, 28 pour le 26-27/12 (semaine du lundi 21/12). Prochains possibles (pas 2 fois dans la semaine du lundi au dimanche) : 17, 12, 08, 07, 09 le 23/12 ; le 21/12 il n'y a AUCUNE vidéo possible sans repost < 7 j (04, 03, 06, 10, 11 reposts du 16/12 → libres le 23/12). Rien de neuf de Jean sur le Drive (FR et EN) | aucune inédite (09 le 23/12, 21 le 25/12 00h15, **17 le 26/12 22h00** → pas de YouTube OMG le 26/12 au run suivant) → reposts des meilleures au-delà de 7 j (ex. 12, 17, 21) | aucune inédite → reposts (19/12 : 07, 10, 21, 24 ; 20/12 : 20, 22, 23, 25 ; 21/12 : 26, 28, 18, 05 ; 22/12 : 20, 17, 12, 24 ; 23/12 : 27, 08, 06, 03 ; 24/12 : 21, 22, 23, 25 ; 25/12 : 13, 19, 09, 14) |
+| **RepFix** | aucune (69-71 passées le 25/12 ; rien le 26/12, pas de voix). SEULEMENT du neuf style 3D (72+) | anciennes interdites. Neuf : 49, 50, 51, 53, 55, 56, 57, 60, 61, 62, 63, 66, 67, 68, 69, 70, 71 (64 le 25/12 00h15, **65 le 26/12 22h00** → le run du 26/12 ne programme PAS de YouTube : prochain le 27/12 22h00) | anciennes interdites. 48-71 toutes passées (60 le 26/12 19h30) → plus rien d'inédit |
+| **Oh My Glow** | aucune inédite. Reposts : 05, 02, 01, 16, 15 (15/12) ; 04, 03, 06, 10, 11 (16/12) ; 17, 12, 08, 07, 09 (17/12) ; 19, 14, 13, 20, 18 (18/12) ; 21, 22, 23, 24, 27 (19/12). 25, 26, 28 (20/12) ; 05, 02, 01, 16, 15 (21/12, reposts du lundi 15/12 = semaine précédente). 22/12 : 04, 03, 06, 10, 11. 23/12 : 17, 12, 08, 07, 09. Le 24/12 : 19, 14, 13, 20, 18 (reposts du 18/12). Le 25/12 : 21, 22, 23, 24, 27. Le 26/12 : 25, 26, 28 (seulement 3). Le 27/12 : aucune possible sans repost dans la semaine (sauf rien) → reprendre le lundi 28/12 avec 05, 02, 01, 16, 15. Prochains possibles (pas 2 fois dans la semaine du lundi au dimanche) : 17, 12, 08, 07, 09 le 23/12 ; le 21/12 il n'y a AUCUNE vidéo possible sans repost < 7 j (04, 03, 06, 10, 11 reposts du 16/12 → libres le 23/12). Rien de neuf de Jean sur le Drive (FR et EN) | aucune inédite (09 le 23/12, 21 le 25/12 00h15, **17 le 26/12 22h00** → pas de YouTube OMG le 26/12 au run suivant) → reposts des meilleures au-delà de 7 j (ex. 12, 17, 21) | aucune inédite → reposts (19/12 : 07, 10, 21, 24 ; 20/12 : 20, 22, 23, 25 ; 21/12 : 26, 28, 18, 05 ; 22/12 : 20, 17, 12, 24 ; 23/12 : 27, 08, 06, 03 ; 24/12 : 21, 22, 23, 25 ; 25/12 : 13, 19, 09, 14 ; 26/12 : 01, 02, 04, 16) |
 
 Mettre ce tableau à jour à chaque programmation Buffer.
 
@@ -103,8 +103,31 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | **3D NOUVEAU** « usine à muscle » : 3 verres + engrenage qui ralentit 100→76 % + « tague ton pote » (69 lendemain de réveillon, rose, Parr 2014) | test 25/12 12h | - | test 16h | test (ancrage du jour + taguer un pote) |
 | **3D NOUVEAU** compte à rebours brisé 30:00 + « MYTHE. » + camembert de la journée (70 shaker 30 min, vert d'eau, Schoenfeld 2013) | test 25/12 21h | - | test 21h | test (idée reçue cassée) |
 | **3D NOUVEAU** jauge à paliers 12 crans + semainier + « t'es à combien ? » (71 séries/semaine pecs, jaune, Schoenfeld 2017) | test 25/12 18h | - | test 19h30 | test (question fermée en commentaire) |
+| **3D** usine à muscle + tague ton pote (69) — résultats | 738 vues, **28 likes, 6,5 s** (meilleur du jour) | - | 110 vues, 5,6 s | GARDER (format gagnant) |
+| **3D** compte à rebours brisé / mythe (70) — résultats | 624 vues, 4 likes, 3,1 s | - | 121 vues, 4,6 s | PAUSE (mythe usé) |
+| **3D** jauge à paliers + question (71) — résultats | 738 vues, 11 likes, 3,7 s | - | 87 vues, 2,7 s | à retravailler (Insta faible) |
 
 Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
+
+## Bilan du 25/12 (fait le 26/12 matin)
+
+Réussites :
+1. TikTok RepFix 69 « usine à muscle, lendemain de réveillon + tague ton pote » = 738 vues, **28 likes, 6,5 s vus** (meilleure rétention depuis le 54) : l'ancrage sur le jour même + l'appel social marchent.
+2. Insta OMG « Tu es plus belle que tu le crois » (repost 19) = **751 vues, 5 enregistrements, 10,7 s vus** ; Insta OMG 14 = 362 vues / 15,5 s vus.
+3. YouTube RepFix 64 (repos 1 vs 3 min) = 324 vues en 11 h.
+
+Ratés :
+1. TikTok RepFix 70 (3e « mythe » du mois) = 624 vues, 4 likes, 3,1 s : le format mythe/compte à rebours s'use.
+2. Insta RepFix 71 = 87 vues, 2,7 s vus (la jauge à paliers ne retient pas sur Insta).
+3. Stats TikTok OMG non rafraîchies par Buffer depuis le 25/12 07h (2e jour) : impossible de juger les 5 TikTok OMG.
+
+Améliorations prévues (appliquées dès que la voix revient) :
+1. Garder « ancrage du jour + tague ton pote » (69) comme format gagnant ; mettre le mythe en pause 1 semaine.
+2. Deux nouveaux scripts sur ce qui cartonne chez les concurrents ce matin : bilan daté avant le 31/12 (V30) et zone du corps à la maison (V31).
+3. Aujourd'hui : 0 TikTok RepFix plutôt qu'une vidéo sans voix ou une ancienne (règles pm).
+
+Moyenne vues TikTok RepFix par jour : 23/12 ≈ 717 · 24/12 ≈ 737 · 25/12 ≈ 700 → condition 5 TikTok/jour toujours remplie, mais **0 TikTok le 26/12 (pas de voix)**.
+⚠️ YouTube : 65 (RepFix) et 17 (OMG) partent le 26/12 à 22h00 → prochain YouTube le 27/12 à 22h15 minimum.
 
 ## Bilan du 24/12 (fait le 25/12 matin)
 
@@ -301,6 +324,7 @@ Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste 
 
 ## Journal (le plus récent en haut)
 
+- 26/12 08h00 Cloud : **routine du samedi 26/12** (tâche 7h47). Déjà programmés : YT RepFix 65 et YT OMG 17 (22h00) ; erreurs Buffer = anciennes (novembre). Drive : rien de neuf (aucun fichier depuis le 20/12). Étude concurrents : kai.musculation + mindsetandupgrade. **Outil voix ElevenLabs ABSENT de la tâche + stock vide → aucune vidéo RepFix créée, aucun TikTok RepFix** (jamais sans voix, jamais d'ancienne). Scripts V30-V31 ajoutés (`voix-stock/scripts-lot-2612.md`), en attente : V26-V31. **RepFix (2)** : Insta 60 (19h30) + YT 65 (22h00, programmé le 25/12). **OMG (8)** : TikTok reposts 25 (10h), 26 (15h), 28 (21h30) ; Insta reposts 01 (12h), 02 (16h), 04 (19h30), 16 (21h) ; YT 17 (22h00, programmé le 25/12). Vérifié dans Buffer : 2/2 RepFix et 8/8 OMG programmés, aucune nouvelle erreur.
 - 25/12 08h15 Cloud : **routine du vendredi 25/12** (tâche 7h47). Rien n'était programmé ; erreurs Buffer = anciennes (novembre). Drive : rien de neuf depuis le 20/12. Étude concurrents : winterarc.ios + languedemuscu. **Outil voix présent** → V23-V25 (~485 crédits, ~26 100 restants). **Lot 69-71 style 3D** (moteur `notes-claude/moteur-3d-lot2512/`, rendus réutilisés squat/curl/pompe) : `media/repfix-69-lendemain-reveillon-alcool-3d.mp4` (18,3 s, 9,98 Mbps, 23,4 Mo), `repfix-70-shaker-30-minutes-mythe-3d.mp4` (16,8 s, 9,96 Mbps, 21,4 Mo), `repfix-71-series-par-semaine-pecs-3d.mp4` (15,8 s, 9,99 Mbps, 20,2 Mo). Planches 4 img/s vues en entier, zone sûre OK. **RepFix (8)** : TikTok 69 (12h), 71 (18h), 70 (21h) ; Insta 67 (12h), 69 (16h), 71 (19h30), 70 (21h) ; YT 65 (26/12 22h00). **OMG (10)** : TikTok reposts 24 (10h), 22 (12h), 23 (15h), 27 (18h), 21 (21h30) ; Insta reposts 13 (12h), 19 (16h), 09 (19h30), 14 (21h) ; YT 17 (26/12 22h00). Vérifié dans Buffer : 8/8 RepFix et 10/10 OMG programmés, aucune erreur.
 - 24/12 08h25 Cloud : **routine du jeudi 24/12** (tâche 7h47). Rien n'était programmé ; erreurs Buffer = anciennes (novembre). Drive : rien de neuf. Étude concurrents : muscles.tips + mindsetandupgrade (human.code.ego inaccessible). **Outil voix présent** → 5 voix Hugo (V18-V22, ~770 crédits). **Lot 64-68 style 3D** (moteur `notes-claude/moteur-3d-lot2412/`, rendus réutilisés squat/gainage/pompe/curl ; rendus curl copiés dans `repfix-videos/rendus-3d/curl/`) : `media/repfix-64-repos-1-ou-3-minutes-3d.mp4` (18,3 s, 9,98 Mbps, 23,3 Mo), `repfix-65-seance-sans-boire-hydratation-3d.mp4` (16,4 s, 9,94 Mbps, 20,9 Mo), `repfix-66-nuit-blanche-sommeil-3d.mp4` (16,1 s, 9,98 Mbps, 20,5 Mo), `repfix-67-creatine-phase-de-charge-3d.mp4` (17,7 s, 9,94 Mbps, 22,5 Mo), `repfix-68-epaules-en-avant-equilibre-3d.mp4` (18,4 s, 9,99 Mbps, 23,5 Mo). Planches 4 img/s vues en entier, zone sûre OK. **RepFix (10)** : TikTok 64 (12h), 68 (14h), 65 (16h), 67 (18h), 66 (21h30) ; Insta 64 (12h), 68 (16h), 66 (19h30), 65 (21h) ; YT 64 (25/12 00h15). **OMG (10)** : TikTok reposts 19 (10h), 14 (12h), 13 (15h), 20 (18h), 18 (21h30) ; Insta reposts 21 (12h), 22 (16h), 23 (19h30), 25 (21h) ; YT 21 le vrai coût (25/12 00h15). Vérifié dans Buffer : 10/10 programmés sur chaque compte, aucune nouvelle erreur. Stock voix VIDE : V16 (traction, source à vérifier) + nouveaux scripts dans `voix-stock/scripts-lot-2512.md`.
 - 23/12 08h25 Cloud : **routine du mercredi 23/12** (tâche 7h47). Rien n'était programmé ; erreurs Buffer = anciennes (novembre). Drive : rien de neuf. Étude concurrents : languedemuscu + kai.musculation. **Outil voix présent** → 5 voix Hugo (V12-V15, V17, ~900 crédits). **Lot 59-63 style 3D** (moteur `notes-claude/moteur-3d-lot2312/`, nouvelle pose chaise contre le mur et masque triceps dans mh_curl, vérifiés sous 4 angles) : `media/repfix-59-test-pompes-31-decembre-3d.mp4` (test + jauge, 18,9 s, 9,97 Mbps, 24,1 Mo), `repfix-60-trois-signes-diagnostic-3d.mp4` (scanner, 24 s, 8,04 Mbps, 24,8 Mo), `repfix-61-defi-30-jours-gainage-3d.mp4` (défi ép.3, 20,2 s, 9,2 Mbps, 23,8 Mo), `repfix-62-test-chaise-mur-3d.mp4` (chrono + paliers, 18,4 s, 9,98 Mbps, 23,5 Mo), `repfix-63-triceps-manches-3d.mp4` (contre-pied, 17,3 s, 9,96 Mbps, 22 Mo). Planches 4 img/s vues en entier, zone sûre OK. **RepFix (10)** : TikTok 59 (12h), 61 (14h), 62 (16h), 60 (18h), 63 (21h30) ; Insta 59 (12h), 61 (16h), 62 (19h30), 63 (21h) ; YT 59 (23h55). **OMG (10)** : TikTok reposts 17 (10h), 12 (12h), 08 (15h), 07 (18h), 09 (21h30) ; Insta reposts 27 (12h), 08 (16h), 06 (19h30), 03 (21h) ; YT 09 je ne devrais pas (23h55). Vérifié dans Buffer : 10/10 programmés sur chaque compte, aucune nouvelle erreur. Stock voix VIDE : scripts V16, V18 (`scripts-lot-2312.md`) et V19-V22 (`scripts-lot-2412.md`).
