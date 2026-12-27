@@ -54,7 +54,7 @@
     var ok = p.get("v") === "1" && Object.prototype.hasOwnProperty.call(FIG, k) && /^[A-Za-z0-9_-]{4,12000}$/.test(d);
     return {
       ok: ok, k: k, d: d,
-      de: court(p.get("de"), 24), t: court(p.get("t"), 60),
+      de: court(p.get("de"), 24), t: court(p.get("t"), 60).replace(/ ([·:!?]) /g, "\u00a0$1 "),
       n: entier(p.get("n"), 60), m: entier(p.get("m"), 600),
       e: (p.get("e") || "").split("|").map(function (x) { return court(x, 48); }).filter(Boolean).slice(0, 12)
     };
@@ -69,9 +69,10 @@
     f.src = racine + FIG[x.k] + ".webp";
     f.className = FIG[x.k] === "programme" ? "fig" : "fig large";
     montre("de", t.de(x.de));
-    montre("titre", x.t || t.sortes[x.k]);
+    var titre = x.t && !(x.k === "profil" && x.t === x.de) ? x.t : "";
+    montre("titre", titre || t.sortes[x.k]);
     var res = [];
-    if (x.t) res.push(t.sortes[x.k]);
+    if (titre) res.push(t.sortes[x.k]);
     if (x.n && x.k === "seance") res.push(t.exos(x.n));
     if (x.n && x.k === "programme") res.push(t.jours(x.n));
     if (x.m) res.push(x.m + " min");
