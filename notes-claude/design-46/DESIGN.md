@@ -34,7 +34,8 @@ Images de référence : `maquettes-12-ecrans.jpg` et `01-…jpg` à `12-…jpg`.
 8. Séance guidée : exercice en 3D en grand, un seul gros chiffre, un seul gros bouton.
 9. Progrès : corps face et dos, muscles travaillés cette semaine éclairés selon les séries, puis barres.
 10. Abonnements : trois cartes, prix et quantités lisibles, « puis 16,99 € » à côté du premier mois, Restaurer, conditions et confidentialité visibles. Prix lus dans StoreKit, jamais écrits en dur. Pas de roue, pas de prix barré, pas de compte à rebours.
-11. Toutes les autres pages (programme, analyse, repas, profil, boutique, entre amis, réglages, fiches) passent aux mêmes composants. Une page = un sujet, l'action principale visible sans défiler.
+11. Pubs Premium : voir `PUBS-PREMIUM.md` et `pubs-premium.jpg`.
+12. Toutes les autres pages (programme, analyse, repas, profil, boutique, entre amis, réglages, fiches) passent aux mêmes composants. Une page = un sujet, l'action principale visible sans défiler.
 
 ## Modèles Process à regarder pour la mécanique (jamais l'habillage)
 `process-onboarding-data` (réglette), `process-program-creation` (construction), `v2-onboarding-hold` (appui long), `v2-flow-body` (corps qui tourne et liste liée), `process-program-calendar` (semaine), `process-streak-page` (série de jours), `v2-flow-connect` (demande Apple Santé), `moneymaker-notification-ask` (demande de notifications).
