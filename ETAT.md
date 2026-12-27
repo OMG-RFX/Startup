@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 27/12/2026 09h30 : Cloud : routine du matin du 27/12. RepFix 9 posts (3 NOUVELLES vidéos 3D 75-77 ; TikTok 74 12h, 77 15h, 75 18h, 76 21h30 ; Insta 77 13h, 73 16h, 74 19h30, 76 21h ; YT 72 22h15). OMG 5 posts (Insta 15, 07, 10, 11 ; YT 25 22h20) : 0 TikTok OMG (toutes reposts dans la semaine, rien de neuf de Jean). Vérifié Buffer : tout « scheduled », 0 nouvelle erreur.
 - 26/12/2026 16h00 : Cloud : reprise de l'après-midi (outil voix revenu à 15h45) : voix V26-V30, **vidéos 72-74 créées** et programmées (TikTok 72 18h, 73 21h ; Insta 72 21h ; le 27/12 : TikTok 74 12h, Insta 73 16h et 74 19h30, YT 72 22h15).
 - 26/12/2026 08h00 : Cloud : routine du matin du 26/12. **Outil voix ElevenLabs absent + stock vide → aucune vidéo RepFix créée, 0 TikTok RepFix** (règle : jamais sans voix). RepFix 2 posts (Insta 60 + YT 65 déjà programmé), OMG 8 posts (seulement 3 TikTok possibles sans repost dans la semaine).
 - 25/12/2026 08h15 : Cloud : routine du matin du 25/12 (RepFix 8 posts : 3 NOUVELLES vidéos 3D 69-71, 3 formats jamais testés ; OMG 10 posts). Voix V23-V25 générées (~485 crédits).
@@ -30,7 +31,6 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 27/12 07h50 : routine Buffer du matin du 27/12 (RepFix + OMG).
 
 
 
@@ -113,7 +113,34 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | **3D NOUVEAU** graphe SEUL/À DEUX + « contrat à deux » signé en direct + tague ton pote (72 défi à deux, bleu électrique, Feltz 2011) | test 26/12 18h | test 27/12 22h15 | test 26/12 21h | test (variante du format gagnant 69) |
 | **3D NOUVEAU** « fiche bilan à remplir » : J-5 + formulaire 3 lignes + colonnes tu notes / tu notes pas (73 bilan du 31/12, bleu glacier, Harkin 2016) | test 26/12 21h | - | test 27/12 16h | test (urgence datée, mindsetandupgrade) |
 | **3D NOUVEAU** « ligne du temps » : réveil barré, fenêtre 30-60 min, jauges force/puissance, étiquettes de prix (74 café, caramel, Grgic 2018) | test 27/12 12h | - | test 27/12 19h30 | test |
+| **3D NOUVEAU** « feu tricolore / verdict » : FAUX en grand dès la 1re s, 3 feux rouge-orange-vert (75 cardio tue les muscles, corail, Wilson 2012) | test 27/12 18h | - | - (Insta 28/12) | test (idée reçue cassée dès la 1re phrase, muscles.tips) |
+| **3D NOUVEAU** « pot de la nuit » : lune, lit, pot de caséine qui se remplit pendant le sommeil (76 protéines avant de dormir, crème/bleu nuit, Snijders 2015) | test 27/12 21h30 | - | test 27/12 21h | test |
+| **3D** « 2 plannings empilés » 1×/sem vs 2×/sem + bulle @ton_pote (77 pecs, rose, Schoenfeld 2016) | test 27/12 15h | - | test 27/12 13h | variante du format gagnant 69 (tague ton pote) |
+| **3D** contrat à deux (72) — résultats 26/12 | 724 vues, 3 likes, 2,7 s | 27/12 22h15 | 114 vues, 5,9 s | à retravailler (accroche trop lente) |
+| **3D** fiche bilan (73) — résultats 26/12 | 510 vues, 2 likes, 2,2 s (stats jeunes) | - | 27/12 16h | rétention faible |
+
 Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
+
+## Bilan du 26/12 (fait le 27/12 matin)
+
+Réussites :
+1. YouTube OMG 25 « J'ai failli abandonner » = **15 676 vues / 850 likes** (posté le 18/12) → reposté ce soir 22h20.
+2. TikTok OMG 26 « miroir » = 726 vues, **31 likes, 4,5 s vus** (meilleur engagement OMG) ; Insta OMG 02 « industrie » = 514 vues, 13,8 s vus.
+3. Outil voix revenu l'après-midi du 26/12 : 3 vidéos RepFix le 26/12 et 3 de plus ce matin (75-77).
+
+Ratés :
+1. TikTok RepFix 72 (724 vues, 3 likes, 2,7 s) et 73 (510 vues, 2 likes, 2,2 s) : rétention très faible, l'accroche démarre sur un décor sans gros texte.
+2. Insta RepFix toujours ~110 vues (72 = 114, 60 = 56).
+3. 0 TikTok OMG possible le 27/12 (toutes passées dans la semaine, rien de neuf de Jean depuis le 22/11).
+
+Améliorations appliquées le 27/12 :
+1. Mascotte en grand + titre court et choc dès la 1re seconde (75 : « FAUX. » en 180 px ; 76 : « AVANT DE DORMIR ? » ; 77 : « 1 OU 2 FOIS ? »).
+2. Idées des concurrents : idée reçue cassée dans la 1re phrase (muscles.tips, 75) et « toi et ton pote / tague » (winterarc.ios, 77).
+3. TikTok RepFix répartis 12h / 15h / 18h / 21h30 (jamais 2 dans la même heure), Insta = seulement les vidéos neuves.
+
+Moyenne vues TikTok RepFix par jour : 24/12 ≈ 737 · 25/12 ≈ 738 · 26/12 ≈ 617 → 3 jours > 500, 5 TikTok/jour toujours autorisés (4 le 27/12 : 3 vidéos neuves + 74).
+⚠️ YouTube : RepFix 72 le 27/12 22h15, OMG 25 le 27/12 22h20 → prochains YouTube ≥ 28/12 22h30 (RepFix) et 22h35 (OMG). Stock voix VIDE (scripts V33-V35 prêts : `voix-stock/scripts-lot-2712.md`).
+Inédits restants : RepFix TikTok aucun ; Insta 75 (à passer le 28/12) ; YT neufs 73, 74, 75, 76, 77 (+ anciens 3D non passés). OMG : TikTok reprendre lundi 28/12 avec 05, 02, 01, 16, 15.
 
 ## Bilan du 25/12 (fait le 26/12 matin)
 
@@ -329,6 +356,8 @@ Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste 
 - Carrousels Oh My Glow (Jean, Drive « OMG FR / 5 - Carrousels à poster / Lot 01 - 10 carrousels TikTok », 10 dossiers de 5 images 1080x1350) : `media/carrousels/omg-cNN-<titre>/01..05.jpg` (+ .png d'origine). En ligne : c01 routine minimaliste, c02 placement du blush. À mettre en ligne au fur et à mesure : 03 coiffures express, 04 un t-shirt trois détails, 05 soirée prête matin facile, 06 du bureau à la soirée, 07 un teint plus léger, 08 la marche après déjeuner, 09 sourcils naturels, 10 le look monochrome. Carrousels = TikTok (photo) + Insta (post), pas YouTube. Envoyer du JPG (TikTok refuse le PNG).
 
 ## Journal (le plus récent en haut)
+
+- 27/12 09h30 Cloud : **routine du matin**. Drive : rien de neuf (OMG FR/US, RepFix). Voix : v26 (cardio), v28 (protéines nuit) du stock + V32 générée (150 crédits, ~25 195 restants). Lot 75-77 (moteur `notes-claude/moteur-3d-lot2712/`) : `media/repfix-75-cardio-tue-les-muscles-3d.mp4` (16,3 s, 9,96 Mbps, 20,8 Mo), `repfix-76-proteines-avant-de-dormir-3d.mp4` (14,6 s, 10 Mbps, 18,7 Mo), `repfix-77-pecs-1-ou-2-fois-tague-ton-pote-3d.mp4` (14,9 s, 10 Mbps, 19,1 Mo). Planches 4 img/s vues, zone sûre corrigée. Buffer RepFix 9 programmés, OMG 5 programmés, 0 erreur.
 
 - 26/12 16h00 Cloud : **reprise après-midi** (outil voix revenu). Voix V26-V30 (~800 crédits, ~25 300 restants ; v27 horodatée avec faster-whisper car les mots ElevenLabs étaient perdus). Lot 72-74 (moteur `notes-claude/moteur-3d-lot2612/`) : `media/repfix-72-defi-a-deux-v2.mp4` (19,1 s, 9,6 Mbps, 23,5 Mo), `repfix-73-bilan-31-decembre-v2.mp4` (22,2 s, 8,5 Mbps, 24,2 Mo), `repfix-74-cafe-avant-seance-v2.mp4` (15 s, 10,4 Mbps, 20 Mo). Planches 4 img/s vues en entier, zone sûre corrigée (73). **Buffer RepFix** : TikTok 72 (26/12 18h), 73 (26/12 21h), 74 (27/12 12h) ; Insta 72 (26/12 21h), 73 (27/12 16h), 74 (27/12 19h30) ; YT 72 (27/12 22h15). Vérifié : 9 programmés, 0 erreur. Pour le run du 27/12 : TikTok 12h déjà pris (74) → créer 2 vidéos (v26, v28 en stock) pour 18h et 21h ; Insta 12h/21h libres ; YT déjà programmé (72) ; V31 : vérifier la source Kassiano 2023 avant la voix.
 
