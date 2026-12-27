@@ -15,7 +15,7 @@
       exos: function (n) { return n + (n > 1 ? " exercices" : " exercice"); },
       jours: function (n) { return n + (n > 1 ? " séances par semaine" : " séance par semaine"); },
       reste: function (n) { return "et " + n + (n > 1 ? " autres" : " autre"); },
-      copie: "Copié. Ouvre RepFix, puis « J’ai reçu un code ».",
+      copie: "Copié. Ouvre RepFix : en bas de l’Accueil, « J’ai reçu un lien ou un code ».",
       copieKo: "La copie est bloquée ici. Ouvre ce lien dans Safari.",
       lienCopie: "Lien copié. Colle-le dans Safari."
     },
@@ -26,7 +26,7 @@
       exos: function (n) { return n + (n > 1 ? " exercises" : " exercise"); },
       jours: function (n) { return n + (n > 1 ? " workouts a week" : " workout a week"); },
       reste: function (n) { return "and " + n + " more"; },
-      copie: "Copied. Open RepFix, then tap “I got a code”.",
+      copie: "Copied. Open RepFix: at the bottom of Home, “I received a link or a code”.",
       copieKo: "Copying is blocked here. Open this link in Safari.",
       lienCopie: "Link copied. Paste it in Safari."
     }
@@ -60,8 +60,13 @@
     };
   }
 
+  var attente = 0;
+  function cacheAide() { clearTimeout(attente); $("rien").hidden = true; }
+
   function affiche() {
     var x = lire();
+    cacheAide();
+    $("etat").hidden = true;
     $("ok").hidden = !x.ok;
     $("ko").hidden = x.ok;
     if (!x.ok) return;
@@ -111,9 +116,13 @@
   $("dansappli").hidden = !(ios && dansAppli);
 
   $("ouvrir").addEventListener("click", function () {
-    // Si l'appli s'ouvre, la page passe derrière. Sinon, on dit quoi faire.
-    setTimeout(function () { if (!document.hidden) { $("rien").hidden = false; } }, 1800);
+    // Safari demande d'abord la permission d'ouvrir RepFix : on laisse le temps de répondre.
+    // Si l'appli s'ouvre, la page passe derrière et l'aide ne s'affiche pas.
+    cacheAide();
+    attente = setTimeout(function () { if (!document.hidden) { $("rien").hidden = false; } }, 5000);
   });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) cacheAide(); });
+  window.addEventListener("pagehide", cacheAide);
   $("copier").addEventListener("click", function () { copier(code, t.copie); });
   $("copierlien").addEventListener("click", function () { copier(location.href, t.lienCopie); });
   window.addEventListener("hashchange", affiche);
