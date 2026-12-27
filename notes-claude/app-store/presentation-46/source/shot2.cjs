@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();for(const [f,w,h] of [['header',3840,1646],['search-fr',3840,2560],['search-en',3840,2560]]){const p=await b.newPage({viewport:{width:w,height:h}});await p.goto('file:///tmp/ps/'+f+'.html');await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:'/tmp/ps/out/'+f+'.png'});await p.close()}await b.close()})()

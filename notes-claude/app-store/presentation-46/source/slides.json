@@ -1,0 +1,182 @@
+{
+ "fr": [
+  {
+   "ui": "a",
+   "h": [
+    "Ton coach",
+    "adapte ton",
+    "<b>programme</b>"
+   ],
+   "s": "Écris-lui, il s'occupe du reste.",
+   "fig": "curl",
+   "fx": "left:760px;top:1980px;width:760px"
+  },
+  {
+   "ui": "b",
+   "h": [
+    "Filme ta série,",
+    "corrige ta",
+    "<b>technique</b>"
+   ],
+   "s": "Ce qui est bien, ce qu'il faut changer, et comment."
+  },
+  {
+   "ui": "f",
+   "h": [
+    "Muscle-toi",
+    "à la <b>maison</b>"
+   ],
+   "s": "Même sans matériel.",
+   "fig": "push2",
+   "fx": "left:-20px;top:2110px;width:1290px"
+  },
+  {
+   "ui": "c",
+   "h": [
+    "Un programme",
+    "<b>fait pour toi</b>"
+   ],
+   "s": "Salle, maison ou les deux."
+  },
+  {
+   "ui": "e",
+   "h": [
+    "Les exercices",
+    "<b>en 3D</b>"
+   ],
+   "s": "Tourne autour et vois le muscle qui travaille."
+  },
+  {
+   "ui": "d",
+   "h": [
+    "Une séance",
+    "<b>guidée</b>"
+   ],
+   "s": "Série par série, avec ton temps de repos."
+  },
+  {
+   "ui": "g",
+   "h": [
+    "Tes calories",
+    "en une <b>photo</b>"
+   ],
+   "s": "Prends ton assiette, l'appli estime le reste."
+  },
+  {
+   "ui": "h",
+   "h": [
+    "Tes progrès,",
+    "<b>chiffrés</b>"
+   ],
+   "s": "Charges, records, poids, mensurations."
+  },
+  {
+   "ui": "i",
+   "h": [
+    "Entraîne-toi",
+    "<b>à deux</b>"
+   ],
+   "s": "Même séance, chacun son iPhone.",
+   "fig": "press",
+   "fx": "left:800px;top:1960px;width:640px"
+  },
+  {
+   "ui": "j",
+   "h": [
+    "Tes séries",
+    "<b>au poignet</b>"
+   ],
+   "s": "Sur ton Apple Watch."
+  }
+ ],
+ "en": [
+  {
+   "ui": "a",
+   "h": [
+    "A coach that",
+    "adapts your",
+    "<b>workout plan</b>"
+   ],
+   "s": "Just text it. It does the rest.",
+   "fig": "curl",
+   "fx": "left:760px;top:1980px;width:760px"
+  },
+  {
+   "ui": "b",
+   "h": [
+    "Film your set,",
+    "fix your",
+    "<b>form</b>"
+   ],
+   "s": "What's good, what to change, and how."
+  },
+  {
+   "ui": "f",
+   "h": [
+    "Build muscle",
+    "<b>at home</b>"
+   ],
+   "s": "Even with no equipment.",
+   "fig": "push2",
+   "fx": "left:-20px;top:2110px;width:1290px"
+  },
+  {
+   "ui": "c",
+   "h": [
+    "A plan built",
+    "<b>for you</b>"
+   ],
+   "s": "Gym, home, or both."
+  },
+  {
+   "ui": "e",
+   "h": [
+    "Exercises",
+    "<b>in 3D</b>"
+   ],
+   "s": "Spin around and see the muscle at work."
+  },
+  {
+   "ui": "d",
+   "h": [
+    "Guided",
+    "<b>workouts</b>"
+   ],
+   "s": "Set by set, with your rest timer."
+  },
+  {
+   "ui": "g",
+   "h": [
+    "Calories from",
+    "<b>one photo</b>"
+   ],
+   "s": "Snap your plate, the app estimates the rest."
+  },
+  {
+   "ui": "h",
+   "h": [
+    "Your progress,",
+    "<b>in numbers</b>"
+   ],
+   "s": "Weights, records, body measurements."
+  },
+  {
+   "ui": "i",
+   "h": [
+    "Train",
+    "<b>together</b>"
+   ],
+   "s": "Same workout, each on your own iPhone.",
+   "fig": "press",
+   "fx": "left:800px;top:1960px;width:640px"
+  },
+  {
+   "ui": "j",
+   "h": [
+    "Your sets",
+    "<b>on your wrist</b>"
+   ],
+   "s": "On your Apple Watch."
+  }
+ ]
+}
