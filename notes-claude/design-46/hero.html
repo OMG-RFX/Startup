@@ -1,0 +1,24 @@
+<body style="margin:0;background:transparent"><canvas id=c style="width:1000px;height:1000px;display:block"></canvas>
+<script type=module>
+import * as THREE from 'three'
+import {ExercisePlayer} from './src/player'
+const cat=await (await fetch('/catalog.json')).json()
+const p=window.p=new ExercisePlayer(document.getElementById('c'),{data:'/',accent:0xB6FF3B,background:null})
+p.renderer.setPixelRatio(2);p.renderer.toneMapping=THREE.ACESFilmicToneMapping;p.renderer.toneMappingExposure=1.05
+p.scene.children.filter(o=>o.isLight).forEach(o=>p.scene.remove(o))
+const L=(c,i,x,y,z)=>{const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);p.scene.add(l);return l}
+p.scene.add(new THREE.HemisphereLight(0xdfe6ff,0x101014,.55))
+const rig=[L(0xffffff,3.1,0,0,0),L(0xB6FF3B,4.2,0,0,0),L(0xcfe0ff,1.6,0,0,0),L(0xffffff,.5,0,0,0)]
+window.go=async(id,o={})=>{const e=cat.find(x=>x.id==id);await p.load(id,o.sex||'male',e.muscles.map(m=>o.all?1:m.share));p.pause();p.controls.autoRotate=false;
+ const fov=o.fov||22;const h=p.home;p.camera.fov=fov;p.camera.updateProjectionMatrix();
+ const s=new THREE.Spherical().setFromVector3(h.from);s.theta+=(o.az||0)*Math.PI/180;s.phi-=(o.el||0)*Math.PI/180;
+ const f=new THREE.Vector3().setFromSpherical(s);const d=h.distance*Math.tan(3*Math.PI/180)/Math.tan(fov/2*Math.PI/180)*(o.z||1.12);
+ const t=h.target.clone();if(o.dy)t.y+=o.dy;p.camera.position.copy(t).addScaledVector(f,d);p.camera.lookAt(t);p.controls.target.copy(t);
+ const R=new THREE.Vector3(0,1,0).cross(f).normalize(),U=new THREE.Vector3(0,1,0);
+ const put=(l,r,u,k)=>l.position.copy(R).multiplyScalar(r).addScaledVector(U,u).addScaledVector(f,k);
+ put(rig[0],-2.2,3.2,2.2);put(rig[1],3,1.2,-2.6);put(rig[2],-3,1.4,-2.4);put(rig[3],1.5,-1,2);
+ p.loaded.group.traverse(m=>{if(m.isMesh&&m.material.isMeshBasicMaterial&&o.noshadow!==false)m.visible=false});
+ return p.frames}
+window.shot=f=>{p.seek(f);p.renderer.render(p.scene,p.camera);return document.getElementById('c').toDataURL('image/png')}
+window.ready=1
+</script>
