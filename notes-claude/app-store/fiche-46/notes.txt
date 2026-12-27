@@ -1,0 +1,32 @@
+RepFix is a strength-training coach (gym or home). No account or sign-in is needed: tap "Start for free" and answer the questionnaire (about 2 min). A weekly program is created.
+
+HOW TO TEST
+1. Home > today's session > Start. Tick sets; the rest timer starts automatically.
+2. Video analysis: Analysis tab > film or pick a short side-view video of a squat or push-up. Rep counting and skeleton analysis run on the device (Apple Vision).
+3. Home equipment scan: Profile > questionnaire > "Where do you train?" > At home > photograph the room.
+4. Apple Watch (optional): start a session on the iPhone; the Watch shows the exercise, set and rest timer.
+5. Home > "Train together": two nearby iPhones talk directly (Wi-Fi/Bluetooth, no server), or SharePlay during a FaceTime call. Both need a second device; without one, the session runs solo.
+
+FREE VS SUBSCRIPTION
+Free: questionnaire, full program, guided sessions, Health sync, Watch, 3 on-device video analyses in total. Without a subscription or a pack, the app never calls the online AI.
+Subscription (StoreKit 2, one group): Essential (monthly or yearly), Premium (monthly), Max (monthly). Same features; only monthly AI amounts differ: 1, 2 or 4 AI video reviews and 15, 30 or 60 coach messages.
+Premium has a discounted first month (introductory offer). It is revealed with a scratch card: every eligible user gets the same offer and price. It is not a game of chance.
+Consumable packs add AI credits (2 credits = 1 AI video review) or coach messages. Gems and themes only change the look.
+Paywall: Home > "Premium", or Profile > Settings > Subscription > "Upgrade to Premium". Restore and cancel are on that Subscription screen. Packs: Home > "Shop & Avatar" > "Packs".
+Sandbox purchases work: our server verifies the signed transaction and keeps an AI budget for App Review.
+
+ONLINE AI
+Coach chat, AI video review and meal/equipment photos call our relay server (Cloudflare), which forwards the request to Anthropic (Claude). Before the first use, a consent screen names Anthropic and lists what is sent: messages, relevant training and health data and, only for those features, photos and a few still frames of the exercise video. Never whole videos, Apple Account or e-mail. Nothing is sent before consent. To withdraw it: Profile > Settings > Online AI, turn off "I agree to send this data to Anthropic". We keep no messages or images, and Anthropic does not train on them. AI answers are labelled as AI. Body photo review is for adults (18+) only.
+
+HEALTH (HealthKit, optional)
+Reads body measurements, workouts, heart rate, sleep, steps, energy, nutrition and water, to adapt loads, calories and recovery. Writes weight, body fat, waist, water, workouts and active energy. Never used for advertising or sold; sent to the AI only with the consent above.
+
+MEDICAL
+General training guidance, not medical advice (stated in the app). Tips cite their sources ("Why?"). Pain reports stop the exercise and tell the user to see a health professional.
+
+REFERRAL
+Profile > Referral shows a personal code. The friend's discount is an Apple offer code redeemed in Apple's sheet; custom codes will be created after approval, so it cannot be tested yet. The referrer gets 8 coach messages after the friend's second payment, verified with Apple's signed transactions.
+
+DATA
+No ads, no tracking, no data sold. Delete everything: Profile > Settings > "Delete all my data". Privacy: https://omg-rfx.github.io/Startup/repfix/privacy-app.html
+Support: https://omg-rfx.github.io/Startup/repfix/support.html
