@@ -9,7 +9,8 @@
 
   var T = {
     fr: {
-      sortes: { seance: "Une séance", programme: "Un programme", defi: "Un défi", invitation: "Une invitation" },
+      sortes: { seance: "Une séance", programme: "Un programme", defi: "Un défi", invitation: "Une invitation",
+        profil: "Un profil", record: "Un record", resultat: "Un résultat" },
       de: function (n) { return n ? n + " t’envoie" : "On t’envoie"; },
       exos: function (n) { return n + (n > 1 ? " exercices" : " exercice"); },
       jours: function (n) { return n + (n > 1 ? " séances par semaine" : " séance par semaine"); },
@@ -19,7 +20,8 @@
       lienCopie: "Lien copié. Colle-le dans Safari."
     },
     en: {
-      sortes: { seance: "A workout", programme: "A program", defi: "A challenge", invitation: "An invitation" },
+      sortes: { seance: "A workout", programme: "A program", defi: "A challenge", invitation: "An invitation",
+        profil: "A profile", record: "A record", resultat: "A result" },
       de: function (n) { return n ? n + " sent you" : "Someone sent you"; },
       exos: function (n) { return n + (n > 1 ? " exercises" : " exercise"); },
       jours: function (n) { return n + (n > 1 ? " workouts a week" : " workout a week"); },
@@ -29,7 +31,7 @@
       lienCopie: "Link copied. Paste it in Safari."
     }
   };
-  var FIG = { seance: "seance", programme: "programme", defi: "defi", invitation: "defi" };
+  var FIG = { seance: "seance", programme: "programme", defi: "defi", invitation: "defi", profil: "seance", record: "programme", resultat: "programme" };
   var lang = document.documentElement.lang === "en" ? "en" : "fr";
   var t = T[lang];
   var $ = function (id) { return document.getElementById(id); };
