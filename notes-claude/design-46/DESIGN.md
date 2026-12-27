@@ -29,13 +29,22 @@ Images de référence : `maquettes-12-ecrans.jpg` et `01-…jpg` à `12-…jpg`.
 3. Matériel à la maison : images des objets réels, liste complète qui défile.
 4. Muscles, douleurs : grilles avec `images/zone-*.png` et `images/douleur-*.png`.
 5. Construction de la semaine : les lignes cochées sont les VRAIES réponses et les vraies étapes du calcul. Pas de faux pourcentage, pas de faux compteur d'utilisateurs, pas d'attente inventée.
-6. Engagement : appui long, le vert monte sous le doigt, haptique qui augmente, version simple si « Réduire les animations » est actif. Garder l'engagement actuel (signature) comme autre moyen pour VoiceOver.
+6. Engagement (pm, 27/12 21h49 : « mets l'empreinte digitale pour la signature ») : voir `08-engagement-empreinte.jpg`, dessin `images/empreinte.svg`. Appui de 1,5 s sur l'empreinte : les traits se remplissent en vert de bas en haut, haptique qui monte, doigt levé trop tôt = ça redescend. À la fin l'écran bascule en vert, « C'est signé. ». C'est un dessin : ne jamais appeler Touch ID ni Face ID, ne jamais laisser croire qu'une vraie empreinte est lue. Pas de symbole Apple `touchid`. VoiceOver et « Réduire les animations » : bouton « Signer » simple. L'engagement déjà signé par un utilisateur est gardé.
 7. Accueil : semaine en 7 cases, séance du jour avec la figure du premier exercice, Démarrer, champ coach, filmer, repas.
 8. Séance guidée : exercice en 3D en grand, un seul gros chiffre, un seul gros bouton.
 9. Progrès : corps face et dos, muscles travaillés cette semaine éclairés selon les séries, puis barres.
 10. Abonnements : trois cartes, prix et quantités lisibles, « puis 16,99 € » à côté du premier mois, Restaurer, conditions et confidentialité visibles. Prix lus dans StoreKit, jamais écrits en dur. Pas de roue, pas de prix barré, pas de compte à rebours.
 11. Pubs Premium : voir `PUBS-PREMIUM.md` et `pubs-premium.jpg`.
-12. Toutes les autres pages (programme, analyse, repas, profil, boutique, entre amis, réglages, fiches) passent aux mêmes composants. Une page = un sujet, l'action principale visible sans défiler.
+12. Pages maquettées une par une (pm, 27/12 21h49 : « inspire-toi des vidéos et améliore toute l'appli ») : `13-programme` à `22-boutique`, planche `maquettes-10-autres-pages.jpg`. Mêmes fonctions qu'aujourd'hui : si une page actuelle a un bouton absent de la maquette, il reste, rangé plus bas ou dans un menu. Si la maquette montre un élément que l'appli n'a pas, ne pas l'inventer, me le signaler.
+13. Visite avant le questionnaire : 3 écrans au plus, un vrai écran de l'appli dans chacun (programme, technique corrigée, à la maison), petits points, « Passer » toujours visible. Pas de chiffre d'utilisateurs. Si l'appli a déjà une présentation, la remplacer.
+14. Toutes les autres pages (programme, analyse, repas, profil, boutique, entre amis, réglages, fiches) passent aux mêmes composants. Une page = un sujet, l'action principale visible sans défiler.
+
+## Mouvement (ce qui fait la finition dans les vidéos de pm)
+- Question suivante : l'ancienne glisse et s'efface à gauche, la nouvelle arrive de droite, 0,35 s, la barre avance en même temps.
+- Choix touché : la carte s'éclaircit sous le doigt puis devient crème, léger choc haptique. Le bouton du bas passe de gris à vert.
+- Listes : les lignes apparaissent l'une après l'autre, 40 ms d'écart, une seule fois.
+- Chiffres clés : ils défilent jusqu'à la valeur en 0,6 s. Barres et muscles se remplissent avec eux.
+- Rien ne bouge en boucle, rien ne retarde un appui. « Réduire les animations » : simple fondu.
 
 ## Modèles Process à regarder pour la mécanique (jamais l'habillage)
 `process-onboarding-data` (réglette), `process-program-creation` (construction), `v2-onboarding-hold` (appui long), `v2-flow-body` (corps qui tourne et liste liée), `process-program-calendar` (semaine), `process-streak-page` (série de jours), `v2-flow-connect` (demande Apple Santé), `moneymaker-notification-ask` (demande de notifications).
