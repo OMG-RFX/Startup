@@ -20,8 +20,8 @@ h1{font:800 2.35rem/1.05 Archivo,sans-serif;letter-spacing:-.025em;overflow-wrap
 .g{background:#30333e;color:#f2f1ec;margin-top:10px;min-height:52px;font-size:1rem}
 h2{font:800 1.25rem/1.15 Archivo,sans-serif;letter-spacing:-.015em;margin-top:28px}
 .pas{padding:4px 18px;list-style:none;counter-reset:n;margin-top:12px}
-.pas li{counter-increment:n;display:flex;gap:14px;padding:14px 0;border-top:1px solid #ffffff12}
-.pas li:first-child{border-top:0}
+.pas li{counter-increment:n;display:flex;gap:14px;padding:14px 0}
+.pas li:not([hidden])~li{border-top:1px solid #ffffff12}
 .pas li:before{content:counter(n);font:800 1.15rem/1.3 Archivo,sans-serif;width:16px;flex:none}
 .pas a{color:inherit;font-weight:650}
 .note{padding:15px 18px;font-size:1rem}
