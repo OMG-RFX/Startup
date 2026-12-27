@@ -37,7 +37,9 @@ Images de référence : `maquettes-12-ecrans.jpg` et `01-…jpg` à `12-…jpg`.
 11. Pubs Premium : voir `PUBS-PREMIUM.md` et `pubs-premium.jpg`.
 12. Pages maquettées une par une (pm, 27/12 21h49 : « inspire-toi des vidéos et améliore toute l'appli ») : `13-programme` à `22-boutique`, planche `maquettes-10-autres-pages.jpg`. Mêmes fonctions qu'aujourd'hui : si une page actuelle a un bouton absent de la maquette, il reste, rangé plus bas ou dans un menu. Si la maquette montre un élément que l'appli n'a pas, ne pas l'inventer, me le signaler.
 13. Visite avant le questionnaire : 3 écrans au plus, un vrai écran de l'appli dans chacun (programme, technique corrigée, à la maison), petits points, « Passer » toujours visible. Pas de chiffre d'utilisateurs. Si l'appli a déjà une présentation, la remplacer.
-14. Toutes les autres pages (programme, analyse, repas, profil, boutique, entre amis, réglages, fiches) passent aux mêmes composants. Une page = un sujet, l'action principale visible sans défiler.
+14. Prise de masse et sèche programmées : `OBJECTIF-DATE.md`, `objectif-date.jpg`.
+15. Salle et saisie : `SALLE-ET-SAISIE.md`, `salle.jpg`. Ces règles valent pour toute l'appli.
+16. Toutes les autres pages (programme, analyse, repas, profil, boutique, entre amis, réglages, fiches) passent aux mêmes composants. Une page = un sujet, l'action principale visible sans défiler.
 
 ## Mouvement (ce qui fait la finition dans les vidéos de pm)
 - Question suivante : l'ancienne glisse et s'efface à gauche, la nouvelle arrive de droite, 0,35 s, la barre avance en même temps.
