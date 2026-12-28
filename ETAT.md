@@ -5,6 +5,8 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 28/12/2026 14h35 : Cloud : FAIT, 3 outils d'effets sonores du TikTok de pm (Openverse, Real SFX, Earshot) copiés dans `outils/` et testés dans le cloud (Earshot + Real SFX OK ; Openverse bloqué par le réseau cloud en attendant l'accord de pm). Mode d'emploi : `notes-claude/outils-github.md` point 4.
+- 28/12/2026 14h20 : Cloud : FAIT, 3 liens X de pm étudiés : Cinetic Studio (motion design, testé dans le cloud) et Liquid Glass UI (verre liquide web) copiés dans `outils/` (MIT) ; le 3e lien est un article marketing (pas un dépôt), méthode résumée. Mode d'emploi : `notes-claude/outils-github.md`.
 - 28/12/2026 08h15 : Cloud : routine du matin du 28/12. RepFix 8 posts (3 NOUVELLES vidéos 3D 78-80, 3 formats jamais testés ; TikTok 79 12h, 78 18h, 80 21h ; Insta 75 12h30, 79 16h, 78 19h30, 80 21h ; YT 79 22h30). OMG 10 posts (TikTok reposts 05, 02, 01, 16, 15 ; Insta 26, 28, 18, 05 ; YT 12 22h35). Vérifié Buffer : 18 « scheduled », 0 nouvelle erreur.
 - 27/12/2026 22h33 : Cloud : FAIT (oui de pm) : page `repfix/s/` (FR) et `repfix/s/en/` (EN) mise en ligne : elle ouvre les séances, programmes, défis et invitations partagés depuis l'appli (build 46). Ne pas la renommer, l'appli pointe dessus. Le jour de la sortie : `EN_VENTE = true` dans `repfix/s/partage.js`.
 - 27/12/2026 09h30 : Cloud : routine du matin du 27/12. RepFix 9 posts (3 NOUVELLES vidéos 3D 75-77 ; TikTok 74 12h, 77 15h, 75 18h, 76 21h30 ; Insta 77 13h, 73 16h, 74 19h30, 76 21h ; YT 72 22h15). OMG 5 posts (Insta 15, 07, 10, 11 ; YT 25 22h20) : 0 TikTok OMG (toutes reposts dans la semaine, rien de neuf de Jean). Vérifié Buffer : tout « scheduled », 0 nouvelle erreur.
