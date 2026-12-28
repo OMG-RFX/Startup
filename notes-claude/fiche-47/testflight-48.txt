@@ -6,7 +6,6 @@ Nouveau dans ce build :
 3. Partage une séance que tu viens de finir, puis une ancienne depuis l'historique. Ton ami voit la séance et ton profil.
 4. Ton profil : pseudo, records, poids. Choisis exercice par exercice ce qui est public ou privé, puis vérifie ce que ton ami voit.
 5. Calories : si ton appli de repas envoie les protéines à Santé, elles arrivent toutes seules, même en retard.
-
 6. Analyse vidéo : la phrase sous chaque point à corriger dit bien le défaut, sans se contredire.
 
 À essayer aussi :
@@ -27,7 +26,6 @@ New in this build:
 3. Share a workout you have just finished, then an old one from your history. Your friend sees the workout and your profile.
 4. Your profile: nickname, records, weights. Choose what is public or private for each exercise, then check what your friend sees.
 5. Calories: if your food app sends protein to Health, it now arrives by itself, even late.
-
 6. Video review: the line under each fix now states the actual mistake, with no contradiction.
 
 Please also try:
