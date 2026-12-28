@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 28/12/2026 23h45 : Cloud + grand Mac : **appli iPhone RepFix 1.0 (build 48) envoyée à la grande vérification Apple à 23h43** (14 éléments, publication manuelle, réponse sous 48 h environ). NE PAS toucher à la fiche App Store ni renommer les pages `repfix/aide.html`, `support.html`, `confidentialite-appli.html`, `privacy-app.html` pendant la vérification. Dans les vidéos : ne pas dire que l'appli est déjà disponible.
 - 27/12/2026 09h30 : Cloud : routine du matin du 27/12. RepFix 9 posts (3 NOUVELLES vidéos 3D 75-77 ; TikTok 74 12h, 77 15h, 75 18h, 76 21h30 ; Insta 77 13h, 73 16h, 74 19h30, 76 21h ; YT 72 22h15). OMG 5 posts (Insta 15, 07, 10, 11 ; YT 25 22h20) : 0 TikTok OMG (toutes reposts dans la semaine, rien de neuf de Jean). Vérifié Buffer : tout « scheduled », 0 nouvelle erreur.
 - 26/12/2026 16h00 : Cloud : reprise de l'après-midi (outil voix revenu à 15h45) : voix V26-V30, **vidéos 72-74 créées** et programmées (TikTok 72 18h, 73 21h ; Insta 72 21h ; le 27/12 : TikTok 74 12h, Insta 73 16h et 74 19h30, YT 72 22h15).
 - 26/12/2026 08h00 : Cloud : routine du matin du 26/12. **Outil voix ElevenLabs absent + stock vide → aucune vidéo RepFix créée, 0 TikTok RepFix** (règle : jamais sans voix). RepFix 2 posts (Insta 60 + YT 65 déjà programmé), OMG 8 posts (seulement 3 TikTok possibles sans repost dans la semaine).
