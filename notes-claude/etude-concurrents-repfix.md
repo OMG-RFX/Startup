@@ -106,3 +106,8 @@ Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/vir
 - **winterarc.ios** : « pose ton téléphone par terre et fais les pompes en rythme avec la vidéo » **71,9 k** (format interactif « fais-le avec moi », nouveau) ; « toi et ton pote + 1er janvier » **212,7 k / 9,2 k likes / 3 k partages** (appel social + date). → Le duo « ton pote » reste le moteur n°1 du partage.
 - **muscles.tips** : sujet tabou 336 k / 36 k likes ; « une traction ≠ 100 % de ton poids » 130 k ; format « idée reçue cassée + chiffre d'étude » dès la 1re phrase.
 - Idées reprises aujourd'hui : 1) idée reçue cassée dans la 1re phrase → 75 « Le cardio tue tes muscles ? FAUX. » ; 2) « toi et ton pote / tague » → 77 pecs 1 ou 2 fois par semaine. Idée pour demain : format interactif « pose ton téléphone, 10 squats avec moi » (script V33).
+
+## 28/12 (routine cloud)
+- **languedemuscu** (60-78 s) : « X est-il naturel ? » 15-282 k, « salle la plus dangereuse » 212-233 k, « différence entre les deux » 70 k, transformation 219 k. → Débat + question fermée = commentaires.
+- **muscles.tips** : sujet tabou 351 k ; leg extension 23,5 k ; « haltère plus lourd ≠ plus de travail » 10,9 k ; « arrêté l'entraînement, je repars de zéro ? » 8 k ; tendon 6,3 k. → Idée reçue cassée + chiffre d'étude ; la peur de « repartir de zéro » parle aux gens.
+- Idées reprises aujourd'hui : 1) format interactif « fais-le avec moi » (winterarc.ios 27/12) → 78 « 10 squats avec moi » ; 2) idée reçue cassée dès la 1re phrase + étude → 80 lourd/léger ; 3) question fermée en commentaire → 78 OUI/NON, 80 team lourd/léger. Pour demain : V36 « t'as arrêté pendant les fêtes, tu repars pas de zéro » (muscles.tips), V39 interactif ép.2 gainage.
