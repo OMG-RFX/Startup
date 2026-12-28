@@ -56,6 +56,16 @@ Source : TikTok @0xloucash (« Claude est nul en effets sonores, voici 3 dépôt
 - **Earshot** (github.com/Leonxlnx/earshot, MIT, même auteur que Cinetic ; skills copiés dans `outils/earshot/`, commit 613c867). Installer : `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"` (PAS `pip install earshot`, c'est un autre projet). `earshot make "a fast whoosh transition" -o w.ogg` (922 sons rendus par code, libres de droits), `earshot build` pour composer un son, et l'écoute d'un fichier (description en mots + chiffres). Serveur MCP + plugin Claude Code dispo. Le skill `real-sound` d'Earshot fait aussi la bande-son complète d'un film (musique coupée sur la mesure, foley, mastering). Testé dans le cloud le 28/12 : whoosh et impact générés.
 - **Quand** : sur CHAQUE vidéo RepFix qu'on fabrique (pubs Cinetic comprises) : un son pour chaque action visible (whoosh sur les transitions, impact sur le texte qui tombe, pop sur les cartes), voix devant, musique ~7 dB dessous. Viser −14 LUFS, pic < −1 dBTP. Dire ce qui a été mesuré, jamais « ça sonne bien ».
 
+## 5. Article de Tobi « How to Make Claude Design Like a Real Studio » (pm, 28/12 15h26)
+
+- Source : https://x.com/tobiadonadon_/status/2124269680122638822. Il présente **Construct Design** (bibliothèque de 223 designs + un MCP), mais elle est réservée à sa communauté **payante** (clé personnelle) → **pas installée** (règle : outils gratuits). Si pm a une clé un jour : `claude mcp add --transport http construct-design "https://www.tobiadonadon.com/api/mcp?key=…"` (ne jamais écrire la clé dans ce dépôt public).
+- Ce qu'on garde, gratuit (à appliquer à chaque page web, écran d'appli ou visuel de pub) :
+  1. **Les 4 looks par défaut d'une IA** : « édition papier » (titre serif avec un mot en italique de couleur, petites étiquettes en police mono partout), « page de lancement » (fond noir, halo violet, capture penchée), « tableau de bord » (4 cartes de chiffres avec mini-courbes), « outil de dev sombre ». Si notre page a 3 traits de l'un d'eux → revenir à l'idée.
+  2. **Un seul geste signature** : une interaction qu'on raconterait à un pote (le fondu au scroll ou la carte qui se soulève au survol ne comptent pas).
+  3. **Test du logo** : mettre le logo d'un concurrent sur notre page ; si rien ne cloche, notre idée n'est pas sur la page.
+  4. Piège inverse : « pas générique » donne le portfolio de studio (fond blanc cassé, titre géant, numéros en mono, horloge). Viser **précis**, pas forcément minimal.
+- Pour RepFix : l'identité noir #0B0B0F + vert citron frôle le look « outil de dev sombre » → le geste signature et le test du logo sont d'autant plus importants (pubs, site, écrans App Store).
+
 ## Règle
 
-Avant de créer une vidéo RepFix (pub, lancement, démo) : regarder si Cinetic convient. Avant de refaire une page web avec un effet verre : Liquid Glass. Avant un plan marketing ou l'étude concurrents : la méthode du point 3. Pour le son de chaque vidéo : Openverse + Real SFX + Earshot (point 4).
+Avant de créer une vidéo RepFix (pub, lancement, démo) : regarder si Cinetic convient. Avant de refaire une page web avec un effet verre : Liquid Glass. Avant un plan marketing ou l'étude concurrents : la méthode du point 3. Pour tout design (page, écran, pub) : les 4 looks à éviter + geste signature + test du logo (point 5). Pour le son de chaque vidéo : Openverse + Real SFX + Earshot (point 4).
