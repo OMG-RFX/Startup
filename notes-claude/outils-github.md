@@ -45,6 +45,17 @@ Les deux dépôts sont sous licence **MIT** (usage commercial OK, garder le fich
   6. **Mesurer** : par action, le coût, les installs, les utilisateurs actifs, les payants. Nous : abacus + `?ct=` App Store ; Process propose PostHog (`aso_posthog_*`) si on veut le parcours dans l'appli.
   7. Tenir dans la durée : poster longtemps, pas une rafale.
 
+## 4. Effets sonores : Openverse + Real SFX + Earshot (TikTok envoyé par pm, 28/12 14h23)
+
+Source : TikTok @0xloucash (« Claude est nul en effets sonores, voici 3 dépôts »). Les 3 outils vont ensemble : **Openverse** trouve de vrais sons libres, **Real SFX** repère dans la vidéo chaque moment qui demande un son et le pose à la frame exacte, **Earshot** écoute / compare les sons (Claude ne peut pas entendre) et en fabrique un par code si rien ne colle. Tous gratuits, **aucune clé API**.
+
+- **Openverse** (openverse.org, API publique sans compte, 5 M+ de sons sous licence libre). Script : `outils/openverse/openverse.py` (repris du skill MIT santiagobarrient-sketch/efectos-de-sonido, en espagnol : `buscar "whoosh" --licencia cc0`, `bajar ID --tipo whoosh`, `creditos`). La bibliothèque va dans `SFX_BIBLIOTECA` (par défaut `~/Documents/Sonidos SFX/openverse`) avec un `catalog.json` que Real SFX lit.
+  - Licences : **CC0 / domaine public par défaut**. CC BY seulement si on met le crédit dans la légende. Jamais NC (non commercial) ni ND : nos pubs sont commerciales.
+  - Cloud : api.openverse.org est **bloqué par le réseau** tant que pm ne l'a pas autorisé (carte envoyée le 28/12). Sur les Mac, ça passe.
+- **Real SFX** (github.com/Clipwing/skills, scripts MIT, sons uisfx CC0 ; copie `outils/real-sfx/`, commit edbefcb). `python scripts/setup.py check`, puis `look.py FILM.mp4`, `find_moments.py` / `suggest_cues.py` (ou `from_cues.py` si on a la liste des moments), `mix.py --voice-safe` (on garde la voix Hugo), `verify.py`, `critique.py`. Rend un nouveau MP4 + une piste WAV des effets + un rapport. Sans bibliothèque : seulement 78 sons d'interface (uisfx). Ajouter la bibliothèque Openverse dans `config.json` → `libraries`, puis `build_index.py`. Testé dans le cloud le 28/12 : OK (ffmpeg, node, uisfx).
+- **Earshot** (github.com/Leonxlnx/earshot, MIT, même auteur que Cinetic ; skills copiés dans `outils/earshot/`, commit 613c867). Installer : `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"` (PAS `pip install earshot`, c'est un autre projet). `earshot make "a fast whoosh transition" -o w.ogg` (922 sons rendus par code, libres de droits), `earshot build` pour composer un son, et l'écoute d'un fichier (description en mots + chiffres). Serveur MCP + plugin Claude Code dispo. Le skill `real-sound` d'Earshot fait aussi la bande-son complète d'un film (musique coupée sur la mesure, foley, mastering). Testé dans le cloud le 28/12 : whoosh et impact générés.
+- **Quand** : sur CHAQUE vidéo RepFix qu'on fabrique (pubs Cinetic comprises) : un son pour chaque action visible (whoosh sur les transitions, impact sur le texte qui tombe, pop sur les cartes), voix devant, musique ~7 dB dessous. Viser −14 LUFS, pic < −1 dBTP. Dire ce qui a été mesuré, jamais « ça sonne bien ».
+
 ## Règle
 
-Avant de créer une vidéo RepFix (pub, lancement, démo) : regarder si Cinetic convient. Avant de refaire une page web avec un effet verre : Liquid Glass. Avant un plan marketing ou l'étude concurrents : la méthode du point 3.
+Avant de créer une vidéo RepFix (pub, lancement, démo) : regarder si Cinetic convient. Avant de refaire une page web avec un effet verre : Liquid Glass. Avant un plan marketing ou l'étude concurrents : la méthode du point 3. Pour le son de chaque vidéo : Openverse + Real SFX + Earshot (point 4).
