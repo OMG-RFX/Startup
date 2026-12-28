@@ -44,3 +44,38 @@ La maison est l'atout principal (pm). Les tableaux disent « aucun échec », ma
 - 4 séries par muscle et par semaine au minimum, 10 et plus si possible, exercices opposés enchaînés pour diviser le temps à peu près par deux : Iversen 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
 - Douleur de genou à l'avant : renforcer hanche et quadriceps, https://www.aafp.org/pubs/afp/issues/2020/1001/p442.html
 - Reps en réserve : garder la source déjà citée dans l'appli.
+
+---
+
+# Relecture 2 (28/12, 9h45) : les 14 profils refaits
+
+Bien mieux : charges, fréquence cardiaque, matériel et versions suivent la personne. Il reste 8 règles, toujours générales, avec un test chacune.
+
+## Bloquant
+
+11. **Exercices au temps.** Gainage et équilibre restent à 30 s de la semaine 1 à la semaine 8, dans les 14 profils : aucune progression. Tenue réussie deux séances de suite → +5 s, jusqu'au haut de la fourchette, puis version plus dure (gainage latéral ; équilibre : yeux ouverts sans appui, puis tête qui tourne, puis yeux fermés à côté d'un mur). Tenue ratée → on garde ou −5 s. À vérifier aussi pour les curls isométriques et toute autre tenue. Le banc doit afficher le temps possible, fait et en réserve.
+
+12. **Barre impossible à charger.** Débutante en salle : développé couché barre à 17,5 kg ; 62 ans : 12,5 kg. Une barre de rack pèse 20 kg, parfois 15. Pour les gestes sous un rack ou un banc (couché, incliné, squat, militaire, hip thrust) : si la charge calculée est sous 20 kg, prendre haltères ou machine, puis proposer la barre quand 20 kg devient faisable dans la fourchette. Les 10 kg restent bons pour les petites barres prises au sol ou au support (curl, rowing, roumain). La fiche dit « barre comprise ».
+
+13. **Dos rond après 65 ans.** La débutante de 68 ans a « Crunch au sol » 3 séries par semaine. À 65 ans et plus, ou ostéoporose, ou fracture de fragilité déclarée : pas de crunch, sit-up, V-up, ni flexion répétée du dos. À la place : gainage, dead bug, bird dog, pont. Source en bas.
+
+14. **Textes qui ne collent pas.** « Équilibre sur une jambe » : trop dur « Moins de reps », trop facile « Ralentis la descente, pause en bas ». « Gainage » doit parler de secondes. Règle : un exercice au temps ne parle jamais de reps, de descente ni d'amplitude. Équilibre trop dur : une main sur le dossier d'une chaise calée contre le mur.
+
+## Important
+
+15. **Confirmé sans matériel : « Pompes sur les genoux » 4 séries.** Jamais de version débutant dans le programme de départ d'un intermédiaire ou d'un confirmé. Prendre une vraie variante (mains écartées, mains serrées, descente en 3 s, pause en bas, pompes archer) ; la version genoux ne vient que si le réglage montre moins de 5 reps.
+
+16. **Haltères cochés, mais sac à dos proposé.** Le profil 2 × 20 kg a « Développé au sol avec sac à dos » et « Roumain avec sac à dos » alors que les versions haltères existent. Ordre de préférence quand les deux existent : haltères, puis élastique, puis sac. Le sac ne passe devant que si l'haltère le plus lourd donne plus de 30 reps.
+
+17. **Épaule fragile.** « Extension triceps au-dessus de la tête » deux fois par semaine. Épaule cochée → extension à la poulie vers le bas, coudes au corps (à la maison : élastique vers le bas, ou kickback). Vérifier toute la liste des gestes bras au-dessus de la tête pour cette zone.
+
+18. **Ischios sans matériel à 68 ans : 1 série utile.** Il existe un exercice sûr : le pont fessier **talons éloignés des fesses, genoux ouverts à environ 90°**, deux jambes au sol. Dans l'étude, sur une jambe, passer de 135° à 90° de flexion fait monter l'activité des ischios de 23 % à 75 % du maximum. L'ajouter comme réglage du pont (« éloigne tes talons »), pour toute personne sans sac ni élastique. Si une crampe vient : rapprocher un peu les talons.
+
+## À regarder, sans bloquer
+- Semaine légère avec haltères limités : « Goblet squat 2 × 6 à 18 kg » alors que 32 reps sont possibles. Garder la charge habituelle et faire environ 60 % des reps habituelles.
+- Gros mouvements à la barre (squat, roumain, couché) chez l'intermédiaire : la réserve tombe à 0 sur la dernière série. Viser 1 à 2, jamais 0 sans pareur.
+- Fente statique pour le profil équilibre : consigne « une main sur le dossier » d'office.
+
+## Sources
+- Ostéoporose, éviter la flexion répétée ou forte du dos : consensus britannique 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091
+- Pont et angle du genou : Lehecka 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5534144
