@@ -2,7 +2,7 @@ RepFix is a strength-training coach for the gym or for home. No account, no sign
 
 START
 Get started > Continue or Skip > Start for free > answer the questions (about 2 min) > accept or refuse the online AI > Continue > "Are you in?": hold your finger or draw a signature > See my program > "Your welcome gift": Later > Home.
-"Hold your finger" is a simple long press on a drawing. It is not Touch ID and no biometric data is read.
+"Hold your finger" is a long press on a drawing, not Touch ID. No biometric data is read.
 
 HOW TO TEST
 1. Workout: Home > Start > "Set done"; the rest timer starts by itself. With voice: Home > Guided workout.
@@ -15,8 +15,8 @@ HOW TO TEST
 
 FREE VS PAID
 Free: questionnaire, full program, guided workouts, records, Health sync, Watch, 3 on-device video analyses in total. Without a subscription or a pack, the app never calls the online AI.
-Subscriptions (one group): Essential (monthly or yearly), Premium (monthly), Max (monthly). Same features; only the monthly online AI amounts differ: 1, 2 or 4 video reviews and 15, 30 or 60 coach messages. Path: Profile > Subscription. Restore, Terms and Privacy are on the same page.
-Premium has a discounted first month (introductory offer: 1 video review, 10 messages), shown as a welcome gift. Every eligible user gets the same offer and price; it is not a game of chance.
+Subscriptions (one group): Essential (monthly or yearly), Premium (monthly), Max (monthly). Same features; only the monthly online AI amounts differ: 1, 2 or 4 video reviews and 15, 30 or 60 coach messages. Path: Profile > Subscription. Restore, Terms and Privacy are there too.
+Premium has a discounted first month (introductory offer: 1 video review, 10 messages), shown as a welcome gift. Same offer and price for every eligible user; not a game of chance.
 Packs (consumable, no subscription needed): Profile > Video and message packs. 2 credits = 1 AI video review. Gems and themes only change the look: Home > Shop and avatar.
 Manage, cancel, refund: Profile > Settings.
 Sandbox purchases work: our server verifies the signed transaction and keeps an AI budget for App Review.
@@ -28,7 +28,7 @@ HEALTH (HealthKit, optional)
 Reads body measurements, workouts, heart rate, sleep, steps, energy, nutrition and water, to adapt loads, calories and recovery. Writes weight, body fat, waist, water, workouts and active energy. Never used for advertising or sold; sent to the AI only with the consent above.
 
 MEDICAL
-General training guidance, not medical advice (Profile > Settings > Health notice). Tips cite their sources ("Why?"). Pain reports stop the exercise and tell the user to see a health professional.
+Training guidance, not medical advice (Profile > Settings > Health notice). Tips cite sources ("Why?"). Pain reports stop the exercise and advise seeing a health professional.
 
 DATA
 No ads, no tracking, no data sold. Delete everything: Profile > Settings > Delete all my data.
