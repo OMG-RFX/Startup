@@ -148,3 +148,19 @@ Sur un iPhone en livres : lb, ft, mph.
 
 
 - `Liste des actions demandées (0 à 6).`
+
+## Ajout du 28/12, 1h45 : promesses de confidentialité fausses ou dépassées (BLOQUANT avant Apple)
+
+La page de confidentialité dit la vérité : avec l'IA en ligne, l'âge, le sexe, le poids, le programme, la forme, des images des vidéos et les photos partent à l'IA après accord. Aucun écran ne doit dire le contraire. Pour chaque texte : chercher s'il est encore affiché. Oui : le corriger. Non : le retirer du catalogue.
+
+1. « Pour tes calories et ton suivi. Tout reste sur ton iPhone. » (AFFICHÉ, question homme ou femme)
+   → « Pour tes calories et ton suivi. » / “For your calories and tracking.”
+2. « Une machine ou un coin de salle par photo. Tout reste sur ton iPhone, tu confirmes ensuite. »
+   → « Une machine ou un coin de salle par photo. Tu confirmes ensuite. » / “One machine or one gym corner per photo. You confirm afterwards.” (la photo peut partir à l'IA quand l'iPhone hésite)
+3. « Seulement si tu l'actives : tes phrases, et pour l'analyse vidéo 4 images réduites et ton squelette […] sans ton nom ni tes données de santé […] » : FAUX (jusqu'à 36 images, et le dossier contient poids, sommeil, douleurs).
+   → « Seulement si tu l'acceptes : ce que tu écris, un résumé de ton dossier (profil, mesures, séances, forme, douleurs) et les images de tes analyses sont envoyés à Anthropic (Claude) pour te répondre. RepFix n'en garde pas de copie. Désactivée, rien n'est envoyé à l'IA. »
+   / “Only if you agree: what you write, a summary of your profile (measurements, workouts, how you feel, pain) and the images from your analyses are sent to Anthropic (Claude) to answer you. RepFix keeps no copy. When it's off, nothing is sent to the AI.”
+4. Les versions « pas de serveur », « Le coach IA fonctionne sur ton téléphone » et « RepFix n'a pas de serveur » : fausses depuis le relais. Garder une seule phrase partout :
+   « Tes séances, mesures, photos et vidéos restent sur ton iPhone, sauf ce que tu acceptes d'envoyer à l'IA en ligne. Pas de compte, pas de pub d'autres sociétés, pas de pisteur. »
+5. « […] envoyées une fois (sans ton nom) puis effacées » (photos du corps) : elles partent deux fois (vérification) et « effacées » ne dépend pas de nous. Garder la version « RepFix n'en garde pas de copie », sans « une fois ».
+6. « Tes photos restent sur ton iPhone, elles ne sont jamais envoyées. » : seulement si l'IA en ligne est coupée ou refusée, et avant 18 ans.
