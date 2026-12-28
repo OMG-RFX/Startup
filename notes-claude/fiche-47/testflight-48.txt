@@ -1,0 +1,40 @@
+Build 48 : à installer par-dessus l'ancienne version. Tes séances, tes records et ton programme sont gardés.
+
+Nouveau dans ce build :
+1. Séance : sous chaque exercice, « La dernière fois » montre le poids et les reps de la même série, avec la date. C'est bien ce que tu avais fait ?
+2. Superset : en haut, touche l'autre exercice pour voir toutes ses séries, corriger une série validée par erreur, puis « Reprendre le superset ». Sans superset : touche « Exo 2 sur 6 » en haut pour aller sur n'importe quel exercice, ou balaie la page.
+3. Partage une séance que tu viens de finir, puis une ancienne depuis l'historique. Ton ami voit la séance et ton profil.
+4. Ton profil : pseudo, records, poids. Choisis exercice par exercice ce qui est public ou privé, puis vérifie ce que ton ami voit.
+5. Calories : si ton appli de repas envoie les protéines à Santé, elles arrivent toutes seules, même en retard.
+
+6. Analyse vidéo : la phrase sous chaque point à corriger dit bien le défaut, sans se contredire.
+
+À essayer aussi :
+7. Ouvre l'appli : ton programme et tes anciennes séances sont bien là ?
+8. Demande un changement au coach : « Remplace cet exercice », « Je veux 4 séances ».
+9. Filme une série de squat ou de pompes, ou choisis une vidéo.
+10. À deux iPhone côte à côte : en bas de l'Accueil, carte « Avec un ami ».
+11. Essaie d'acheter un pack ou un abonnement : sur TestFlight, rien n'est débité.
+
+Un souci ? Fais une capture d'écran, puis « Partager les commentaires bêta ».
+
+— English —
+Build 48: install it over the old one. Your workouts, records and program are kept.
+
+New in this build:
+1. Workout: under each exercise, "Last time" shows the weight and reps of the same set, with the date. Is it what you really did?
+2. Superset: at the top, tap the other exercise to see all its sets, fix a set you logged by mistake, then go back to the superset. Without a superset: tap "Exercise 2 of 6" at the top to go to any exercise, or swipe the page.
+3. Share a workout you have just finished, then an old one from your history. Your friend sees the workout and your profile.
+4. Your profile: nickname, records, weights. Choose what is public or private for each exercise, then check what your friend sees.
+5. Calories: if your food app sends protein to Health, it now arrives by itself, even late.
+
+6. Video review: the line under each fix now states the actual mistake, with no contradiction.
+
+Please also try:
+7. Open the app: are your program and old workouts still there?
+8. Ask the coach for a change: "Swap this exercise", "I want 4 sessions".
+9. Film a set of squats or push-ups, or choose a video.
+10. With two iPhones side by side: scroll down Home to the "With a friend" card.
+11. Try to buy a pack or a subscription: on TestFlight you are not charged.
+
+Something wrong? Take a screenshot, then "Share Beta Feedback".
