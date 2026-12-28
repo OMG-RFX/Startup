@@ -1,0 +1,30 @@
+{
+ "fr-FR": {
+  "name": "RepFix : Coach Musculation IA",
+  "sub": "Programme muscu salle & maison",
+  "kw": "fitness,entraînement,exercice,séance,haltère,abdos,pecs,prise,masse,sèche,poids,corps,cardio,carnet",
+  "promo": "Ton programme sur mesure, à la salle ou chez toi. Filme ta série : RepFix te dit ce qui est bien, ce qu'il faut corriger et comment. Gratuit pour commencer.",
+  "support": "https://omg-rfx.github.io/Startup/repfix/aide.html"
+ },
+ "fr-CA": {
+  "name": "RepFix : Coach Musculation IA",
+  "sub": "Programme muscu salle & maison",
+  "kw": "gym,entraînement,entraîneur,fitness,exercice,haltère,abdos,masse,poids,corps,cardio,force,carnet",
+  "promo": "Ton programme sur mesure, au gym ou chez toi. Filme ta série : RepFix te dit ce qui est bien, ce qu'il faut corriger et comment. Gratuit pour commencer.",
+  "support": "https://omg-rfx.github.io/Startup/repfix/aide.html"
+ },
+ "en-US": {
+  "name": "RepFix: AI Gym Workout Coach",
+  "sub": "Strength training & form check",
+  "kw": "home,planner,tracker,muscle,weight,lifting,log,bodybuilding,exercise,rep,counter,squat,dumbbell,bulk",
+  "promo": "Your custom program, at the gym or at home. Film your set: RepFix tells you what is good, what to fix and how. Free to start.",
+  "support": "https://omg-rfx.github.io/Startup/repfix/support.html"
+ },
+ "en-GB": {
+  "name": "RepFix: AI Gym Workout Coach",
+  "sub": "Strength training & form check",
+  "kw": "home,planner,tracker,muscle,weight,lifting,log,bodybuilding,exercise,plan,abs,bodyweight,dumbbell",
+  "promo": "Your custom programme, at the gym or at home. Film your set: RepFix tells you what is good, what to fix and how. Free to start.",
+  "support": "https://omg-rfx.github.io/Startup/repfix/support.html"
+ }
+}

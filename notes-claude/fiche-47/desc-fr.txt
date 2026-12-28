@@ -1,0 +1,47 @@
+RepFix crée ton programme de musculation et t'aide à bien faire chaque répétition, à la salle, chez toi ou les deux.
+
+UN PROGRAMME QUI TE RESSEMBLE
+• Un questionnaire comme chez un coach : ton objectif, ton niveau, tes jours, ta durée, ton matériel, ton sommeil, ton stress, tes zones à ménager.
+• À la salle : tu coches tes machines ou tu les prends en photo. Si une machine manque, RepFix propose l'équivalent.
+• À la maison : même sans matériel. Chaise, sac à dos, bouteilles d'eau… et un vrai programme, avec une échelle du plus facile au plus dur pour chaque exercice.
+• Des séances prudentes après une gêne (genou, épaule, dos, hanche, cheville), avec des signaux d'arrêt clairs.
+• Prise de masse puis sèche, ou l'inverse : tu donnes ta date, RepFix place les phases dans ton calendrier et te prévient quand ça change.
+• Une séance guidée pas à pas avec une voix : échauffement, compte des répétitions, repos, étirements.
+• Plus de 130 exercices à regarder en 3D, sous tous les angles (iOS 18 ou plus récent).
+
+L'ANALYSE DE TES SÉRIES EN VIDÉO
+• Filme ta série : RepFix compte tes répétitions et regarde ton amplitude, ton tempo, ta posture et ta symétrie.
+• En direct pendant la série, ou après, sur ta vidéo.
+• Le résultat est simple : ce qui est bien, ce qu'il faut corriger et comment.
+• L'analyse du squelette se fait sur ton iPhone. Pour l'avis IA, facultatif, quelques images de ta série sont envoyées à notre prestataire d'IA (Anthropic), seulement avec ton accord.
+
+UN COACH QUI EXPLIQUE
+• Pose ta question ou demande un changement : « Je veux passer à 4 séances », « Remplace cet exercice ».
+• Chaque conseil a sa raison et ses sources (bouton « Pourquoi ? »).
+• Des guides : surcharge progressive, entraînement près de l'échec, cardio, récupération.
+
+ENTRE AMIS
+• Envoie ta séance ou ton programme à un ami avec un simple lien. Il garde tes exercices, ou les adapte à son matériel.
+• Partage une séance finie avec ton profil : pseudo, records, charges. Tout est privé au départ, tu choisis exercice par exercice ce que ton ami voit.
+• Entraînez-vous ensemble, côte à côte ou à distance avec SharePlay pendant un appel FaceTime : chacun voit où en est l'autre, charges masquées si vous voulez.
+
+TON SUIVI
+• Carnet de séance, minuteur de repos, records, mensurations, calories adaptatives, badges.
+• Apple Watch, widgets et Apple Santé (facultatif).
+• Sauvegarde complète dans un fichier, pour tout retrouver sur un nouvel iPhone.
+
+GRATUIT OU ABONNEMENT
+Gratuit et sans compte : le programme, le carnet, la séance guidée avec voix, les exercices en 3D, les guides et 3 analyses vidéo sur l'iPhone.
+
+L'abonnement ajoute le coach adaptatif (charges et répétitions ajustées à chaque séance, semaine qui suit ton agenda), l'analyse de technique illimitée sur l'iPhone, le coach IA, les avis vidéo IA et la séance express. Les trois formules ont les mêmes fonctions, seules les quantités par mois changent :
+• Essentiel (au mois ou à l'année) : 1 avis vidéo IA et 15 messages au coach
+• Premium : 2 avis vidéo IA et 30 messages (1 et 10 pendant le premier mois à prix réduit)
+• Max : 4 avis vidéo IA et 60 messages
+Des packs de crédits IA, sans abonnement, sont aussi disponibles.
+
+L'abonnement se renouvelle tout seul. Tu peux le résilier à tout moment dans les réglages de ton compte Apple, au moins 24 heures avant la fin de la période.
+
+RepFix ne remplace pas un avis médical. En cas de douleur, de malaise ou de problème de santé, consulte un médecin avant de commencer. L'IA peut se tromper : écoute ton corps.
+
+Conditions d'utilisation : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Confidentialité : https://omg-rfx.github.io/Startup/repfix/confidentialite-appli.html

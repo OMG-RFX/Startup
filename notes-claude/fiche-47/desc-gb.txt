@@ -1,0 +1,47 @@
+RepFix builds your strength training programme and helps you get every rep right, at the gym, at home or both.
+
+A PROGRAMME THAT FITS YOU
+• A questionnaire like a coach's intake: your goal, level, days, session length, equipment, sleep, stress and areas to protect.
+• At the gym: tick your machines or take photos of them. If a machine is missing, RepFix suggests the equivalent.
+• At home: even with no equipment. A chair, a backpack, water bottles… and a real programme, with an easiest-to-hardest ladder for every exercise.
+• Careful sessions after discomfort (knee, shoulder, back, hip, ankle), with clear stop signals.
+• Bulk then cut, or the other way round: pick your date, RepFix plans the phases in your calendar and tells you when it is time to switch.
+• Step-by-step guided sessions with a voice: warm-up, rep counting, rest, stretches.
+• More than 130 exercises to view in 3D, from every angle (iOS 18 or later).
+
+VIDEO ANALYSIS OF YOUR SETS
+• Film your set: RepFix counts your reps and checks range of motion, tempo, posture and symmetry.
+• Live during the set, or afterwards on your video.
+• The result is simple: what is good, what to fix and how.
+• Skeleton analysis runs on your iPhone. For the optional AI review, a few still images of your set are sent to our AI provider (Anthropic), only with your consent.
+
+A COACH THAT EXPLAINS
+• Ask a question or request a change: "I want to train 4 days a week", "Swap this exercise".
+• Every tip comes with its reason and its sources ("Why?" button).
+• Guides: progressive overload, training close to failure, cardio, recovery.
+
+WITH FRIENDS
+• Send your session or programme to a friend with a simple link. They keep your exercises, or adapt them to their equipment.
+• Share a finished workout with your profile: nickname, records, weights. Everything starts private, and you choose what your friend sees, exercise by exercise.
+• Train together, side by side or remotely with SharePlay during a FaceTime call: each of you sees where the other is, with weights hidden if you prefer.
+
+YOUR TRACKING
+• Workout log, rest timer, records, body measurements, adaptive calories, badges.
+• Apple Watch, widgets and Apple Health (optional).
+• Full backup to a single file, to get everything back on a new iPhone.
+
+FREE OR SUBSCRIPTION
+Free, with no account: the programme, the log, voice-guided sessions, 3D exercises, the guides and 3 on-device video analyses.
+
+A subscription adds the adaptive coach (load and reps adjusted every session, a week that follows your calendar), unlimited on-device technique analysis, the AI coach, AI video reviews and express sessions. The three plans have the same features, only the monthly amounts change:
+• Essential (monthly or yearly): 1 AI video review and 15 coach messages
+• Premium: 2 AI video reviews and 30 messages (1 and 10 during the discounted first month)
+• Max: 4 AI video reviews and 60 messages
+AI credit packs are also available without a subscription.
+
+Subscriptions renew automatically. Cancel anytime in your Apple Account settings, at least 24 hours before the end of the period.
+
+RepFix is not medical advice. If you have pain, feel unwell or have a health condition, see a doctor before you start. AI can make mistakes: listen to your body.
+
+Terms of use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://omg-rfx.github.io/Startup/repfix/privacy-app.html
