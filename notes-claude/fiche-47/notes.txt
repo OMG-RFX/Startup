@@ -7,8 +7,8 @@ Get started > Continue or Skip > Start for free > answer the questions (about 2 
 HOW TO TEST
 1. Workout: Home > Start > "Set done"; the rest timer starts by itself. With voice: Home > Guided workout.
 2. Video analysis: Analysis tab > Choose a video (side view of a squat or push-up). Counting and skeleton run on the device (Apple Vision).
-3. Home equipment: Profile > Where I train > home equipment > Photograph my place.
-4. Two people: Home > scroll to "With a friend" > Train together > Find my friend, on two nearby iPhones (Wi-Fi/Bluetooth, no server), or SharePlay in a FaceTime call. It needs a second device.
+3. Home gear: Profile > Where I train > home equipment > Photograph my place.
+4. Two people: Home > scroll to "With a friend" > Train together > Find my friend, on two nearby iPhones (Wi-Fi/Bluetooth, no server), or SharePlay in a FaceTime call. Needs a second device.
 5. Share a planned workout: Home > "With a friend" > Share this workout with a friend. The link itself contains the workout.
 6. Share a finished workout: "Share with a friend" at the end of a workout, or Progress > Strength > Workout history > a workout > Share. It can carry a small profile (nickname, records): Home > "With a friend" > My profile, records and challenges > My shared profile. Records are private by default, shown exercise by exercise. Everything travels inside the link the user sends: no server, public directory, feed, search or free-text chat. Nicknames: 2 to 20 characters, no links. A friend can be removed ("Remove this friend").
 7. Apple Watch (optional): start a workout on the iPhone; the Watch shows the exercise, set and rest.
@@ -31,6 +31,6 @@ MEDICAL
 Training guidance, not medical advice (Profile > Settings > Health notice). Tips cite sources ("Why?"). Pain reports stop the exercise and advise seeing a health professional.
 
 DATA
-No ads, no tracking, no data sold. Delete everything: Profile > Settings > Delete all my data.
+No ads, no tracking, no data sold. Delete all: Profile > Settings > Delete all my data.
 Privacy: https://omg-rfx.github.io/Startup/repfix/privacy-app.html
 Support: https://omg-rfx.github.io/Startup/repfix/support.html
