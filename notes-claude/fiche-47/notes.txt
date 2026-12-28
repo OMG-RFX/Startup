@@ -1,16 +1,16 @@
-RepFix is a strength-training coach for the gym or for home. No account, no sign-in: nothing to enter to test the app.
+RepFix is a strength-training coach for the gym or for home. No account, no sign-in.
 
 START
 Get started > Continue or Skip > Start for free > answer the questions (about 2 min) > accept or refuse the online AI > Continue > "Are you in?": hold your finger or draw a signature > See my program > "Your welcome gift": Later > Home.
 "Hold your finger" is a simple long press on a drawing. It is not Touch ID and no biometric data is read.
 
 HOW TO TEST
-1. Workout: Home > Start > "Set done"; the rest timer starts by itself. "Exercise 1 of 9" or a swipe changes exercise. With voice: Home > Guided workout.
+1. Workout: Home > Start > "Set done"; the rest timer starts by itself. With voice: Home > Guided workout.
 2. Video analysis: Analysis tab > Choose a video (side view of a squat or push-up). Rep counting and skeleton run on the device (Apple Vision).
 3. Home equipment: Profile > Where I train > home equipment > Photograph my place.
 4. Two people: Home, scroll down to "With a friend" > Train together > Find my friend, on two nearby iPhones (Wi-Fi/Bluetooth, no server), or SharePlay in a FaceTime call. It needs a second device.
-5. Share a planned workout: Home, scroll down to "With a friend" > Share this workout with a friend. The link itself contains the workout; nothing is stored on a server.
-6. Share a finished workout: "Share with a friend" at the end of a workout, or Progress > Strength > Workout history > a workout > Share. It can carry a small profile (nickname, avatar, records): Home > "With a friend" > My profile, records and challenges > My shared profile. Records are private by default and shown one exercise at a time. Everything travels inside the link the user sends: no account, no server, no public directory or feed, no search, no free-text chat. Nicknames: 2 to 20 characters, no links. A friend can be removed at any time ("Remove this friend").
+5. Share a planned workout: Home > "With a friend" > Share this workout with a friend. The link itself contains the workout.
+6. Share a finished workout: "Share with a friend" at the end of a workout, or Progress > Strength > Workout history > a workout > Share. It can carry a small profile (nickname, records): Home > "With a friend" > My profile, records and challenges > My shared profile. Records are private by default, shown exercise by exercise. Everything travels inside the link the user sends: no server, public directory, feed, search or free-text chat. Nicknames: 2 to 20 characters, no links. A friend can be removed ("Remove this friend").
 7. Apple Watch (optional): start a workout on the iPhone; the Watch shows the exercise, set and rest.
 
 FREE VS PAID
