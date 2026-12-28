@@ -6,15 +6,15 @@ Get started > Continue or Skip > Start for free > answer the questions (about 2 
 
 HOW TO TEST
 1. Workout: Home > Start > "Set done"; the rest timer starts by itself. With voice: Home > Guided workout.
-2. Video analysis: Analysis tab > Choose a video (side view of a squat or push-up). Rep counting and skeleton run on the device (Apple Vision).
+2. Video analysis: Analysis tab > Choose a video (side view of a squat or push-up). Counting and skeleton run on the device (Apple Vision).
 3. Home equipment: Profile > Where I train > home equipment > Photograph my place.
-4. Two people: Home, scroll down to "With a friend" > Train together > Find my friend, on two nearby iPhones (Wi-Fi/Bluetooth, no server), or SharePlay in a FaceTime call. It needs a second device.
+4. Two people: Home > scroll to "With a friend" > Train together > Find my friend, on two nearby iPhones (Wi-Fi/Bluetooth, no server), or SharePlay in a FaceTime call. It needs a second device.
 5. Share a planned workout: Home > "With a friend" > Share this workout with a friend. The link itself contains the workout.
 6. Share a finished workout: "Share with a friend" at the end of a workout, or Progress > Strength > Workout history > a workout > Share. It can carry a small profile (nickname, records): Home > "With a friend" > My profile, records and challenges > My shared profile. Records are private by default, shown exercise by exercise. Everything travels inside the link the user sends: no server, public directory, feed, search or free-text chat. Nicknames: 2 to 20 characters, no links. A friend can be removed ("Remove this friend").
 7. Apple Watch (optional): start a workout on the iPhone; the Watch shows the exercise, set and rest.
 
 FREE VS PAID
-Free: questionnaire, full program, guided workouts, records, Health sync, Watch, 3 on-device video analyses in total. Without a subscription or a pack, the app never calls the online AI.
+Free: questionnaire, full program, guided workouts, records, Health sync, Watch, 3 on-device video analyses in total. Without a purchase, the app never calls the online AI.
 Subscriptions (one group): Essential (monthly or yearly), Premium (monthly), Max (monthly). Same features; only the monthly online AI amounts differ: 1, 2 or 4 video reviews and 15, 30 or 60 coach messages. Path: Profile > Subscription. Restore, Terms and Privacy are there too.
 Premium has a discounted first month (introductory offer: 1 video review, 10 messages), shown as a welcome gift. Same offer and price for every eligible user; not a game of chance.
 Packs (consumable, no subscription needed): Profile > Video and message packs. 2 credits = 1 AI video review. Gems and themes only change the look: Home > Shop and avatar.
@@ -22,7 +22,7 @@ Manage, cancel, refund: Profile > Settings.
 Sandbox purchases work: our server verifies the signed transaction and keeps an AI budget for App Review.
 
 ONLINE AI
-Coach chat, AI video review and meal, equipment or body photos go through our relay server (Cloudflare) to Anthropic (Claude). Before the first use, a consent screen names Anthropic and lists what is sent: messages, relevant training and health data and, only for those features, photos and a few still frames of the exercise video. Never whole videos, Apple Account or e-mail. Nothing is sent before consent. To withdraw it: Profile > Settings > Online AI. We keep no messages or images, and Anthropic does not train on them. AI answers are labelled as AI. Body photo review is for adults (18+) only.
+Coach chat, AI video review and meal, equipment or body photos go through our relay server (Cloudflare) to Anthropic (Claude). Before the first use, a consent screen names Anthropic and lists what is sent: messages, relevant training and health data and, only for those features, photos and a few still frames of the exercise video. Never whole videos, Apple Account or e-mail. Nothing is sent before consent. Withdraw: Profile > Settings > Online AI. We keep no messages or images, and Anthropic does not train on them. AI answers are labelled as AI. Body photo review is for adults (18+) only.
 
 HEALTH (HealthKit, optional)
 Reads body measurements, workouts, heart rate, sleep, steps, energy, nutrition and water, to adapt loads, calories and recovery. Writes weight, body fat, waist, water, workouts and active energy. Never used for advertising or sold; sent to the AI only with the consent above.
