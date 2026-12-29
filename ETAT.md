@@ -34,6 +34,8 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
+- [Cloud] 28/12 23h55 : version Android de RepFix (réécriture Kotlin, code dans /mnt/project-files/repfix-android/, jamais dans ce dépôt public). Ne pas toucher au projet iPhone.
+
 
 
 
