@@ -63,7 +63,7 @@ Test en cours : 2 pages « bientôt disponible » + liste d'attente.
 |---|---|---|---|---|
 | RepFix | @sport2fou45 | @conseil2sportif | Sport2fou | compte biztestn2 |
 | Oh My Glow | @girl70463 | @conseil2glowup | Oh2glowup | compte ohmyglowpub |
-| RepFix OFFICIEL FR | repfix.fr (à brancher sur ce Buffer) | repfix.fr | Repfix fr | compte repfixfr (connecteur Buffer_repfixfr) |
+| RepFix OFFICIEL FR | repfix.fr (6b328beeff36e1dda2148039) | repfixfr (6b328c0dff36e1dda2148264) | Repfix fr | compte repfixfr (connecteur Buffer_repfixfr) |
 | RepFix OFFICIEL US | repfix.us | repfixus | RepfixUS | compte repfixus (connecteur Buffer_Repfixus) |
 
 - TikTok : lien en bio non cliquable, pas de compte Business.
