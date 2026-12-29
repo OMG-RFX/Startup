@@ -111,3 +111,9 @@ Sources : https://virlo.ai/tiktok-ideas/fitness · https://www.opus.pro/blog/vir
 - **languedemuscu** (60-78 s) : « X est-il naturel ? » 15-282 k, « salle la plus dangereuse » 212-233 k, « différence entre les deux » 70 k, transformation 219 k. → Débat + question fermée = commentaires.
 - **muscles.tips** : sujet tabou 351 k ; leg extension 23,5 k ; « haltère plus lourd ≠ plus de travail » 10,9 k ; « arrêté l'entraînement, je repars de zéro ? » 8 k ; tendon 6,3 k. → Idée reçue cassée + chiffre d'étude ; la peur de « repartir de zéro » parle aux gens.
 - Idées reprises aujourd'hui : 1) format interactif « fais-le avec moi » (winterarc.ios 27/12) → 78 « 10 squats avec moi » ; 2) idée reçue cassée dès la 1re phrase + étude → 80 lourd/léger ; 3) question fermée en commentaire → 78 OUI/NON, 80 team lourd/léger. Pour demain : V36 « t'as arrêté pendant les fêtes, tu repars pas de zéro » (muscles.tips), V39 interactif ép.2 gainage.
+
+
+## 29/12 (routine cloud)
+- **languedemuscu** (FR, 60-72 s) : « X est-il vraiment naturel ?? » 26-282 k, « salle la plus dangereuse d'Amérique » 222-248 k, « différence entre les deux genres » 75 k. → question fermée sur une personne/un lieu = débat en commentaires.
+- **jeffnippard** (US, 4-5 min en plusieurs parties) : « The #1 Method to Lose Love Handles – Part 1 » 47,6 k puis Part 2 5,9 k ; « How Long It ACTUALLY Takes to Burn Off A Big Mac – Part 1 » 26 k / Part 2 5 k. → « ACTUALLY » + chiffre concret ; la partie 1 fait 5-10x la suite.
+- Idées reprises : 1) accroche question fermée (« ta fente bulgare, t'es sûr qu'elle est propre ? », « same workout for six months? ») ; 2) cadrage « mythe vs réalité » US (no gym = no excuse). Pour demain : 1 vidéo US « How long it ACTUALLY takes… » (source obligatoire) et une série « Part 1 / Part 2 » sur un compte officiel.
