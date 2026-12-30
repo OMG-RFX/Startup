@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 30/12/2026 01h05 : Cloud : pm : plus aucune mention « IA » dans légendes/titres/textes/hashtags ; isAiGenerated décidé vidéo par vidéo (true si voix ElevenLabs). Tâche du matin + CLAUDE.md §9 à jour.
 - 29/12/2026 15h40 : Cloud : pm : officiels FR et US à **3 TikTok/jour dès le 30/12** (FR 12h/15h30/19h, US 16h30/19h/23h), émotion visée + qualité avant tout. Tâche du matin et CLAUDE.md §9 mis à jour.
 - 29/12/2026 11h25 : Cloud : Insta officiel FR rebranché par pm → nouveau compte Buffer FR **repfixfr, chaîne 6b328c0dff36e1dda2148264** (l'ancien id 6b327f07… n'existe plus ; TikTok repfix.fr = 6b328beeff36e1dda2148039). Programmés et vérifiés : Insta fr-01 16h, fr-02 20h30.
 - 29/12/2026 08h25 : Cloud : routine du matin du 29/12. **1er jour des comptes officiels.** 5 NOUVELLES vidéos RepFix (moteur cloud v29 : calque HTML + ffmpeg, voix Noé FR / Brody US) : officiel FR TikTok fr-01 12h + fr-02 19h ; officiel US TikTok us-01 18h30 + us-02 23h, Insta us-01 19h + us-02 23h30 ; ancien compte TikTok 81 21h + Insta 81 17h. OMG 9 posts (TikTok reposts 04, 03, 06, 10, 11 ; Insta 20, 17, 12, 24). **YouTube refusé par Buffer sur les 4 chaînes** (« maximum posts YouTube in a day (0) »). Insta officiel FR déconnecté. Vérifié Buffer : 17 « scheduled », 0 erreur.
