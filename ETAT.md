@@ -5,6 +5,7 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 31/12/2026 08h40 : Cloud : routine du matin du 31/12. 6 NOUVELLES vidéos RepFix (fr-06 à 08, us-06 à 08), voix Sid (FR) / Brody (US) avec la nouvelle chaîne voix. Officiel FR 5 posts (TikTok 12h/15h30/19h, Insta 16h/20h30), officiel US 5 (TikTok 16h30/19h/23h, Insta 19h30/23h30), ancien compte 0 (sauté, règle du temps), OMG 9 (TikTok reposts 19, 14, 13, 20, 18 ; Insta 27, 08, 06, 03). **YouTube encore refusé (« Free plan »)**. Vidéo de Jean 21h30 FR non programmée ici (autre fil). Vérifié : 19 « scheduled », 0 nouvelle erreur.
 - 30/12/2026 08h20 : Cloud : routine du matin du 30/12. 7 NOUVELLES vidéos RepFix (fr-03 à 05, us-03 à 05, 82). Officiel FR 5 posts (TikTok 12h/15h30/19h, Insta 16h/20h30), officiel US 5 (TikTok 16h30/19h/23h, Insta 19h30/23h30), ancien 2 (TikTok 21h, Insta 17h), OMG 9 (TikTok reposts 17, 12, 08, 07, 09 ; Insta 10, 11, 15, 22). **YouTube refusé par Buffer (forfait gratuit) sur toutes les chaînes.** Vérifié : 21 « scheduled », 0 erreur.
 - 30/12/2026 01h05 : Cloud : pm : plus aucune mention « IA » dans légendes/titres/textes/hashtags ; isAiGenerated décidé vidéo par vidéo (true si voix ElevenLabs). Tâche du matin + CLAUDE.md §9 à jour.
 - 29/12/2026 15h40 : Cloud : pm : officiels FR et US à **3 TikTok/jour dès le 30/12** (FR 12h/15h30/19h, US 16h30/19h/23h), émotion visée + qualité avant tout. Tâche du matin et CLAUDE.md §9 mis à jour.
@@ -38,7 +39,6 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 31/12 07h50 : routine du matin du 31/12 (bilan 30/12, vidéos RepFix, Buffer 4 comptes)
 
 
 
@@ -139,6 +139,47 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | **3D NOUVEAU** tableau de score / match en 2 manches muscle-force (80 lourd vs léger, bleu, Schoenfeld 2017) | test 28/12 21h | - | test 21h | test (idée reçue cassée, muscles.tips) |
 
 Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
+
+## Bilan du 30/12 (fait le 31/12 matin)
+
+Moyenne vues TikTok (Buffer, stats du 30/12 pas encore rafraîchies pour les officiels → chiffres 29-30/12 mesurés) : **officiel FR ≈ 489** (fr-01 536, fr-02 575, fr-05 355) ; **officiel US ≈ 169** (us-01 164, us-02 173) ; **ancien** 81 = 767 (remonté de 278), 82 = 259 ; **OMG TikTok ≈ 693** (690, 732, 702, 732, 610).
+- Réussites : 1) fr-01 (vraie personne + squelette) 536 vues, 37 likes, 4,3 s vus = meilleur temps vu RepFix ; 2) l'ancien 81 est remonté à 767 vues en 2 jours ; 3) OMG stable ~700 vues/TikTok, Insta 22 à 355 vues / 12,6 s vus.
+- Ratés : 1) fr-02 conversation de groupe : 575 vues mais 1,26 s vus (on décroche tout de suite) ; 2) US très bas (≈ 170) et Insta US ≈ 1-30 vues ; 3) YouTube toujours refusé par Buffer gratuit.
+- Améliorations appliquées le 31/12 : 1) 1 « analyse de forme » par officiel (fr-06, us-06 : vraie personne, squelette, verdict, question en commentaire, boucle) ; 2) 1re image = personne en mouvement sur les 6 vidéos, plus de carte de fin figée (logo 0,75 s), plus de flash ; 3) nouvelle voix FR Sid + chaîne voix sans débruiteur, 2 styles jamais testés (compte à rebours + empreinte, calendrier « Quitter's Day »).
+- Meilleure émotion connue : surprise (fr-01 analyse, 4,3 s vus).
+- Étude concurrents : **pas refaite aujourd'hui** (temps donné au montage) → à faire demain.
+
+### Vidéos du 31/12 (compte · style · fonctionnalité · émotion · clips)
+| Vidéo | Compte / posts | Style | Fonctionnalité | Émotion | Clips |
+|---|---|---|---|---|---|
+| fr-06 analyse-buste-penche | off. FR TikTok 12h + Insta 16h | analyse de forme (squelette + angle du buste, source Farrokhi 2008) | #1 analyse vidéo | surprise | 143 taylorladyga |
+| fr-07 derniere-seance-2026 | off. FR TikTok 15h30 + Insta 20h30 | 3 voix + clips | #14 séance faite / série | fierté | 119, 125 moha.fiitt, 097 lavlifts |
+| fr-08 signe-avant-2027 | off. FR TikTok 19h | **8 NOUVEAU compte à rebours + empreinte** | #13 engagement empreinte | urgence | 069 emilyyailsa, 097 lavlifts |
+| us-06 front-raise-shoulder-line | off. US TikTok 16h30 + Insta 19h30 | analyse de forme (ligne d'épaule + compteur live) | #2 coach en direct | surprise | 100 lavlifts |
+| us-07 home-gym-new-year | off. US TikTok 19h + Insta 23h30 | 3 voix + clips (UI anglaise recréée) | #4 maison | motivation | 017, 021 angdev |
+| us-08 quitters-day-coach | off. US TikTok 23h | **9 NOUVEAU calendrier « Quitter's Day »** + bulles coach | #5 coach IA | urgence | 056 davai_mog, 121, 126 moha.fiitt |
+
+Clips utilisés le 31/12 (ne pas reprendre le 01/01) : 143, 119, 125, 097, 069, 100, 017, 021, 056, 121, 126.
+
+### Formats × plateforme × compte (31/12)
+| Format | Officiel FR | Officiel US | Résultat connu |
+|---|---|---|---|
+| Analyse de forme | TikTok+Insta fr-06 | TikTok+Insta us-06 | fr-01 = 536 vues / 4,3 s ✅ |
+| Style 3 voix + clips | TikTok+Insta fr-07 | TikTok+Insta us-07 | us-01 164 vues / 3,0 s |
+| Style 8 NOUVEAU compte à rebours + empreinte | TikTok fr-08 | | à mesurer |
+| Style 9 NOUVEAU calendrier Quitter's Day | | TikTok us-08 | à mesurer |
+| Conversation de groupe en petit | | | fr-02 1,26 s vus ❌ (abandonné) |
+
+### Fonctionnalité × style (roulement, 31/12)
+| # | Fonctionnalité | Team 2027 | Analyse appli / forme | Voix + clips | Nouveau style |
+|---|---|---|---|---|---|
+| 1 | Analyse vidéo | | fr-01, fr-06 | | |
+| 2 | Coach en direct | | us-06 | | 81 HUD |
+| 4 | Maison | | | us-07 | us-02 typo |
+| 5 | Coach IA | fr-02 | | | us-08 calendrier |
+| 13 | Engagement empreinte | | | | fr-08 compte à rebours |
+| 14 | Séance faite / série | | | fr-07 | |
+(les autres lignes : voir tableau du 30/12) Prochain : 3, 6, 7, 8 dans les styles qui leur manquent.
 
 ## Bilan du 29/12 (fait le 30/12 matin)
 
@@ -476,6 +517,8 @@ Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste 
 - Carrousels Oh My Glow (Jean, Drive « OMG FR / 5 - Carrousels à poster / Lot 01 - 10 carrousels TikTok », 10 dossiers de 5 images 1080x1350) : `media/carrousels/omg-cNN-<titre>/01..05.jpg` (+ .png d'origine). En ligne : c01 routine minimaliste, c02 placement du blush. À mettre en ligne au fur et à mesure : 03 coiffures express, 04 un t-shirt trois détails, 05 soirée prête matin facile, 06 du bureau à la soirée, 07 un teint plus léger, 08 la marche après déjeuner, 09 sourcils naturels, 10 le look monochrome. Carrousels = TikTok (photo) + Insta (post), pas YouTube. Envoyer du JPG (TikTok refuse le PNG).
 
 ## Journal (le plus récent en haut)
+
+- 31/12 08h40 Cloud : **routine du matin**. Drive : rien de neuf depuis le 20/12. Voix : 6 générées (~740 crédits, ~18 100 restants), Sid FR / Brody US. Moteur v29 reconstruit dans le conteneur depuis `/mnt/project-files/repfix-videos/moteur-v29/`. Vidéos `media/repfix-fr-06-analyse-buste-penche.mp4`, `repfix-fr-07-derniere-seance-2026.mp4`, `repfix-fr-08-signe-avant-2027.mp4`, `repfix-us-06-front-raise-shoulder-line.mp4`, `repfix-us-07-home-gym-new-year.mp4`, `repfix-us-08-quitters-day-coach.mp4` : 15-18,2 s, 10,3 Mbps, qa.py ✅ (pas de flash, pas d'image figée, audio à 0, ≈ -14 LUFS), planches vues et corrigées (zone sûre, compteur de reps). Copies dans `/mnt/project-files/repfix-videos/publiees/`. Buffer : FR 5, US 5, OMG 9 = 19 vérifiés, 0 nouvelle erreur. Ancien compte sauté. YouTube refusé (Free plan). Drive « Styles vidéo RepFix » non mis à jour.
 
 - 30/12 08h20 Cloud : **routine du matin**. Drive : rien de neuf depuis le 20/12 (OMG FR, OMG US, RepFix FR). Voix : 7 générées (~826 crédits, ~19 000 restants), Noé FR / Brody US. Vidéos `media/repfix-fr-03-team2027-seance-a-deux.mp4`, `repfix-fr-04-progres-miroir.mp4`, `repfix-fr-05-machine-prise-duel.mp4`, `repfix-us-03-knee-pain.mp4`, `repfix-us-04-team2027-summer-cut.mp4`, `repfix-us-05-three-signs-receipt.mp4`, `repfix-82-fiche-fente-bulgare.mp4` : 11,6-17 s, 10-10,1 Mbps, -15/-16 LUFS, pic -1,5 dB, audio à 0, planches vues. Copies dans `/mnt/project-files/repfix-videos/publiees/`. Insta officiel US = nouvelle chaîne 6b32b203ff36e1dda217ac50. Buffer : FR 5, US 5, ancien 2, OMG 9 = 21 vérifiés, 0 erreur. YouTube : refus « Free plan » → rien programmé. Drive « Styles vidéo RepFix » non mis à jour aujourd'hui.
 
