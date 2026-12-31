@@ -102,7 +102,7 @@ Le dossier Drive « startups » (partagé pm + Jean) est la **source centrale de
 - Style @winterarc.ios : fond noir #0B0B0F, sous-titres mot par mot, rouge = erreur, vert citron #B6FF3B = solution, cartes « ERREUR 1 / ERREUR 2 / SOLUTION », musique phonk.
 - Fabriquées en **Swift** sur le Mac (pas de ffmpeg sur les Mac). Moteur : grand Mac `~/Desktop/Startups/RepFix/Moteur vidéo (Swift)/` (dernier lot : `lot-2311`) ; copie dans le Drive « RepFix FR / outils ».
 - Voix : ElevenLabs « Hugo – Punchy French Creator », modèle eleven_v4. **Jamais `say`.**
-- Écho : toujours passer la voix en **isolation vocale ElevenLabs** puis `voixseche.swift` (passe-haut 80 Hz, expandeur) avant le mix. Pas de reverb.
+- ~~Écho : isolation vocale + `voixseche.swift`, pas de reverb~~ → **remplacé le 31/12** (voir §9) : voix Sid plus grave, plus de débruiteur ni de porte, petite reverb (~14 %) qui s'entend à peine.
 - Musique ~7 dB sous la voix (volume ~0,12-0,15), bien audible. Alterner les phonks validées : `phonk-repfix-essai-1.mp3` (composée par Claude), gr0za gym music 590961, et Pixabay Aggressive Sport Phonk 464391, Hard Phonk 279363, Shade Drift Phonk 150200 (si présentes).
 - Export : 1080x1920, H.264 ~12 Mbps, AAC 256k, < 25 Mo. Nom : `repfix-NN-<theme>-v2.mp4`.
 - Fin : « écris REP » + « abonne-toi pour plus de conseils sport ».
