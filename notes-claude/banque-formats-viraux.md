@@ -147,3 +147,29 @@ Format : `### NN. Nom (date, lien d'origine)` + pourquoi + idée RepFix + idée 
 **Comment** : la simulation tourne dès la 1re image, mais pendant 2 s un gros encadré rouge pose la question sur l'HABITUDE du spectateur (« TU FAIS 1 SEULE SÉRIE PAR EXO ? »), puis disparaît. Bandeau « TON PRONO ? DIS-LE EN COMMENTAIRE » pendant la simulation, verdict sourcé (étude), CTA. 16,5 s.
 **Moteur** : `notes-claude/moteur-v3/lot1712.py` (`simulation2`). Lot 44-45.
 **OMG (idée pour Jean)** : « Tu te démaquilles à l'eau ? » en surimpression sur une simulation « eau seule vs huile + gel » (barres éclat / pores / irritation).
+
+---
+
+## 13. Métaphore qui bascule (01/01/2027, refs envoyées par pm)
+
+**Sources** : @sans.limites_1 « goutte d'eau » (78 s, 2,1 M vues, 26,9 k partages) ; @les_non.dits « Un rat tomba dans un bocal de riz » (45 s, 980 k vues, 11,3 k partages, pm : niveau de finition à viser) ; @cestbrutal « Tout revient ».
+**Recette** : un phénomène réel, logique ou satisfaisant, ou une petite histoire illustrée (le rat qui mange le riz, la goutte qui creuse la pierre) → un compteur ou une montée (« à chaque repas, le niveau baissait ») → bascule « Et toi, tu fais peut-être exactement la même chose » → la notion avec son nom (« en psychologie, c'est le biais du présent ») → une phrase de fin qui boucle sur le début (« Sors du bocal tant que tu peux encore sauter »).
+**Image** (rat, mesuré image par image) : AUCUNE coupe franche en 45 s, un seul décor illustré en 2D plate (cabane, fenêtre avec lune, bocal) où la caméra zoome, tourne et passe en vue de dessus ; un mot à l'écran à la fois, en majuscules blanches, le mot clé en rouge ; lumière et couleur qui changent avec l'émotion (chaud → sombre → rouge « PIÉGÉ ») ; voix posée.
+**RepFix** : la bascule mène à une erreur de muscu réelle et sourcée (surcharge progressive, technique répétée, régularité). Toujours vérifier que la métaphore est vraie (rejetés : le bambou chinois = mythe ; le pliage de papier = laisse croire que le muscle pousse de façon exponentielle). 1er test : Sport2fou 02/01 18h45.
+**OMG (idée pour Jean)** : « La fleur qu'on arrose trop » → routine peau trop chargée.
+
+## 14. Accroche choc + métaphore courte (« 1 degré », 02/01/2027)
+
+**Pourquoi** : pm 01/01 « le hook est très important, il faut choquer ». Un fait vrai et surprenant, écrit en GRAND dès l'image 0, avant toute explication.
+**Comment** : titre choc dès l'image 0 (« Un avion se trompe d'1 seul degré… ET RATE PARIS DE 100 KM ») → la preuve animée (globe, vraie trajectoire Miami → Paris, 7 361 km, 1° = 102 km, calcul orthodromique) → transition où la ligne de vol devient la trajectoire de la barre au squat → « quelques cm, répétés 100 séances, deviennent ta technique » (compteur REP puis SÉANCE 1 → 100, traces qui se gravent) → vrai écran d'analyse de l'appli. 20 s, voix Sid.
+**Fichiers** : media/repfix-jeu-02-1-degre.mp4 ; sources /mnt/project-files/repfix-videos/accroche-1-degre/source/ (index.html canvas, routes.json, dots.json, track.json, words.json). Environ 3 h de travail.
+**Variantes** : 1 cm de décalage à la pose d'un rail = train qui déraille ; 1 % de mieux par jour pendant 1 an ; intérêts composés → 1 rep de plus par semaine.
+
+## 15. Ordre au spectateur + minuteur (01/01/2027)
+
+**Source** : @troiscoups.fr « Coupez le son. Allez-y, on attend » (215 k vues, 33,9 k likes).
+**Comment** : la 1re seconde donne un ordre au spectateur et un minuteur tourne pendant qu'il le fait (« Lève-toi. Fais 1 squat. Allez, on attend… 0:03 »), puis la vidéo enchaîne comme s'il l'avait fait. Se combine avec le format jeu « fais-le avec ton téléphone ».
+
+## Méthode « image par image » (tuto @troiscoups.fr envoyé par pm le 01/01)
+
+Avant de créer : télécharger la vidéo modèle (yt-dlp), la démonter image par image (planche 1 image/s, coupes avec `select='gt(scene,0.28)'`, transcription faster-whisper avec les temps) : mouvements de caméra, raccords, instant où chaque mot arrive, éléments à l'écran. Puis écrire la voix (ElevenLabs), placer chaque mot sur la voix, construire, et corriger en plusieurs passes (« la 1re version ne sera pas parfaite, tu dis ce qui ne va pas et il corrige »). Autres idées du tuto : accroche qui parle d'elle-même (« Il y a 15 s, tu ne connaissais pas ma voix. Maintenant tu attends ma prochaine phrase »), texte mot par mot avec les mots clés en couleur, éléments d'interface comme visuels.
