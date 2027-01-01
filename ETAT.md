@@ -63,7 +63,11 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
 
 
 
-- [Cloud] 01/01 23h25 : fil « Percer sur TikTok » prépare TOUTES les vidéos RepFix du **02/01** (pm 22h51 : « très très travaillées, motion design partout, maquettes dans le fil ») : officiel FR TikTok **12h** (+ Insta 16h) = « Regarde son dos » (studio 3D) ; officiel FR TikTok **19h** (+ Insta 20h30) = jeu « mountain climbers en rythme » ; Sport2fou TikTok 16h30 « 1 degré » et 18h45 « astronaute » (v2 en cours) ; officiel US TikTok **23h** (+ Insta 23h30) = version anglaise de « Regarde son dos ». **La routine du 02/01 ne touche à AUCUN de ces créneaux** (elle vérifie Buffer et ne remplit que ce qui serait encore vide à son passage).
+- [Cloud] 02/01 00h55 → 11h : fil « Percer sur TikTok » travaille toute la nuit (pm 00h48 : améliorer les montages, recherche algos/trends/études, moteur réutilisable). **RepFix du 02/01 DÉJÀ PROGRAMMÉ, la routine de 7h47 n'ajoute AUCUN post RepFix ce jour-là** (pm 00h43 : « on va se faire shadowban, spam plutôt Sport de Fou ») :
+  - Officiel FR : TikTok **12h** + Insta 16h = « Regarde son dos » ; Insta 20h30 = jeu mountain climbers. **Plus de 2e TikTok FR** (le 19h est passé en brouillon).
+  - Sport2fou : TikTok **16h30** + Insta 17h30 = « 1 degré » ; TikTok **18h45** + Insta 19h45 = « astronaute » (v2, v3 en cours) ; TikTok **21h15** + Insta 22h = jeu mountain climbers (v2, v3 en cours).
+  - Officiel US : TikTok **23h** + Insta 23h30 = « Look at his back ».
+  - Le fil peut remplacer les vidéos de ces créneaux par de meilleures versions pendant la nuit. La routine fait l'analyse du matin, Oh My Glow et YouTube comme d'habitude.
 
 **01/01 déjà programmé par le fil « bylifereset » (31/12 19h58)** : officiel FR TikTok **12h00** + Insta **16h00** = `media/repfix-fr-10-genetique-meme-mec.mp4` (format « c'est la génétique » : avant/après manga même perso + carte Charges RepFix, voix Sid, 15 s, qa ✅, isAiGenerated true, émotion « c'est moi ça » / fierté). La routine du 01/01 ne reprend PAS ces 2 créneaux : elle fait les 2 autres TikTok FR (15h30, 19h, dont l'analyse de forme) et l'Insta 20h30. Format à noter dans le tableau formats × plateforme.
 
