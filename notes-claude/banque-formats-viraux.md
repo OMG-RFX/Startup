@@ -170,6 +170,14 @@ Format : `### NN. Nom (date, lien d'origine)` + pourquoi + idée RepFix + idée 
 **Source** : @troiscoups.fr « Coupez le son. Allez-y, on attend » (215 k vues, 33,9 k likes).
 **Comment** : la 1re seconde donne un ordre au spectateur et un minuteur tourne pendant qu'il le fait (« Lève-toi. Fais 1 squat. Allez, on attend… 0:03 »), puis la vidéo enchaîne comme s'il l'avait fait. Se combine avec le format jeu « fais-le avec ton téléphone ».
 
+## 16. Fait calme → voix énervée (« astronaute », 01/01/2027, demande de pm)
+
+**Idée (pm)** : « un vrai fait tout expliqué, et là d'un coup grosse voix énervée avec grosse musique qui dit fais ça, fais ça, fais ça ». But : choquer, faire réagir, faire s'abonner, tant que l'appli n'est pas sortie.
+**Structure (34 s)** : 0-6 s accroche choc écrite dès l'image 0 (« 11 JOURS DANS L'ESPACE / −20 % DE MUSCLE » + source) → 6-18 s le fait expliqué calmement, mot par mot, avec des visuels qui montrent le mécanisme (mannequin 3D, muscles qui passent du vert au rouge, fibres qui cassent une à une) → 18-19,3 s « ET TOI ? » sur noir, silence puis montée → 19,3 s DROP : voix énervée + phonk + impact, mots qui claquent (rouge = reproche, vert citron = ordre), mannequin qui squatte vite, rouge puis vert sur « construire » → 31-34 s écran de l'appli + phrase de fin calme → retour à l'image 0 (boucle).
+**Technique** : 2 voix Sid séparées (balises ElevenLabs [calm…] / [shouting, angry, intense]) ; voix énervée pitch 0.93 + EQ + compresseur + petite salle ; ambiance calme synthétisée (numpy, rien d'IA) ; phonk calée pour que son 1er gros temps tombe sur le drop ; ducking de la musique sous la voix (sinon les ordres ne se comprennent plus) ; impact 30 ms AVANT le 1er mot, pas dessus (sinon il mange la consonne). Rendu canvas image par image (`choc-astronaute/source/index.html`, `mix/mix.py`).
+**Règle** : le fait ET les ordres doivent être sourcés (ici Agence spatiale canadienne ; ACSM 2009 ; OMS 2020). Pas de mythe (charbon → diamant écarté).
+**Statut** : test Sport2fou 02/01 18h45. Décision le lendemain selon la règle (> ~750 vues ou 50 % regardés → décliner : autres faits « le corps s'adapte » : alitement, plâtre, sédentarité, etc.).
+
 ## Méthode « image par image » (tuto @troiscoups.fr envoyé par pm le 01/01)
 
 Avant de créer : télécharger la vidéo modèle (yt-dlp), la démonter image par image (planche 1 image/s, coupes avec `select='gt(scene,0.28)'`, transcription faster-whisper avec les temps) : mouvements de caméra, raccords, instant où chaque mot arrive, éléments à l'écran. Puis écrire la voix (ElevenLabs), placer chaque mot sur la voix, construire, et corriger en plusieurs passes (« la 1re version ne sera pas parfaite, tu dis ce qui ne va pas et il corrige »). Autres idées du tuto : accroche qui parle d'elle-même (« Il y a 15 s, tu ne connaissais pas ma voix. Maintenant tu attends ma prochaine phrase »), texte mot par mot avec les mots clés en couleur, éléments d'interface comme visuels.
