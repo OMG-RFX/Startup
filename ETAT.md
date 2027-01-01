@@ -5,6 +5,8 @@ Heures = heure de Paris. Le plus récent en haut.
 
 ## Dernière synchro
 
+- 01/01/2027 08h25 : Cloud : routine du matin du 01/01. 7 NOUVELLES vidéos RepFix (fr-11, fr-12, us-09, us-10, sv4-sv6). Officiel FR 3 nouveaux posts (TikTok 15h30 analyse + 19h test SANS VOIX, Insta 20h30) + 3 déjà programmés (génétique 12h/16h, Jean 21h30) ; officiel US 4 (TikTok 16h30/19h, Insta 19h30/23h30 ; 3e TikTok 23h sauté) ; Sport2fou 6 (TikTok 16h30/18h45/21h15, Insta 17h30/19h45/22h, sans voix) ; OMG 9 (TikTok reposts 21, 22, 23, 24, 27 ; Insta 21, 25, 19, 23). YouTube toujours refusé (« Free plan »). Vérifié : tout « scheduled », 0 nouvelle erreur.
+
 - 01/01/2027 04h20 : Cloud : pm a dit OUI (carte) → vidéo de Jean CORRIGÉE programmée officiel FR TikTok **aujourd'hui 21h30** (post Buffer 6b371af585d68a419cfe6417, fichier = media/ vérifié identique, verif-voix ✅ 85 %, nouvelle légende, isAiGenerated true). La routine du matin NE la reprogramme pas et ne met rien à 21h30 sur le TikTok FR. pm doit supprimer le TikTok raté avant.
 - 01/01/2027 04h10 : Cloud : **vidéo de Jean du 31/12 ratée** (TikTok officiel FR https://tiktok.com/@repfix.fr/video/7725568356681551143) : voix cassée (morceaux mélangés au début puis plus de voix), la source de Jean n'avait pas de voix. Version corrigée (une seule voix, transcription 85 % ✅) : /mnt/project-files/repfix-videos/video-jean-3112/repfix-fr-09-jean-epaules-CORRIGEE.mp4, aussi dans media/ (même nom qu'avant). **Pas republiée : attend l'accord de pm** (il supprime le TikTok raté à la main). Vérifié : rien d'autre en file avec ce défaut ; « C'est 100 % la génétique » (FR 12h + Insta 16h) voix OK. Nouveau contrôle `verif-voix.py` (CLAUDE.md §9).
 - 31/12/2026 14h50 : Cloud (fil « Percer sur TikTok ») : 1) **vidéo de Jean** (épaules, 4 exos) en français, voix Sid + sous-titres selon ses règles (Arial Bold 76, 1 ligne, y=1180, rien pendant les sons de corde), flashs blancs de l'original retirés → `media/repfix-fr-09-jean-epaules-4-exos.mp4` (48,8 s, 3,6 Mbps : exception débit pour rester < 25 Mo), **officiel FR TikTok 21h30**, étiquette IA oui (voix). 2) **Test sans voix sur Sport2fou** (pm : « bombarder le compte, faire de la masse, ça permet des tests ») : 3 vidéos sans voix ni rien d'IA (clips banque + texte + écrans appli + musique gr0za/phonk-essai-1), qa.py ✅, isAiGenerated false : sv1 « Demain tout le monde commence » (appartenance ; clips 091, 090, 052, 053, 115 ; écran 16-seance-faite) TikTok 16h30 / Insta 17h30 ; sv2 « 3 habitudes qui volent tes muscles » (« c'est moi ça » ; 113, 052, 123, 004, 116 ; écran 11-progres ; sources Schoenfeld 2016, ACSM 2009, Lamon 2021) TikTok 18h45 / Insta 19h45 ; sv3 « Personne ne voit ça » (motivation ; 133, 008, 052, 130, 127, 116 ; écran 10-seance) TikTok 21h15 / Insta 22h. Moteur : /mnt/project-files/repfix-videos/sans-voix-3112/. 3) Tâche du matin : ancien compte = **compte de tests en masse**, 3 TikTok/jour (16h30, 18h45, 21h15) + 3 Insta, surtout sans voix.
@@ -42,7 +44,6 @@ Heures = heure de Paris. Le plus récent en haut.
 
 Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini (et la mettre dans « Journal »).
 
-- [Cloud] 01/01 07h50 : EN COURS routine du matin du 01/01 (bilan, vidéos RepFix, Buffer 4 comptes + OMG).
 
 
 
@@ -147,6 +148,43 @@ Mettre ce tableau à jour à chaque programmation Buffer.
 | **3D NOUVEAU** tableau de score / match en 2 manches muscle-force (80 lourd vs léger, bleu, Schoenfeld 2017) | test 28/12 21h | - | test 21h | test (idée reçue cassée, muscles.tips) |
 
 Résumé 16/12 : TikTok = accroche habitude + voix pour les likes, simulation A vs B pour la rétention ; YouTube = v2 avec voix stable ~1 000 vues ; Insta = v2 avec voix (7-9 s vus), vues faibles (~120). OMG : YouTube très fort (glow-17 3 451, glow-21 2 474) ; TikTok repost glow-05 = 1 116 vues / 92 likes le 15/12 (les reposts marchent).
+
+## Bilan du 31/12 (fait le 01/01 matin)
+
+Moyenne vues TikTok (Buffer ; les posts du 31/12 soir ne sont pas encore rafraîchis, 0 = retard Buffer) : **officiel FR ≈ 565** (29-30/12 : 540, 579, 559, 583, 567 ; fr-06 analyse 378 partiel) ; **officiel US ≈ 784** (us-03 803, us-04 624, us-05 926) ; **Sport2fou sans voix ≈ 712** (sv1 758, sv2 666 ; sv3 242 partiel) ; OMG ≈ 700.
+- Réussites : 1) 1er test sans voix ni étiquette IA : sv1 758 vues / 22 likes, sv2 666 vues / 28 likes / 4 partages, 4,12 s vus = au niveau ou au-dessus des officiels avec voix ; 2) US monte (926 vues us-05 « receipt », meilleur US) ; 3) analyse de forme garde le meilleur temps vu (fr-06 4,41 s, fr-01 4,29 s).
+- Ratés : 1) Team 2027 / conversation toujours faibles en rétention (1,3-1,9 s) ; 2) Insta officiels très bas (3-106 vues) ; 3) vidéo de Jean publiée avec voix cassée (corrigée, reprogrammée 21h30).
+- Améliorations appliquées le 01/01 : 1) test sans voix aussi sur l'officiel FR (fr-12, isAiGenerated false) pour comparer à armes égales ; 2) analyse de forme en 8-11 s avec verdict écrit dès 0,5 s + cartes ✓ plus grosses (48 px) ; 3) plus de Team 2027/conversation, fin = logo ≤ 1 s puis boucle.
+- Tendance avec / sans étiquette IA : sans (Sport2fou sv1-2) ≈ 712 vues, 3,6 s vus ; avec (officiels) ≈ 550-780 vues, 1,3-4,4 s. Trop tôt pour conclure (comptes différents) → fr-12 sert de test sur le même compte.
+- Émotion gagnante : « c'est moi ça » (sv2, 4,12 s) et surprise (analyses, 4,3-4,4 s).
+- Étude concurrents : **pas faite aujourd'hui** (temps donné aux 7 vidéos) → à faire demain en premier.
+- Note : sur us-09 (hip thrust), le squelette MediaPipe était faux (jambes croisées) → retiré, verdict par cartes seulement.
+
+### Vidéos du 01/01 (compte · style · fonctionnalité · émotion · clips · étiquette IA)
+| Vidéo | Compte / posts | Style | Fonctionnalité | Émotion | Clips | IA |
+|---|---|---|---|---|---|---|
+| fr-10 genetique-meme-mec | off. FR TikTok 12h + Insta 16h (fil bylifereset) | « c'est la génétique » | #8 progrès | c'est moi ça | images générées | oui |
+| fr-11 analyse-souleve-roumain | off. FR TikTok 15h30 + Insta 20h30 | analyse de forme (squelette, source McGill 2007) | #1 analyse vidéo | surprise | 148 taylorladyga | oui (Sid) |
+| fr-12 objectif-date-2027 | off. FR TikTok 19h | **TEST SANS VOIX** (texte + clips + écran, gr0za) | #7 objectif daté | motivation | 044, 047, 104, 110 | non |
+| fr-09 Jean épaules (corrigée) | off. FR TikTok 21h30 (autre fil) | vidéo de Jean | #11 fiches | — | Jean | oui |
+| us-09 hip-thrust-check | off. US TikTok 16h30 + Insta 19h30 | analyse de forme (cartes, sans squelette) | #1 analyse vidéo | surprise | 149 taylorladyga | oui (Brody) |
+| us-10 day-one-2027 | off. US TikTok 19h + Insta 23h30 | voix + clips (écran Program anglais) | #3 programme | motivation / urgence | 041, 046, 085, 093, 108, 145, 111 | oui (Brody) |
+| sv4 1er-janvier | Sport2fou TikTok 16h30 + Insta 17h30 | POV humour sans voix | #10 machine prise | humour | 087, 088, 089, 092, 105 | non |
+| sv5 3-mythes | Sport2fou TikTok 18h45 + Insta 19h45 | mythe / réalité sourcé (Schoenfeld & Contreras 2013, Vispute 2011, Schoenfeld 2016) | #11 fiches | c'est moi ça | 043, 045, 106, 109 | non |
+| sv6 jour-1 | Sport2fou TikTok 21h15 + Insta 22h | compte des jours sans voix | #14 séance faite / série | motivation | 048, 086, 103 | non |
+
+Clips utilisés le 01/01 (ne pas reprendre le 02/01) : 148, 149, 044, 047, 104, 110, 041, 046, 085, 093, 108, 145, 111, 087, 088, 089, 092, 105, 043, 045, 106, 109, 048, 086, 103.
+
+### Formats × plateforme × compte (01/01)
+| Format | Officiel FR | Officiel US | Sport2fou | Résultat connu |
+|---|---|---|---|---|
+| Analyse de forme | TikTok+Insta fr-11 | TikTok+Insta us-09 | | 4,3-4,4 s vus ✅ |
+| Sans voix texte + clips | TikTok fr-12 | | sv4, sv5, sv6 | sv1-2 ≈ 712 vues ✅ |
+| Voix + clips | | TikTok+Insta us-10 | | us-05 926 vues |
+| « C'est la génétique » | TikTok+Insta fr-10 | | | à mesurer |
+
+### Fonctionnalité × style (ajouts du 01/01)
+#1 analyse : fr-11, us-09 (analyse) · #3 programme : us-10 (voix + clips) · #7 objectif daté : fr-12 (sans voix) · #10 machine prise : sv4 · #11 fiches : sv5 · #14 série : sv6. Prochain : #2, #4, #5, #6, #9, #12, #13 dans les styles qui leur manquent.
 
 ## Bilan du 30/12 (fait le 31/12 matin)
 
@@ -525,6 +563,8 @@ Moyenne vues TikTok RepFix (3 derniers jours avec stats) : ≈ 220 → on reste 
 - Carrousels Oh My Glow (Jean, Drive « OMG FR / 5 - Carrousels à poster / Lot 01 - 10 carrousels TikTok », 10 dossiers de 5 images 1080x1350) : `media/carrousels/omg-cNN-<titre>/01..05.jpg` (+ .png d'origine). En ligne : c01 routine minimaliste, c02 placement du blush. À mettre en ligne au fur et à mesure : 03 coiffures express, 04 un t-shirt trois détails, 05 soirée prête matin facile, 06 du bureau à la soirée, 07 un teint plus léger, 08 la marche après déjeuner, 09 sourcils naturels, 10 le look monochrome. Carrousels = TikTok (photo) + Insta (post), pas YouTube. Envoyer du JPG (TikTok refuse le PNG).
 
 ## Journal (le plus récent en haut)
+
+- 01/01 08h25 Cloud : **routine du matin**. Drive : rien de neuf de Jean pour OMG depuis le 20/12. Voix : 3 générées (~484 crédits, ~15 500 restants), Sid FR / Brody US. Vidéos `media/repfix-fr-11-analyse-souleve-roumain.mp4` (11,4 s), `repfix-fr-12-objectif-date-2027.mp4` (10,6 s), `repfix-us-09-hip-thrust-check.mp4` (8,2 s), `repfix-us-10-day-one-2027.mp4` (15,9 s), `sport2fou-sv4-1er-janvier.mp4`, `sport2fou-sv5-3-mythes.mp4`, `sport2fou-sv6-jour-1.mp4` (10,2-11 s) : 9,5-10,1 Mbps, qa.py ✅, verif-voix ✅ (fr-11 98 %, us-09 100 %, us-10 88 %), -14,6/-15,4 LUFS, audio à 0, planches vues et corrigées (textes qui débordaient, badge qui chevauchait). Copies dans `/mnt/project-files/repfix-videos/publiees/`. Buffer : FR 3 nouveaux, US 4, Sport2fou 6, OMG 9 = 22 vérifiés, 0 nouvelle erreur. 3e TikTok US sauté (temps). YouTube refusé (Free plan). Étude concurrents et Drive « Styles vidéo RepFix » non faits.
 
 - 31/12 08h40 Cloud : **routine du matin**. Drive : rien de neuf depuis le 20/12. Voix : 6 générées (~740 crédits, ~18 100 restants), Sid FR / Brody US. Moteur v29 reconstruit dans le conteneur depuis `/mnt/project-files/repfix-videos/moteur-v29/`. Vidéos `media/repfix-fr-06-analyse-buste-penche.mp4`, `repfix-fr-07-derniere-seance-2026.mp4`, `repfix-fr-08-signe-avant-2027.mp4`, `repfix-us-06-front-raise-shoulder-line.mp4`, `repfix-us-07-home-gym-new-year.mp4`, `repfix-us-08-quitters-day-coach.mp4` : 15-18,2 s, 10,3 Mbps, qa.py ✅ (pas de flash, pas d'image figée, audio à 0, ≈ -14 LUFS), planches vues et corrigées (zone sûre, compteur de reps). Copies dans `/mnt/project-files/repfix-videos/publiees/`. Buffer : FR 5, US 5, OMG 9 = 19 vérifiés, 0 nouvelle erreur. Ancien compte sauté. YouTube refusé (Free plan). Drive « Styles vidéo RepFix » non mis à jour.
 
