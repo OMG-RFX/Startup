@@ -1,5 +1,21 @@
 # Étude concurrents RepFix (une entrée par matin, la plus récente en haut)
 
+## 02/01/2027 (routine du matin)
+Chiffres du jour (yt-dlp, 08h) :
+- @winterarc.ios : « t'as besoin que de deux trucs pour prendre des pecs » (01/01 17h15) **22 000 vues, 1 679 likes, 628 partages** en 15 h ; « 30 pompes en rythme, la musique accélère » 8 990 ; Beethoven pompes (29/12) 883 800 / 21 500 partages. Les variantes « lac des cygnes » 1,3-2,6 k.
+- @languedemuscu : « LeBouseuh est-il naturel ? » 139 500 ; « diète d'Andreis Maev » 33 200 ; questions directes ~13 k. Format : question sur un influenceur connu, ~60 s.
+- @sans.limites_1 : 4-14 k par vidéo ces 3 jours (retombé après la goutte d'eau).
+- @jeffnippard (US) : rien de neuf sur TikTok depuis le 28/09.
+Méthode image par image, winterarc « 2 trucs pecs » (32 s, **aucune coupe détectée** au seuil 0,28 : un seul plan 3D qui bouge) :
+- 0-3 s : mannequin 3D noir, pecs rouges lumineux ; 1 mot géant en haut, typo glitch (« PECS », « 2 TRUCS ») + phrase de voix en petit dessous. La voix commence à 0 s.
+- 3-6 s : « 1 POMPE » (mannequin en pompe) puis « 1 POTE » (2 mannequins côte à côte) = la promesse en 2 mots.
+- 6-14 s : JOUR 1 / JOUR 2 / JOUR 3 / JOUR 8 : 1 pompe de plus par jour, les mannequins se multiplient à l'écran (le compteur EST l'image).
+- 14-19 s : JANVIER → 31 CHACUN → 10 AVRIL → 100 : deux files infinies de mannequins vers l'horizon = vertige visuel.
+- 19-24 s : rebondissement « LE PIÈGE : MARDI SOIR, LA FLEMME » → « TON POTE vient de faire les siennes » → écran de l'appli « Toi contre @max : 0 » = pression sociale.
+- 24-29 s : « WINTERARC », « GRATUIT » + écrans de l'appli (ils disent « c'est gratuit, lien en bio » et font quand même 22 k).
+- 29-32 s : « TA POMPE, tu l'as déjà » → « TON POTE ? il te manque plus que le pote » = CTA tague ton pote → d'où les 628 partages.
+À reprendre (sans copier) : 1) un défi progressif à deux qui se visualise en multipliant le mannequin ; 2) le rebondissement « le piège » au milieu ; 3) la fin qui transforme le CTA en tag d'un ami. Idée RepFix : « Défi 2027 : 1 squat le 1er janvier, +1 par jour, à deux » + écran « Séance à deux » / série de jours. 2e idée (languedemuscu) : « Il est naturel ? » impossible pour nous (pas de visage de tiers) → version « Ton physique en 1 an naturel : ce que dit la science » (Alan Aragon / McDonald) en 3D.
+
 ## 20/12/2026 (routine du matin)
 
 **@languedemuscu** (12 dernières, yt-dlp) : 2,5 k à 145 k vues, toutes ~60-78 s. Cartons : « Si tu as cette génétique tu as vraiment de la chance » (145 k), « Le nouveau physique de Nael est juste dingue » (71 k), « Est-ce que X est vraiment naturel ?? » (68 k), « Les produits dop* sont vraiment trop forts » (66 k). Les moins vus (2,5-3 k) sont les sujets « génétique fine » ou « conséquences » sans personne connue. → Accroche = QUESTION fermée qui divise (« est-ce que… ? », « qui est le plus fort ? ») + visage/physique connu ; « !! / ?? » partout.
