@@ -67,7 +67,8 @@ Format : `- [Mac|Cloud] JJ/MM HHhMM : tâche`. Retirer la ligne quand c'est fini
   - Officiel FR : TikTok **12h** + Insta 16h = « Regarde son dos » ; Insta 20h30 = jeu mountain climbers. **Plus de 2e TikTok FR** (le 19h est passé en brouillon).
   - Sport2fou : TikTok **16h30** + Insta 17h30 = « 1 degré » ; TikTok **18h45** + Insta 19h45 = « astronaute » (v2, v3 en cours) ; TikTok **21h15** + Insta 22h = jeu mountain climbers (v2, v3 en cours).
   - Officiel US : TikTok **23h** + Insta 23h30 = « Look at his back ».
-  - Le fil peut remplacer les vidéos de ces créneaux par de meilleures versions pendant la nuit. La routine fait l'analyse du matin, Oh My Glow et YouTube comme d'habitude.
+  - Le fil peut remplacer les vidéos de ces créneaux par de meilleures versions pendant la nuit.
+  - **03/01 aussi préparé par le fil (pm 00h52 : « on fera pour le 3 »)** : officiel FR TikTok **12h** + Insta 16h = « Tes muscles ont une mémoire » ; officiel US TikTok **23h** + Insta 23h30 = « Your muscles have a memory » ; Sport2fou 16h30 / 18h45 / 21h15 (+ Insta) = labo, en cours. La routine du 03/01 n'ajoute rien sur ces créneaux ; **pas de 2e TikTok FR** (officiels légers, CLAUDE.md §9 02/01). La routine fait l'analyse du matin, Oh My Glow et YouTube comme d'habitude.
 
 **01/01 déjà programmé par le fil « bylifereset » (31/12 19h58)** : officiel FR TikTok **12h00** + Insta **16h00** = `media/repfix-fr-10-genetique-meme-mec.mp4` (format « c'est la génétique » : avant/après manga même perso + carte Charges RepFix, voix Sid, 15 s, qa ✅, isAiGenerated true, émotion « c'est moi ça » / fierté). La routine du 01/01 ne reprend PAS ces 2 créneaux : elle fait les 2 autres TikTok FR (15h30, 19h, dont l'analyse de forme) et l'Insta 20h30. Format à noter dans le tableau formats × plateforme.
 
