@@ -3,6 +3,34 @@
 Règles : voir `CLAUDE.md` section 0. Toujours `git pull` avant de lire, commit + push après avoir écrit.
 Heures = heure de Paris. Le plus récent en haut.
 
+## RÉSERVES VIDÉOS RepFix PRÊTES (fil « Percer sur TikTok », nuit du 02/01) : la routine les PROGRAMME AVANT de créer quoi que ce soit
+Toutes : 3D sans voix, rien d'IA → isAiGenerated **false** (TikTok ET Insta), qa ✅, < 25 Mo. Fichiers : `media/<fichier>` (URL raw.githubusercontent.com/OMG-RFX/Startup/main/media/…). Légendes prêtes : `/mnt/project-files/repfix-videos/<dossier>/LISEZMOI.md`. Toujours vérifier d'abord dans Buffer que le créneau n'est pas déjà pris (Buffer = la vérité, 10 posts max par compte : Sport2fou se programme le jour même ou la veille après 22h). Pour ces créneaux, la routine ne crée RIEN ; elle garde l'analyse, le bilan et Oh My Glow.
+
+| Jour | Compte | TikTok + Insta | Fichier | Dossier légendes |
+|---|---|---|---|---|
+| 04/01 | Sport2fou | 16h30 + 17h30 | repfix-jeu-07-quel-muscle.mp4 | quiz-quel-muscle |
+| 04/01 | Sport2fou | 18h45 + 19h45 | repfix-jeu-08-3-erreurs-squat.mp4 | quiz-3-erreurs-squat |
+| 04/01 | Sport2fou | 21h15 + 22h | repfix-jeu-09-vrai-ou-faux.mp4 | quiz-vrai-ou-faux |
+| 05/01 | Sport2fou | 16h30 + 17h30 | repfix-jeu-10-la-chaise.mp4 | la-chaise |
+| 05/01 | Sport2fou | 18h45 + 19h45 | repfix-choc-06-tes-lequel-court.mp4 | tes-lequel-court |
+| 05/01 | Sport2fou | 21h15 + 22h | repfix-choc-07-10000-pas.mp4 | 10000-pas |
+| 06/01 | Officiel FR | Insta 16h seulement (TikTok déjà programmé) | repfix-fr-14-tu-tetires.mp4 | etirements-avant-muscu |
+| 06/01 | Sport2fou | 16h30 + 17h30 | repfix-jeu-13-pense-a-ton-muscle.mp4 | pense-a-ton-muscle |
+| 06/01 | Sport2fou | 18h45 + 19h45 | repfix-jeu-12-jacques-a-dit.mp4 | jeu-jacques-a-dit |
+| 06/01 | Sport2fou | 21h15 + 22h | repfix-jeu-14-repos-1-ou-3-min.mp4 | repos-1-ou-3-min |
+| 07/01 | Officiel FR | 12h + 16h | repfix-fr-15-ton-pote.mp4 | ton-pote |
+| 07/01 | Officiel US | 23h + 23h30 | repfix-us-15-gym-buddy.mp4 | ton-pote |
+| 07/01 | Sport2fou | 16h30 + 17h30 | repfix-jeu-15-courbatures.mp4 | courbatures |
+| 07/01 | Sport2fou | 18h45 + 19h45 | repfix-jeu-16-rep-parfaite.mp4 | jeu-rep-parfaite |
+| 07/01 | Sport2fou | 21h15 + 22h | repfix-choc-08-poigne.mp4 | poigne |
+| 08/01 | Officiel FR | 12h + 16h | repfix-fr-16-musique.mp4 | musique-perf |
+| 08/01 | Officiel US | 23h + 23h30 | repfix-us-16-music.mp4 | musique-perf |
+| 08/01 | Sport2fou | 16h30 + 17h30 | repfix-jeu-17-qui-triche.mp4 | jeu-triche |
+| 08/01 | Sport2fou | 18h45 + 19h45 | repfix-choc-09-pompes-coeur.mp4 | pompes-coeur |
+| 08/01 | Sport2fou | 21h15 + 22h | repfix-choc-10-10-semaines.mp4 | 10-semaines |
+
+Officiels 04/01 → 06/01 : déjà programmés dans Buffer (ids plus bas). Les 04/01 sont programmés par le rappel du fil le 03/01 vers 22h15. Si l'analyse du jour montre qu'un format s'arrête (règle de décision), la routine peut remplacer la réserve concernée par mieux ; sinon elle la programme telle quelle. Une fois programmée, barrer la ligne (~~…~~) ici.
+
 ## Dernière synchro
 - 02/01 10h00 (Cloud, fil « Percer sur TikTok ») : RÉSERVE Sport2fou 08/01 TikTok 21h15 + Insta 22h (la routine du 08/01 la programme) : « 10 SEMAINES DE MUSCU. VOILÀ CE QUI CHANGE. » 16,8 s (thrusters, corps qui se remplit de citron, semaines 1 → 10), 3D sans voix (isAiGenerated false), source Westcott, Curr Sports Med Rep 2012 = media/repfix-choc-10-10-semaines.mp4, légendes /mnt/project-files/repfix-videos/10-semaines/LISEZMOI.md. → SPORT2FOU 08/01 COMPLET (16h30 jeu « qui triche », 18h45 « pompes cœur », 21h15 « 10 semaines ») + officiels 08/01 « musique » : le 08/01, la routine programme ces 10 posts et ne crée rien pour RepFix.
 - 02/01 09h45 (Cloud, fil « Percer sur TikTok ») : RÉSERVE Sport2fou 08/01 TikTok 16h30 + Insta 17h30 (la routine du 08/01 la programme) : NOUVEAU FORMAT jeu « 1 DES 3 TRICHE. TROUVE-LE. » 19,6 s (3 clones en squat, 3 manches, réponse en rouge), 3D sans voix (isAiGenerated false), sources Kubo 2019 + NSCA = media/repfix-jeu-17-qui-triche.mp4, légendes /mnt/project-files/repfix-videos/jeu-triche/LISEZMOI.md. Sport2fou 08/01 : reste le créneau 21h15 (à créer par la routine).
